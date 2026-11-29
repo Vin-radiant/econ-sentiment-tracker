@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-11-28T20:08:44.242704+00:00",
-    "headline_count": 56,
+    "fetched_at": "2026-11-29T07:31:52.774148+00:00",
+    "headline_count": 54,
     "headlines": [
         {
             "headline": "The Russian billionaire with a secret stake in Tether",
@@ -19,84 +19,94 @@
             "signed_score": -0.024
         },
         {
-            "headline": "AI agents are coming for big business",
-            "summary": "The technology could unleash much greater competition. But users are wary of giving away too much",
+            "headline": "Back when Big Tech was good",
+            "summary": "Adriano Olivetti saw a ‘technological republic’ as a means of social emancipation — not a tool to mine and monetise data",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 05:00:14 GMT",
+            "link": "https://www.ft.com/content/3abe586a-1fc0-4f8d-8509-a29928c5b8da",
+            "published": "Sun, 29 Nov 2026 05:00:11 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.737,
-            "signed_score": -0.156
+            "confidence": 0.898,
+            "signed_score": 0.037
         },
         {
-            "headline": "The little court that’s never been busier. Or under more pressure",
-            "summary": "Critics are determined to dismantle it but the ICC’s trial of former Philippines president Rodrigo Duterte is the biggest in its history",
+            "headline": "China’s green energy trading revolution",
+            "summary": "Beijing is building a national market to trade solar and wind power in real time and cut coal consumption",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/1c5e962f-d2db-4ecc-8ab8-0294c1d41dbe",
-            "published": "Sat, 28 Nov 2026 05:00:25 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.724,
-            "signed_score": -0.693
-        },
-        {
-            "headline": "‘Only in America’ and other good lies",
-            "summary": "Diverse societies need noble myths to keep them whole",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/322f3ecd-f513-45aa-9b2f-adf63e104638?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 05:00:32 GMT",
+            "link": "https://www.ft.com/content/7b8a9115-6d0a-4678-ac78-7fda5b8b7217?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 01:16:40 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.922,
-            "signed_score": 0.027
+            "confidence": 0.786,
+            "signed_score": 0.195
         },
         {
-            "headline": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
-            "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+            "headline": "Russian attacks on Ukraine’s steel plants prompt fears of ‘zombie cities’",
+            "summary": "Bombings halt production in Ukraine for first time in the country’s post-Soviet history",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 05:00:41 GMT",
+            "link": "https://www.ft.com/content/f58be509-0b9a-48b2-abc3-afe88b876c6a",
+            "published": "Sun, 29 Nov 2026 05:00:11 GMT",
             "sentiment": "Negative",
-            "confidence": 0.959,
-            "signed_score": -0.946
+            "confidence": 0.929,
+            "signed_score": -0.918
         },
         {
-            "headline": "US military repelled drones at RAF base",
-            "summary": "New details emerge about incident at RAF Lakenheath in Suffolk earlier this month",
+            "headline": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement",
+            "summary": "Kavukcuoglu tells the FT the success of its latest models has put the group back on the map as a leader in frontier AI",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/57795d58-2b9e-45cb-81e3-6c63aee434a4?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 05:00:41 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.665,
-            "signed_score": -0.63
+            "link": "https://www.ft.com/content/f39caa56-dcac-4a01-83d2-64979e5709b1?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.941,
+            "signed_score": 0.93
         },
         {
-            "headline": "Netanyahu offers Eisenkot first turn as prime minister in grand coalition bid",
-            "summary": "Israeli premier presents rival with a potential compromise as he attempts to cling to power after inconclusive election results",
+            "headline": "AI disruption prompts US law firms to delay private equity deals",
+            "summary": "Investors seek assurance that firms will adapt to the technology with new billing practices",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/26da81df-9d4c-48d4-b72b-081090948649?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 18:05:51 GMT",
+            "link": "https://www.ft.com/content/efad50b4-5d99-4472-9ea8-896f7602e958?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 05:01:08 GMT",
             "sentiment": "Negative",
-            "confidence": 0.604,
-            "signed_score": -0.447
+            "confidence": 0.662,
+            "signed_score": -0.56
         },
         {
-            "headline": "Israeli strike kills two Médecins Sans Frontières workers in Gaza",
-            "summary": "Medical charity calls for accountability as Israeli military claims men were involved in Hamas",
+            "headline": "EU weighs rollover of pandemic-era debt to secure budget deal",
+            "summary": "Brussels looks at delaying repayments of debt taken on as part of the EU’s landmark Covid-19 recovery fund",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/b50e55af-58a3-452b-a282-4d4be735229c?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 10:14:12 GMT",
+            "link": "https://www.ft.com/content/5900e59b-afa1-48cd-8f60-8ce8d805ab3a?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 05:00:18 GMT",
             "sentiment": "Negative",
-            "confidence": 0.944,
-            "signed_score": -0.927
+            "confidence": 0.815,
+            "signed_score": -0.763
         },
         {
-            "headline": "England’s post-Brexit fishing windfall swept up by Dutch tycoon",
-            "summary": "Smaller operators initially won a quarter of quotas, but their share dwindled to less than 1 per cent in 2025",
+            "headline": "Eli Lilly spends obesity windfall on $34bn dealmaking spree",
+            "summary": "US drugmaker acquires a diverse array of assets as it seeks to secure its future beyond weight-loss treatments",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/13566b4a-e996-4029-829b-94fb89a76841?syn-25a6b1a6=1",
-            "published": "Sat, 28 Nov 2026 05:00:41 GMT",
+            "link": "https://www.ft.com/content/a03029d1-93ae-4dd7-b2e5-9078f130ef91?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.707,
+            "signed_score": 0.698
+        },
+        {
+            "headline": "UK housebuilders embark on share buyback spree",
+            "summary": "Sector hit hard by economic uncertainty, higher interest rates and lower consumer confidence",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/029a0a0c-0e96-41cc-b751-f40c74426203?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 05:00:18 GMT",
             "sentiment": "Negative",
-            "confidence": 0.966,
-            "signed_score": -0.954
+            "confidence": 0.962,
+            "signed_score": -0.945
+        },
+        {
+            "headline": "Forget fintechs: it’s Victorian building societies driving UK competition",
+            "summary": "It is not surprising that challengers have found it hard to catch up with big banks established generations before them",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/0c8b61ec-8b46-44b9-a521-ba34783f11b3?syn-25a6b1a6=1",
+            "published": "Sun, 29 Nov 2026 05:00:11 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.659,
+            "signed_score": -0.241
         },
         {
             "headline": "Argentina loses bid to halt Falklands oil drilling",
@@ -107,6 +117,16 @@
             "sentiment": "Negative",
             "confidence": 0.894,
             "signed_score": -0.853
+        },
+        {
+            "headline": "Iran hitting same ships twice to deter traffic from Strait of Hormuz",
+            "summary": "At least six vessels have been victims of ‘double tapping’ in the past two months",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790?syn-25a6b1a6=1",
+            "published": "Sat, 28 Nov 2026 05:00:41 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.959,
+            "signed_score": -0.946
         },
         {
             "headline": "How to get more UK money into UK equity markets",
@@ -287,46 +307,6 @@
             "sentiment": "Negative",
             "confidence": 0.439,
             "signed_score": -0.302
-        },
-        {
-            "headline": "Big Oil looks to diversify with move into electricity generation",
-            "summary": "Data centre power demand offers new opportunity for fossil fuel producers, while others look to grow their carbon capture businesses",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/0f537b6e-7426-43a1-b82c-4e444335507b?syn-25a6b1a6=1",
-            "published": "Fri, 27 Nov 2026 05:00:04 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.887,
-            "signed_score": 0.879
-        },
-        {
-            "headline": "What's a fund manager to do?",
-            "summary": "A guide to navigating tempestuous markets",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ff2a3ebf-d9be-45f6-95e0-00cc67e7c49e?syn-25a6b1a6=1",
-            "published": "Thu, 26 Nov 2026 21:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.916,
-            "signed_score": -0.02
-        },
-        {
-            "headline": "Andrew Bailey says unreleased AI models have raised encryption concerns",
-            "summary": "Breakthroughs in mathematics have stoked fears that data across financial systems is under threat",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/450920b9-82b8-4a66-960b-5740aa7f94ae?syn-25a6b1a6=1",
-            "published": "Thu, 26 Nov 2026 17:13:40 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.931,
-            "signed_score": -0.894
-        },
-        {
-            "headline": "Global stocks climb after volatile US trading over AI risks",
-            "summary": "Tech shares hit this month by fears over whether boom can be sustained",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/6e217409-9fbb-456c-b405-2eb15bb69679?syn-25a6b1a6=1",
-            "published": "Thu, 26 Nov 2026 16:49:54 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.938,
-            "signed_score": -0.918
         },
         {
             "headline": "S&P cuts France outlook to negative",
