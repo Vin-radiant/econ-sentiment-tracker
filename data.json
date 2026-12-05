@@ -5,68 +5,78 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-04T20:53:55.765562+00:00",
-    "headline_count": 54,
+    "fetched_at": "2026-12-05T07:51:56.635650+00:00",
+    "headline_count": 59,
     "headlines": [
         {
-            "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-            "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+            "headline": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+            "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 20:00:08 GMT",
+            "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 23:08:10 GMT",
             "sentiment": "Negative",
-            "confidence": 0.873,
-            "signed_score": -0.85
+            "confidence": 0.969,
+            "signed_score": -0.961
         },
         {
-            "headline": "Bitcoin plunges below $50,000 on fears AI could crack its security",
-            "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+            "headline": "Jensen Huang’s closed-door House testimony: five takeaways",
+            "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 18:11:59 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.953,
-            "signed_score": -0.942
-        },
-        {
-            "headline": "The humbling of Jensen Huang",
-            "summary": "A gruelling three days in Washington leave Nvidia’s chief struggling to retain credibility with lawmakers and industry colleagues",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 11:00:31 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.963,
-            "signed_score": -0.953
-        },
-        {
-            "headline": "The meaning of Warren Buffett",
-            "summary": "An American icon leaves enduring lessons for business and society",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 17:45:10 GMT",
+            "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 04:18:42 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.791,
-            "signed_score": 0.18
+            "confidence": 0.828,
+            "signed_score": -0.113
         },
         {
-            "headline": "The incredible inefficiency of global trade",
-            "summary": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
+            "headline": "Nvidia filing delay raises new questions for chip group",
+            "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 05:00:04 GMT",
+            "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 02:50:21 GMT",
             "sentiment": "Negative",
-            "confidence": 0.758,
-            "signed_score": -0.739
+            "confidence": 0.958,
+            "signed_score": -0.945
         },
         {
-            "headline": "John Bolton sentenced to six months in prison for mishandling classified documents",
-            "summary": "Department of Justice had asked US District Judge to order the former Trump official to serve five years in prison",
+            "headline": "Warren Buffett and the triumph of the casino",
+            "summary": "Value still matters in an era of frothy technology stocks and social media hype",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 18:36:42 GMT",
+            "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+            "published": "Sat, 05 Dec 2026 05:00:56 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.873,
+            "signed_score": -0.033
+        },
+        {
+            "headline": "The rise of the populist right is not a mystery",
+            "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:01:15 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.889,
+            "signed_score": 0.054
+        },
+        {
+            "headline": "Suffer more to savour more",
+            "summary": "The case for winter and other hardships",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:00:57 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.874,
+            "signed_score": -0.033
+        },
+        {
+            "headline": "US pilot rescued after F-16 fighter jet downed near Iran",
+            "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 01:57:11 GMT",
             "sentiment": "Negative",
-            "confidence": 0.734,
-            "signed_score": -0.679
+            "confidence": 0.636,
+            "signed_score": -0.576
         },
         {
             "headline": "Kazakh billionaire charged with $4bn fraud by SEC",
@@ -79,34 +89,104 @@
             "signed_score": -0.862
         },
         {
+            "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+            "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 21:53:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.873,
+            "signed_score": -0.85
+        },
+        {
+            "headline": "John Bolton sentenced to six months in prison for mishandling classified documents",
+            "summary": "Department of Justice had asked US district judge to order former Trump official to serve five-year term",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 18:36:42 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.722,
+            "signed_score": -0.668
+        },
+        {
+            "headline": "US Supreme Court allows firing squad execution of former soldier",
+            "summary": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 20:47:13 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.696,
+            "signed_score": -0.655
+        },
+        {
+            "headline": "How long can investors continue to buy the dip?",
+            "summary": "There are still a lot of worries overhanging stocks",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/44e59c50-8197-49a9-a835-f048f0e5b0a5?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:01:15 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.472,
+            "signed_score": -0.414
+        },
+        {
+            "headline": "Airtel Money shows London still has emerging-market pull",
+            "summary": "Addition of Africa-focused fintech to FTSE 100 proves the UK doesn’t always lose when companies vote with their feet",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ecee1909-457b-4fa8-88f4-920d87873f3f?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:01:06 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.545,
+            "signed_score": 0.531
+        },
+        {
+            "headline": "Does the AI panic mean it’s time to stash cash under the mattress?",
+            "summary": "Government advice to open a second bank account sees the prepper mentality move to our personal finances",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/73a59c73-89c8-4898-a19b-6e7fa5f64344?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:01:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.814,
+            "signed_score": -0.036
+        },
+        {
+            "headline": "It’s time to abolish stamp duty — a 300-year-old drag on growth",
+            "summary": "A tax designed to last only four years is well into its fourth century and over time has been charged on everything from playing cards to hats",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/aaf7c1e2-b7e0-453c-9940-e2363c844119?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:01:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.676,
+            "signed_score": -0.237
+        },
+        {
+            "headline": "Global pension plans shift away from US assets",
+            "summary": "Trump administration policies and market concentration risks push investors towards Europe and emerging markets",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:01:06 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.618,
+            "signed_score": -0.515
+        },
+        {
             "headline": "Nvidia stock tumbles as new AI concerns spook investors",
             "summary": "Two-year Treasuries rally following weak US payrolls data",
-            "section": "Top stories",
+            "section": "Markets",
             "link": "https://www.ft.com/content/d4683754-27ca-4f4a-af3c-665924c0580f?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 19:39:28 GMT",
+            "published": "Fri, 04 Dec 2026 21:51:25 GMT",
             "sentiment": "Negative",
             "confidence": 0.947,
             "signed_score": -0.927
         },
         {
-            "headline": "US economy unexpectedly loses 6,000 jobs in November",
-            "summary": "Report comes ahead of Federal Reserve meeting next week",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 18:04:11 GMT",
+            "headline": "Bitcoin plunges below $50,000 on fears AI could crack its security",
+            "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 21:38:03 GMT",
             "sentiment": "Negative",
-            "confidence": 0.951,
-            "signed_score": -0.941
-        },
-        {
-            "headline": "Moscow summons UK and French envoys over alleged Macron-Burnham call",
-            "summary": "Fake text of leaders discussing ‘seizing Russian territory’ has circulated on social media and in state media. Moscow has threatened retaliatory action",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/31220187-0c67-42e1-9c89-1e60438af139?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 17:04:25 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.865,
-            "signed_score": -0.845
+            "confidence": 0.953,
+            "signed_score": -0.942
         },
         {
             "headline": "Little dollar threats, everywhere",
@@ -269,64 +349,24 @@
             "signed_score": 0.881
         },
         {
-            "headline": "The Buffett exception",
-            "summary": "He did things other bosses shouldn’t, and we loved him for it",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/bb43ecc2-1db4-41f0-a693-283858236889?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 06:30:04 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.853,
-            "signed_score": 0.07
-        },
-        {
-            "headline": "UK pension funds’ exposure to British stocks falls to record low",
-            "summary": "Defined benefit schemes’ allocation to London-listed equities drops to 0.65% of total assets despite government calls for greater domestic investment",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/251f1ff0-80f6-4953-9df7-26c6862820c2",
-            "published": "Thu, 03 Dec 2026 05:00:15 GMT",
+            "headline": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
+            "summary": "Brazilian president’s policy shift escalates fight with Argentina over the South American customs bloc’s future",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/0145506d-2ac9-4035-a68a-4cc9495c965e?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 20:16:00 GMT",
             "sentiment": "Negative",
-            "confidence": 0.971,
-            "signed_score": -0.96
+            "confidence": 0.928,
+            "signed_score": -0.9
         },
         {
-            "headline": "Your stodgy bond fund may be turning into a bet on AI",
-            "summary": "IT and data technology bonds now make up 6.3% of the FTSE US broad investment grade index, from 4.2% last year",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/2ddc0b7e-0436-40ec-9e13-9321e772796d?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 05:00:05 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.704,
-            "signed_score": 0.539
-        },
-        {
-            "headline": "Shipowners use complex methods to evade Iranian threats",
-            "summary": "Traders are using double transfers to ensure oil can still get exported from the Strait of Hormuz",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 05:00:05 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.887,
-            "signed_score": 0.073
-        },
-        {
-            "headline": "Nvidia CEO Jensen Huang to publicly testify about spy scandal",
-            "summary": "US Senate to grill chipmaker boss on his affair with an alleged Chinese spy",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ebfa26cc-fae7-4c5e-9068-ae3e974aded4?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 05:00:00 GMT",
+            "headline": "US economy unexpectedly loses 6,000 jobs in November",
+            "summary": "Report comes ahead of Federal Reserve meeting next week",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 18:04:11 GMT",
             "sentiment": "Negative",
-            "confidence": 0.641,
-            "signed_score": -0.611
-        },
-        {
-            "headline": "Exxon and Chevron hold back on capital spending despite Iran war windfall",
-            "summary": "US oil majors prioritise paying down debt and shareholder returns",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/73bd2124-1ac6-4db8-9c84-5ae95a10d6de?syn-25a6b1a6=1",
-            "published": "Wed, 02 Dec 2026 23:05:45 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.941,
-            "signed_score": -0.924
+            "confidence": 0.951,
+            "signed_score": -0.941
         },
         {
             "headline": "Treading water",
@@ -387,6 +427,16 @@
             "sentiment": "Negative",
             "confidence": 0.838,
             "signed_score": -0.826
+        },
+        {
+            "headline": "The incredible inefficiency of global trade",
+            "summary": "Digital documents could replace customs paperwork, saving billions. But people don’t like change",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/5de60238-22b6-47e1-8cd7-95ff05079f39?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 05:00:04 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.758,
+            "signed_score": -0.739
         },
         {
             "headline": "Distillers face up to a global whisky problem",
@@ -469,6 +519,16 @@
             "signed_score": -0.113
         },
         {
+            "headline": "Shipowners use complex methods to evade Iranian threats",
+            "summary": "Traders are using double transfers to ensure oil can still get exported from the Strait of Hormuz",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/cf799476-1678-4af3-a8a5-6c8cedb4cf0a?syn-25a6b1a6=1",
+            "published": "Thu, 03 Dec 2026 05:00:05 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.887,
+            "signed_score": 0.073
+        },
+        {
             "headline": "Vietnam races to secure US trade deal",
             "summary": "South-east Asian country faces fresh tariff threats and is a vital production hub for manufacturers moving away from China",
             "section": "Global economy",
@@ -537,16 +597,6 @@
             "sentiment": "Positive",
             "confidence": 0.922,
             "signed_score": 0.866
-        },
-        {
-            "headline": "Panama aligns with Saudi Arabia and US to hold out on global shipping carbon tax",
-            "summary": "One of the biggest industry players resists ‘disproportionate costs’ despite being vocal on climate change",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/e92c46ab-fd2d-4cdf-b098-26958e0457d8?syn-25a6b1a6=1",
-            "published": "Tue, 01 Dec 2026 12:54:56 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.477,
-            "signed_score": 0.361
         }
     ]
 }
