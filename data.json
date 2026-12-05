@@ -5,9 +5,59 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-05T07:51:56.635650+00:00",
-    "headline_count": 59,
+    "fetched_at": "2026-12-05T20:32:54.225448+00:00",
+    "headline_count": 58,
     "headlines": [
+        {
+            "headline": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
+            "summary": "Switch to post-quantum cryptography by ‘first half of 2027’ comes after creators of ChatGPT and Claude warned of weaknesses in existing systems",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 19:33:59 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.415,
+            "signed_score": -0.176
+        },
+        {
+            "headline": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
+            "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 12:00:09 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.784,
+            "signed_score": 0.173
+        },
+        {
+            "headline": "Warren Buffett and the triumph of the casino",
+            "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+            "published": "Sat, 05 Dec 2026 05:00:56 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.873,
+            "signed_score": -0.033
+        },
+        {
+            "headline": "Suffer more to savour more",
+            "summary": "The case for winter and other hardships",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 05:00:57 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.874,
+            "signed_score": -0.033
+        },
+        {
+            "headline": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
+            "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/36fc68fb-4170-4901-a3bd-0bdb3a97143a?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 09:50:43 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.781,
+            "signed_score": -0.732
+        },
         {
             "headline": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
             "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
@@ -29,94 +79,44 @@
             "signed_score": -0.113
         },
         {
-            "headline": "Nvidia filing delay raises new questions for chip group",
-            "summary": "Improper ‘tone at the top’ casts doubt over quality of financial reporting",
+            "headline": "Eric Trump joins New York hedge fund targeting ‘special situations’",
+            "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 02:50:21 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.958,
-            "signed_score": -0.945
-        },
-        {
-            "headline": "Warren Buffett and the triumph of the casino",
-            "summary": "Value still matters in an era of frothy technology stocks and social media hype",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-            "published": "Sat, 05 Dec 2026 05:00:56 GMT",
+            "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 15:37:42 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.873,
-            "signed_score": -0.033
+            "confidence": 0.643,
+            "signed_score": 0.341
         },
         {
-            "headline": "The rise of the populist right is not a mystery",
-            "summary": "After 10 years, a prominent populist right may be better understood as the norm rather than a blip",
+            "headline": "US military executes Fort Hood murderer by firing squad",
+            "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 05:01:15 GMT",
+            "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 20:04:42 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.726,
+            "signed_score": -0.684
+        },
+        {
+            "headline": "Bitcoin plunges below $42,000 on fears AI could crack its security",
+            "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 13:51:56 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.954,
+            "signed_score": -0.943
+        },
+        {
+            "headline": "How Buffett’s outperformance peaked and faded",
+            "summary": "Even history’s greatest investor had lean years",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/69f9f605-0ec0-43fd-826a-afd0f077c5dd?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 10:30:08 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.889,
-            "signed_score": 0.054
-        },
-        {
-            "headline": "Suffer more to savour more",
-            "summary": "The case for winter and other hardships",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 05:00:57 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.874,
-            "signed_score": -0.033
-        },
-        {
-            "headline": "US pilot rescued after F-16 fighter jet downed near Iran",
-            "summary": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say if the plane had been shot down",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 01:57:11 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.636,
-            "signed_score": -0.576
-        },
-        {
-            "headline": "Kazakh billionaire charged with $4bn fraud by SEC",
-            "summary": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 19:22:10 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.879,
-            "signed_score": -0.862
-        },
-        {
-            "headline": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
-            "summary": "Reviews found labs lack sufficient protection against sophisticated cyber attacks aiming to steal model weights and other sensitive research",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 21:53:10 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.873,
-            "signed_score": -0.85
-        },
-        {
-            "headline": "John Bolton sentenced to six months in prison for mishandling classified documents",
-            "summary": "Department of Justice had asked US district judge to order former Trump official to serve five-year term",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/6fd7b7de-ee44-46da-959e-6ba98f758aa0?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 18:36:42 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.722,
-            "signed_score": -0.668
-        },
-        {
-            "headline": "US Supreme Court allows firing squad execution of former soldier",
-            "summary": "Nidal Malik Hasan is set to be executed on Saturday for killing 13 people in Fort Hood, Texas, in 2009",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/7756351f-c5f3-4e63-a96e-7c7d098ed30e?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 20:47:13 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.696,
-            "signed_score": -0.655
+            "confidence": 0.702,
+            "signed_score": -0.128
         },
         {
             "headline": "How long can investors continue to buy the dip?",
@@ -179,14 +179,14 @@
             "signed_score": -0.927
         },
         {
-            "headline": "Bitcoin plunges below $50,000 on fears AI could crack its security",
-            "summary": "World’s largest crypto token is viewed as uniquely vulnerable because no single person or group holds decision-making power",
+            "headline": "Kazakh billionaire charged with $4bn fraud by SEC",
+            "summary": "Wall Street regulators allege Timur Turlov’s Freedom Holding ‘failed to execute trades for millions of shares of US IPO securities’",
             "section": "Markets",
-            "link": "https://www.ft.com/content/3e510b20-6ac5-4051-878b-f6c85515e5ac?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 21:38:03 GMT",
+            "link": "https://www.ft.com/content/cab52a5f-f4b6-431d-9450-b9fd81d86910?syn-25a6b1a6=1",
+            "published": "Fri, 04 Dec 2026 19:22:10 GMT",
             "sentiment": "Negative",
-            "confidence": 0.953,
-            "signed_score": -0.942
+            "confidence": 0.879,
+            "signed_score": -0.862
         },
         {
             "headline": "Little dollar threats, everywhere",
@@ -337,16 +337,6 @@
             "sentiment": "Neutral",
             "confidence": 0.867,
             "signed_score": 0.101
-        },
-        {
-            "headline": "Elliott wants Northern Star to open $26bn takeover talks with Gold Fields",
-            "summary": "Activist investor believes improved A$38.5bn bid is good enough for Northern Star to open talks",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/2f7a77f4-6c4b-4c5d-9d7f-44bf60311958?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 07:30:37 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.891,
-            "signed_score": 0.881
         },
         {
             "headline": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
