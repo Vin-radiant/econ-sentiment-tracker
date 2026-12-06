@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-05T20:32:54.225448+00:00",
-    "headline_count": 58,
+    "fetched_at": "2026-12-06T07:38:55.119186+00:00",
+    "headline_count": 55,
     "headlines": [
         {
             "headline": "OpenAI and Anthropic accelerate plans to overhaul encryption systems",
@@ -19,36 +19,6 @@
             "signed_score": -0.176
         },
         {
-            "headline": "‘Warren Buffett’s town’: Omaha grieves for its local hero",
-            "summary": "The identity of the Midwestern city has for years been tightly bound with its most famous resident",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/8ae88901-a5a5-4fea-a5d0-3e927eafb698?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 12:00:09 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.784,
-            "signed_score": 0.173
-        },
-        {
-            "headline": "Warren Buffett and the triumph of the casino",
-            "summary": "Value still matters in an era of frothy technology stocks and social media hype",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
-            "published": "Sat, 05 Dec 2026 05:00:56 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.873,
-            "signed_score": -0.033
-        },
-        {
-            "headline": "Suffer more to savour more",
-            "summary": "The case for winter and other hardships",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/62352e6f-d0b9-4ae3-9a33-17afac914d15?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 05:00:57 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.874,
-            "signed_score": -0.033
-        },
-        {
             "headline": "UK spy chief warns over Russian use of AI for ‘cognitive warfare’",
             "summary": "Britain and allies should prepare for intensification of Moscow’s efforts to sow division, MI6 head says",
             "section": "Top stories",
@@ -59,44 +29,114 @@
             "signed_score": -0.732
         },
         {
-            "headline": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
-            "summary": "Chip giant says it is ‘unable to file’ quarterly report as board’s probe into chief executive Jensen Huang widens",
+            "headline": "‘Buying a fire extinguisher from the arsonists’: Bankers fume about Big Tech’s AI risk",
+            "summary": "Frustration mounts over the cost of protecting the world’s financial systems from cyber attacks",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
-            "published": "Fri, 04 Dec 2026 23:08:10 GMT",
+            "link": "https://www.ft.com/content/523d684d-0aca-409b-9ba6-5f8623f189f1?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:00:15 GMT",
             "sentiment": "Negative",
-            "confidence": 0.969,
-            "signed_score": -0.961
+            "confidence": 0.949,
+            "signed_score": -0.936
         },
         {
-            "headline": "Jensen Huang’s closed-door House testimony: five takeaways",
-            "summary": "Transcript shows Nvidia CEO denied additional affairs but said devices were left accessible to suspected Chinese spy Alice Huang",
+            "headline": "Could Buffett have thrived in a post-American world?",
+            "summary": "The death of the Sage of Omaha echoes the death of a kind of US-centric capitalism",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 04:18:42 GMT",
+            "link": "https://www.ft.com/content/b14e945f-e862-4751-a485-6bd7e7355a81?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:01:47 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.65,
+            "signed_score": -0.298
+        },
+        {
+            "headline": "Mathematicians must emerge from the stages of AI grief",
+            "summary": "As we move to a world where the tech is first with the proofs, we must remember that moments of disruption are when you should enter a field",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/a6936c1c-62c8-40f3-86ee-2fdb1f279a3d",
+            "published": "Sun, 06 Dec 2026 05:00:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.872,
+            "signed_score": -0.06
+        },
+        {
+            "headline": "Chipmakers seek to reduce dependence on Nvidia",
+            "summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:00:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.725,
+            "signed_score": 0.253
+        },
+        {
+            "headline": "Wall Street prepares to pull an all-nighter on stock trading",
+            "summary": "NYSE and Nasdaq extend their opening hours to cater to global investors",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:00:15 GMT",
             "sentiment": "Neutral",
             "confidence": 0.828,
-            "signed_score": -0.113
+            "signed_score": 0.071
         },
         {
-            "headline": "Eric Trump joins New York hedge fund targeting ‘special situations’",
-            "summary": "American Ventures Global X hopes to eventually manage $1bn across its various strategies",
+            "headline": "How the US dollar’s ‘yield supremacy’ shook off the bears",
+            "summary": "The greenback has reached its strongest level since March 2025 against a basket of peers after a near-10% surge",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/015dc78a-f867-441e-8059-1148447c826e?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 15:37:42 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.643,
-            "signed_score": 0.341
+            "link": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:00:07 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.842,
+            "signed_score": 0.728
         },
         {
-            "headline": "US military executes Fort Hood murderer by firing squad",
-            "summary": "Death sentence of former Army Major Nidal Malik Hasan was carried out on the same base where he killed 13 people and injured 32 in 2009",
+            "headline": "Le Pen to meet Meloni in surprise rapprochement",
+            "summary": "Far-right French presidential frontrunner and Italian prime minister seek common ground amid a rising conservative tide in Europe",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/fe164c14-9148-4130-9ea6-9719554296f6?syn-25a6b1a6=1",
-            "published": "Sat, 05 Dec 2026 20:04:42 GMT",
+            "link": "https://www.ft.com/content/382ba688-d94d-43c1-8c42-871618a28b8f?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:00:15 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.901,
+            "signed_score": 0.869
+        },
+        {
+            "headline": "Reunite with North Korea? The ministry with an impossible job",
+            "summary": "As ties with its historic foe remain frozen, Seoul is being forced to confront the idea of a permanently divided peninsula",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/1a74595f-4979-4376-b155-1807d113f43a",
+            "published": "Sun, 06 Dec 2026 03:53:24 GMT",
             "sentiment": "Negative",
-            "confidence": 0.726,
-            "signed_score": -0.684
+            "confidence": 0.928,
+            "signed_score": -0.917
+        },
+        {
+            "headline": "Can France’s biggest private equity firm preserve its independence?",
+            "summary": "Ardian has sat out the consolidation sweeping the industry, but has been left behind by asset-gathering giants",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/af7f4fc9-dbde-441d-b14c-77324cf3b2d0?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 05:00:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.609,
+            "signed_score": -0.582
+        },
+        {
+            "headline": "Singapore on the hunt for energy security deals",
+            "summary": "City-state that relies on imported fuel seeks to secure supply chains amid Middle East war",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/f871b662-ec4c-470f-9729-6d45dee76bd4?syn-25a6b1a6=1",
+            "published": "Sun, 06 Dec 2026 03:55:19 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.568,
+            "signed_score": 0.54
+        },
+        {
+            "headline": "Apollo settles lawsuit over alleged sweetheart tax deal for founders",
+            "summary": "Private capital titan will pay $58mn to end shareholder action that alleged $570mn windfall was improper",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/39e3b81f-9a41-4e77-b1cf-cc75ca863a0a?syn-25a6b1a6=1",
+            "published": "Sat, 05 Dec 2026 21:31:08 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.948,
+            "signed_score": -0.933
         },
         {
             "headline": "Bitcoin plunges below $42,000 on fears AI could crack its security",
@@ -167,6 +207,16 @@
             "sentiment": "Negative",
             "confidence": 0.618,
             "signed_score": -0.515
+        },
+        {
+            "headline": "Warren Buffett and the triumph of the casino",
+            "summary": "Value still matters in an era of frothy technology stocks and social media hype",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ad1a95ab-2baa-4c04-a9f8-f6fb2bd063ac",
+            "published": "Sat, 05 Dec 2026 05:00:56 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.873,
+            "signed_score": -0.033
         },
         {
             "headline": "Nvidia stock tumbles as new AI concerns spook investors",
@@ -277,66 +327,6 @@
             "sentiment": "Positive",
             "confidence": 0.592,
             "signed_score": 0.266
-        },
-        {
-            "headline": "French government bonds rally on Lisnard polling surge",
-            "summary": "Emergence of rightwing presidential hopeful sparks investor hopes of avoiding Le Pen-Mélenchon run-off",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 17:48:27 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.548,
-            "signed_score": 0.188
-        },
-        {
-            "headline": "Bitcoin tumbles as NSA warning sparks crypto security fears",
-            "summary": "Circle, Coinbase and Strategy slump on threat to digital asset infrastructure",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/7a7b7097-f413-4f35-9a29-b0aaf9d6e015?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 17:08:20 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.938,
-            "signed_score": -0.926
-        },
-        {
-            "headline": "Nick Train’s trust delivers worst performance in 26 years",
-            "summary": "UK fund manager admits his ‘patience has been tested’",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/5c37da83-4d89-42eb-a434-1697a71f0a17?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 15:42:45 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.951,
-            "signed_score": -0.936
-        },
-        {
-            "headline": "How much of US power demand is actually real?",
-            "summary": "The dilemma is relevant after Congress passed a long-sought permitting reform bill to speed up infrastructure construction",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/e55cc1ae-d19f-46f2-b7e4-9ff00f3a98d2?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 12:00:07 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.714,
-            "signed_score": 0.241
-        },
-        {
-            "headline": "Can AI crack encryption?",
-            "summary": "New models’ advancing capabilities raise concerns over the risks of data leaks in banking and commerce",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/1a29e62d-b18d-4bad-937d-34f3eae0587a?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 11:55:16 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.503,
-            "signed_score": -0.239
-        },
-        {
-            "headline": "All-night stock trading is here, but it won’t make investors richer",
-            "summary": "Evidence shows that dealing is most efficient when it is concentrated",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/e31ee12f-d5b0-4152-9021-460a759ff8c4?syn-25a6b1a6=1",
-            "published": "Thu, 03 Dec 2026 10:17:35 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.867,
-            "signed_score": 0.101
         },
         {
             "headline": "Lula says Brazil will pursue solo trade talks as Mercosur schism grows",
@@ -567,26 +557,6 @@
             "sentiment": "Negative",
             "confidence": 0.939,
             "signed_score": -0.917
-        },
-        {
-            "headline": "BoE needs a broader range of experience on rate-setting panel, say economists",
-            "summary": "Calls are made to overhaul the Monetary Policy Committee in submissions to parliamentary inquiry",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/a714ef82-d551-4e19-b6a0-61424fbdd78a?syn-25a6b1a6=1",
-            "published": "Tue, 01 Dec 2026 23:28:14 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.772,
-            "signed_score": -0.152
-        },
-        {
-            "headline": "Eurozone inflation eases to 3.7% in November",
-            "summary": "Consumer price growth remains far above the ECB’s 2% target",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128?syn-25a6b1a6=1",
-            "published": "Tue, 01 Dec 2026 17:42:31 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.922,
-            "signed_score": 0.866
         }
     ]
 }
