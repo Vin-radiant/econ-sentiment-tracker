@@ -5,28 +5,18 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-12T09:39:13.363285+00:00",
-    "headline_count": 56,
+    "fetched_at": "2026-12-13T04:31:28.373628+00:00",
+    "headline_count": 53,
     "headlines": [
         {
-            "headline": "Cyber security stocks soar as AI fears mount",
-            "summary": "Investors plough funds into sector as artificial intelligence threatens to turbocharge cyber threats",
+            "headline": "Iran expands attacks to throttle Gulf oil exports",
+            "summary": "Shipowners rethink transhipment system after vessels struck off Fujairah in Gulf of Oman",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/0a31936f-c3c5-4fac-a9b6-06970fa717f7?syn-25a6b1a6=1",
-            "published": "Fri, 11 Dec 2026 21:00:06 GMT",
+            "link": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 14:00:06 GMT",
             "sentiment": "Negative",
-            "confidence": 0.899,
-            "signed_score": -0.858
-        },
-        {
-            "headline": "Ryanair, Jet2 and Wizz Air hit by data breaches",
-            "summary": "At least 575,000 customers affected by incidents at three European airlines",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/48ce1d2e-c967-474a-b156-be59fdbd7565?syn-25a6b1a6=1",
-            "published": "Sat, 12 Dec 2026 00:28:21 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.966,
-            "signed_score": -0.958
+            "confidence": 0.935,
+            "signed_score": -0.908
         },
         {
             "headline": "The booming business of being alone",
@@ -59,34 +49,34 @@
             "signed_score": -0.855
         },
         {
-            "headline": "Bessent’s market interventions fade as investors bet against ‘the house’",
-            "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+            "headline": "Trump accuses Zelenskyy of obstructing peace efforts in tense call",
+            "summary": "US president urges Ukrainian counterpart to travel to Moscow for direct negotiations with Vladimir Putin in 50-minute call between the leaders",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
-            "published": "Fri, 11 Dec 2026 18:20:58 GMT",
+            "link": "https://www.ft.com/content/2c8f0854-29f2-4970-a6c3-2870a58c8722?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 20:40:15 GMT",
             "sentiment": "Negative",
-            "confidence": 0.923,
-            "signed_score": -0.888
+            "confidence": 0.465,
+            "signed_score": -0.355
         },
         {
-            "headline": "Trump, Putin and Zelenskyy agree to Ukraine ‘holiday ceasefire’",
-            "summary": "US president says Russian leader to pause fighting after ‘productive’ phone call",
+            "headline": "Vance declares end of globalism as he hones populist pitch",
+            "summary": "Vice-president tells business executives they face socialist ‘retribution’ if workers do not share in economic success",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/1f659276-6b8d-47a9-8eab-72d02a3b3b73?syn-25a6b1a6=1",
-            "published": "Fri, 11 Dec 2026 23:30:33 GMT",
+            "link": "https://www.ft.com/content/ef91c505-17dc-4c0a-8553-7d03a43ea5d3?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 23:24:37 GMT",
             "sentiment": "Negative",
-            "confidence": 0.546,
-            "signed_score": -0.48
+            "confidence": 0.695,
+            "signed_score": -0.651
         },
         {
-            "headline": "Car bomb kills three senior military officers in Kyiv",
-            "summary": "Ukraine blames Russia for explosion that also killed former National Guardsman",
+            "headline": "US consumers stockpile goods and cancel flights in response to tech mayhem",
+            "summary": "Companies report panic-buying and travel cancellations following weeks of computer outages",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/793b8c32-a079-46e9-8f2a-df128a1a3c00?syn-25a6b1a6=1",
-            "published": "Fri, 11 Dec 2026 14:05:10 GMT",
+            "link": "https://www.ft.com/content/1f100a85-7a43-4a9e-a6df-5ba83772e735?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 11:00:08 GMT",
             "sentiment": "Negative",
-            "confidence": 0.939,
-            "signed_score": -0.929
+            "confidence": 0.967,
+            "signed_score": -0.96
         },
         {
             "headline": "Anthropic’s first major investor says AI labs are ‘walking off the cliff’",
@@ -99,14 +89,44 @@
             "signed_score": -0.866
         },
         {
-            "headline": "US Senate averts shutdown by passing short-term funding bill",
-            "summary": "Deal to maintain government spending at current levels will now go to Donald Trump to be signed",
+            "headline": "Canada and India sign deal to cut or lower 95% of tariffs",
+            "summary": "Agreement comes at the close of Narendra Modi’s visit and marks a turnaround in relations between the two nations",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/279cd337-c20c-4e8b-ba73-6fc95491b07c?syn-25a6b1a6=1",
-            "published": "Sat, 12 Dec 2026 02:26:58 GMT",
+            "link": "https://www.ft.com/content/70e1687d-5dcb-4671-a2ed-1d74edb8ee49?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 23:21:34 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.892,
+            "signed_score": 0.817
+        },
+        {
+            "headline": "Struggling endowment’s aggressive turnaround bets draw scrutiny",
+            "summary": "University of Illinois orders review of $3.3bn fund after two professors question investment strategy",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/19f763aa-bb30-4702-baed-3a87fabbf023?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 11:00:08 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.926,
+            "signed_score": -0.912
+        },
+        {
+            "headline": "Coatue co-president’s exit triggers shake-up at $100bn hedge fund",
+            "summary": "Peter Wallace was hired by Philippe Laffont’s group after almost three decades at Blackstone",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/803f3efd-4f08-4359-9873-9de1b17a869b?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 11:00:08 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.799,
-            "signed_score": 0.141
+            "confidence": 0.904,
+            "signed_score": -0.039
+        },
+        {
+            "headline": "Chart of the Week: Korea and Taiwan are US chip stock proxies",
+            "summary": "The high correlation overshadows other parts of the investment story",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/9555e029-538c-4432-804c-6e8c87da1996?syn-25a6b1a6=1",
+            "published": "Sat, 12 Dec 2026 10:30:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.89,
+            "signed_score": 0.043
         },
         {
             "headline": "Vistry shareholders balk at housebuilder’s £500mn cash call",
@@ -187,6 +207,16 @@
             "sentiment": "Positive",
             "confidence": 0.786,
             "signed_score": 0.777
+        },
+        {
+            "headline": "Bessent’s market interventions fade as investors bet against ‘the house’",
+            "summary": "The yen gives up nearly all the gains sparked by intervention, while buybacks have failed to lift US Treasuries",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/067c9b3f-f836-4c78-aaa9-69535b3f3ada?syn-25a6b1a6=1",
+            "published": "Fri, 11 Dec 2026 18:20:58 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.923,
+            "signed_score": -0.888
         },
         {
             "headline": "Dude, where’s my Santa rally?",
@@ -307,46 +337,6 @@
             "sentiment": "Neutral",
             "confidence": 0.786,
             "signed_score": 0.121
-        },
-        {
-            "headline": "Unhedged Live: Lessons from 2026",
-            "summary": "What we got wrong in a year of Warsh, war and the AI trade",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ef266edc-e234-4396-ab95-48f328b62d74?syn-25a6b1a6=1",
-            "published": "Thu, 10 Dec 2026 21:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.882,
-            "signed_score": 0.028
-        },
-        {
-            "headline": "US regulator moves to ease Wall Street’s rules for record-keeping",
-            "summary": "Securities and Exchange Commission aims to unwind restrictions on messaging apps and other communications that led to fines",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/65ab75ca-4aa9-4446-98b9-57d2e20dc026?syn-25a6b1a6=1",
-            "published": "Thu, 10 Dec 2026 19:32:47 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.498,
-            "signed_score": -0.419
-        },
-        {
-            "headline": "Brazil taps low Chinese interest rates with its first ‘panda bond’",
-            "summary": "Latin American government sells Rmb4.5bn in debt as part of move by President Lula to deepen ties with top trading partner",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/8af6564e-9a66-47fb-a533-36185b43224b?syn-25a6b1a6=1",
-            "published": "Thu, 10 Dec 2026 16:23:50 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.799,
-            "signed_score": 0.773
-        },
-        {
-            "headline": "Wall Street banks given $60bn capital boost by final Basel rules",
-            "summary": "Move marks major victory for lenders, which have lobbied regulators to loosen requirements",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/8753b193-18ff-4c83-be89-663ce3b8017c?syn-25a6b1a6=1",
-            "published": "Thu, 10 Dec 2026 15:24:23 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.937,
-            "signed_score": 0.905
         },
         {
             "headline": "Modi hosts rally in Toronto as India and Canada seek trade deal",
@@ -547,26 +537,6 @@
             "sentiment": "Negative",
             "confidence": 0.968,
             "signed_score": -0.957
-        },
-        {
-            "headline": "Japan grapples with ‘omni-flation’ after decades of cheap living",
-            "summary": "The deflationary era is over and costs are rising everywhere",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/e34be083-8e1f-4c0f-8140-684395cbef8f?syn-25a6b1a6=1",
-            "published": "Thu, 10 Dec 2026 02:28:17 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.69,
-            "signed_score": -0.53
-        },
-        {
-            "headline": "Is India’s bet on data centres too much?",
-            "summary": "While the sector dominates capex investment, it will do little to solve India’s jobs problem",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/ec4c23d4-c3ab-466c-b3cf-783be8b04a13?syn-25a6b1a6=1",
-            "published": "Thu, 10 Dec 2026 00:01:01 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.841,
-            "signed_score": -0.798
         }
     ]
 }
