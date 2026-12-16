@@ -5,98 +5,218 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-15T13:58:57.750075+00:00",
-    "headline_count": 54,
+    "fetched_at": "2026-12-16T08:37:44.332357+00:00",
+    "headline_count": 52,
     "headlines": [
         {
-            "headline": "State Street explores deals for UBS businesses",
-            "summary": "US lender weighs making approach as Swiss bank considers options to reduce its exposure to tougher capital rules",
+            "headline": "‘The pure Trump show’: US rebuffs  Ukraine in fractious G20 summit",
+            "summary": "Washington’s allies left fuming as president attacks Volodymyr Zelenskyy and American officials embrace Russia’s foreign minister",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/304ef6b2-c945-471b-87a0-f7ad7a916e64?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 05:00:18 GMT",
+            "link": "https://www.ft.com/content/a48e3ec1-2ed8-470f-9516-ae628b0fdf6c?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 03:31:32 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.895,
+            "signed_score": -0.875
+        },
+        {
+            "headline": "China says Trump and Xi agreed to ‘co-operate’ on chips",
+            "summary": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal, Chinese state media says",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/4dde5305-3c91-4275-b672-f2de32cfc536?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 07:12:40 GMT",
             "sentiment": "Positive",
-            "confidence": 0.532,
-            "signed_score": 0.497
+            "confidence": 0.913,
+            "signed_score": 0.891
         },
         {
-            "headline": "Partners Group blames State Street for fund reporting error",
-            "summary": "Swiss buyout group suffered share price fall on the back of investor withdrawals",
+            "headline": "Xi and Takaichi’s 90-second chat is longest encounter in a year",
+            "summary": "A 90-second encounter on the G20 sidelines was the leaders’ longest since a row erupted last year",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 05:00:17 GMT",
+            "link": "https://www.ft.com/content/331546c7-c924-4aed-a231-062578d433e4?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 04:21:44 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.617,
+            "signed_score": -0.201
+        },
+        {
+            "headline": "The battle to end Eurostar’s monopoly",
+            "summary": "New entrants promise more routes and better services. But the incumbent is digging in",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/513c8b39-6c0e-442c-a5d4-6e01cd4d4078?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.432,
+            "signed_score": 0.078
+        },
+        {
+            "headline": "How should Europe deal with a mercantilist China?",
+            "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/03583f89-f8b2-4b82-8fc3-ee14fea4a323?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:25 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.854,
+            "signed_score": 0.045
+        },
+        {
+            "headline": "Bootleggers sell access to Anthropic’s Claude in China",
+            "summary": "AI group bans the use of its models in the country to prevent exploitation of its capabilities, but a new workaround has been identified",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/d526e272-17b4-45c4-9ec2-408da36caf53?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.702,
+            "signed_score": -0.014
+        },
+        {
+            "headline": "Nvidia stock halves from October’s record high",
+            "summary": "Chip designer loses about $2.9tn of market value amid rising concern about AI hardware trade and US-China competition",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/99631668-7f06-4f27-bd8b-0abb12a5d867?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:50:37 GMT",
             "sentiment": "Negative",
-            "confidence": 0.972,
-            "signed_score": -0.964
+            "confidence": 0.97,
+            "signed_score": -0.96
         },
         {
-            "headline": "Four takeaways from Trump’s G20 summit",
-            "summary": "US president hosts world leaders in Florida with Russia’s Putin appearing via video link",
+            "headline": "Investors hunt for bonds poised to benefit from 2027 rate cuts",
+            "summary": "Australian and Norwegian bonds rally as traders look for economies under strain from this year’s rise in borrowing costs",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9af440e4-dd3f-4926-b934-1978ac7f4a6c",
-            "published": "Tue, 15 Dec 2026 04:55:50 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.915,
-            "signed_score": 0.021
-        },
-        {
-            "headline": "Whoever masters AI phobia will succeed Trump",
-            "summary": "No one in US politics has yet found a vocabulary to channel the public’s anxieties about the technology",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/2bc5c5c0-c12e-4c1e-934d-6b792bec5f3c?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 12:03:27 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.902,
-            "signed_score": 0.059
-        },
-        {
-            "headline": "The case of the time-travelling CVs",
-            "summary": "We are all trying to market ourselves to a world that keeps shifting beneath our feet",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/fa2f3a8b-f163-450c-8f5e-8eadc8d00521?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 05:00:28 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.907,
-            "signed_score": 0.054
-        },
-        {
-            "headline": "Trump to meet Xi at G20 in Miami",
-            "summary": "Dinner will be the fourth meeting between the two presidents this year",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/20c8b381-cea0-4ad4-b26b-02fd89c126af?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 13:19:15 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.931,
-            "signed_score": 0.017
-        },
-        {
-            "headline": "Dubai investment group failures leave thousands chasing their savings",
-            "summary": "Halted payouts from firms that promised extraordinary returns undermine emirate’s emergence as a wealth hub",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/9ecaf4ca-432a-4f4b-8de2-4b258274cc6e?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 05:00:09 GMT",
+            "link": "https://www.ft.com/content/0f3f155a-5055-476a-a3db-350149d33a6c?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:14 GMT",
             "sentiment": "Negative",
-            "confidence": 0.961,
-            "signed_score": -0.948
+            "confidence": 0.481,
+            "signed_score": -0.004
         },
         {
-            "headline": "BP pledges to cut costs and borrowing in strategy overhaul",
-            "summary": "Meg O’Neill unveils ‘lasting’ performance plan at capital markets day in New York",
+            "headline": "Far-right German regional premier moves to dismantle public broadcasters",
+            "summary": "AfD leader of Saxony-Anhalt accuses public service media of being ‘woke, anti-German and manipulative’",
             "section": "Top stories",
+            "link": "https://www.ft.com/content/03b48fc7-873f-4b03-886c-a5555da04d9c?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:25 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.909,
+            "signed_score": -0.898
+        },
+        {
+            "headline": "UN readies caretaker secretary-general after election deadlock",
+            "summary": "Global organisation could have a stopgap leader for the first time since the 1960s",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/70246e0d-d604-4bed-be41-e77c4bc28509?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 21:00:50 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.752,
+            "signed_score": -0.17
+        },
+        {
+            "headline": "A little Christmas cheer for stocks",
+            "summary": "Plus, betting on sports in prediction markets",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/23b80ef5-7937-4d0b-bc19-03f0ff35d9ab?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 06:30:04 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.842,
+            "signed_score": 0.129
+        },
+        {
+            "headline": "UK fintech survivors show the value of hard-won self-knowledge",
+            "summary": "Funding Circle, for example, has nearly doubled in value this year",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:24 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.87,
+            "signed_score": 0.858
+        },
+        {
+            "headline": "UK regulator apologises after scrapping car finance redress scheme",
+            "summary": "FCA chief Nikhil Rathi says he is ‘sorry’ for data errors that culminated in watchdog ditching its compensation plan",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:24 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.953,
+            "signed_score": -0.942
+        },
+        {
+            "headline": "EU and UK close to steel tariffs deal, says Brussels trade negotiator",
+            "summary": "Maroš Šefčovič indicates agreement needs to be found on reciprocal exports in ‘mutual adjustment’",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/eda016ec-f37c-49dc-9dff-201f8d81d844?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:15 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.9,
+            "signed_score": 0.884
+        },
+        {
+            "headline": "Asia’s capex supercycle lives on",
+            "summary": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 00:01:03 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.834,
+            "signed_score": 0.76
+        },
+        {
+            "headline": "UK regulator ditches £9.1bn car finance compensation scheme",
+            "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 22:21:59 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.912,
+            "signed_score": -0.899
+        },
+        {
+            "headline": "We wish you a miserable Christmas",
+            "summary": "Why markets must feel more pain for the good times to return",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/d4057925-6f9e-44a5-9596-9017963f7dd1?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 21:00:00 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.692,
+            "signed_score": -0.654
+        },
+        {
+            "headline": "Nigeria conducting ‘witch-hunt’ against ex-petroleum minister, UK court told",
+            "summary": "Barrister for former official says Abuja ultimately wants to charge him over an alleged coup attempt in 2025",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/0049aa96-7352-4714-a0df-0029c54f281c?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 19:47:49 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.802,
+            "signed_score": -0.769
+        },
+        {
+            "headline": "Mercuria loses court claim against ‘Dow Jones of shipping’ over Hormuz losses",
+            "summary": "High Court judge dismisses trading house’s case against Baltic Exchange but says there is ‘realistically arguable’ room for appeal",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/0dfa0c53-0383-49e6-823b-84b350960e45?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 17:00:25 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.9,
+            "signed_score": -0.853
+        },
+        {
+            "headline": "BP to shrink oil output in chief O’Neill’s strategy overhaul",
+            "summary": "CEO lays out plans for restoring investor confidence in UK oil major",
+            "section": "Markets",
             "link": "https://www.ft.com/content/37fa2e9c-9074-439f-bc87-785448890f1d?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 13:38:04 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.538,
-            "signed_score": 0.499
+            "published": "Tue, 15 Dec 2026 16:54:25 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.824,
+            "signed_score": -0.788
         },
         {
-            "headline": "Nvidia gives Amazon ‘buy now, pay later’ deal on chips",
-            "summary": "Meta was also given generous payment terms as the semiconductor giant looks to keep its largest customers happy",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a825f06a-ebb9-42d8-9cae-433dc71b181d?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 05:00:17 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.833,
-            "signed_score": 0.823
+            "headline": "Punting on a Santa rally?",
+            "summary": "All I want for Christmas is equities",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/c72d8afa-3b3f-46ad-a738-8876381d3fcf",
+            "published": "Tue, 15 Dec 2026 13:39:08 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.919,
+            "signed_score": 0.002
         },
         {
             "headline": "Europe’s power solidarity put to the test",
@@ -117,16 +237,6 @@
             "sentiment": "Negative",
             "confidence": 0.642,
             "signed_score": -0.533
-        },
-        {
-            "headline": "UK regulator ditches £9.1bn car finance compensation scheme",
-            "summary": "Financial Conduct Authority will no longer defend legal challenges to under-fire scheme",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/564f67c9-1b47-464a-a7f4-4f64daa6fe71?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 09:30:12 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.912,
-            "signed_score": -0.899
         },
         {
             "headline": "The rise of the chip-dollar",
@@ -209,6 +319,16 @@
             "signed_score": -0.631
         },
         {
+            "headline": "Partners Group blames State Street for fund reporting error",
+            "summary": "Swiss buyout group suffered share price fall on the back of investor withdrawals",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/36793eb0-1add-4ad6-8307-dac69b9f07e6?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 05:00:17 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.972,
+            "signed_score": -0.964
+        },
+        {
             "headline": "Scotland’s financial sector seeks to return to the top table",
             "summary": "Despite remaining home to managers such as Baillie Gifford and Aberdeen, Edinburgh has struggled with industry consolidation",
             "section": "Markets",
@@ -219,124 +339,94 @@
             "signed_score": -0.889
         },
         {
-            "headline": "US stocks sink as ‘Santa rally’ fades",
-            "summary": "Wall Street reverses early gains at start of last full trading week of 2026",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/aa064e99-6c4b-4173-bdac-d3c1f9fa7070?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 21:26:05 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.929,
-            "signed_score": -0.897
-        },
-        {
-            "headline": "Wall Street banks bullish on Anthropic as quiet period ends",
-            "summary": "A total of 46 out of 50 lenders and research groups open coverage with ‘buy’ ratings",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/4a3c8979-9f9e-4fe6-9953-5224e02bf491?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 18:30:36 GMT",
+            "headline": "Every UK household to pay £150 levy to fund the BBC",
+            "summary": "Andy Burnham’s plan for broadcaster leaves him open to the charge that he is raising costs for some struggling with cost of living",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/93285e9e-72e3-44ca-87a7-adbd441e958f?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 08:29:01 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.824,
-            "signed_score": 0.145
+            "confidence": 0.746,
+            "signed_score": -0.002
         },
         {
-            "headline": "How Melrose might wring more out of its private equity suitors",
-            "summary": "Aerospace group expects its free cash flow to quadruple to £600mn by 2029",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/02b92c7f-ef98-4ad1-bab0-3e2b2e48c10a?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 17:28:42 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.945,
-            "signed_score": 0.925
-        },
-        {
-            "headline": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
-            "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 16:49:53 GMT",
+            "headline": "November inflation data adds to case for a BoE December hold",
+            "summary": "Petrol and diesel monthly price declines contribute to a softer-than-expected reading, with few signs of underlying inflation",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/4da0c881-6ed3-4acf-b3ff-7eb116f6f193",
+            "published": "Wed, 16 Dec 2026 07:59:50 GMT",
             "sentiment": "Negative",
-            "confidence": 0.968,
+            "confidence": 0.969,
             "signed_score": -0.955
         },
         {
-            "headline": "North Sea oil is now in the hands of the B-team",
-            "summary": "After BP’s deal with Serica, the second line-up has a chance to outperform the big guns",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/c8131ed3-b2cf-490b-8a24-a3167e096e0e?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 14:45:07 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.872,
-            "signed_score": 0.862
-        },
-        {
-            "headline": "Biggest Middle Eastern oil producers lift output to prewar levels, says Opec",
-            "summary": "Saudi Arabia, UAE and Iraq have raised production despite continued attacks on shipping",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/b2d8c075-6bcd-4dce-ae3f-0cd249a975e1?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 13:00:05 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.951,
-            "signed_score": 0.93
-        },
-        {
-            "headline": "Rio Tinto raises $7bn to turbocharge copper investment",
-            "summary": "Miner announces three asset sales in push to boost copper business and return cash to investors",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ae7c9005-435a-445a-8f85-6f9682b3294c?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 07:59:59 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.922,
-            "signed_score": 0.908
-        },
-        {
-            "headline": "Watchdog warns private equity not to interfere in auditors’ work",
-            "summary": "Comments by securities regulatory group Iosco come as concerns rise over buyout firms’ expansion into accountancy",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/09dad2bf-b8bb-4bd9-b1bb-cd2f5d6a3079?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 07:00:08 GMT",
+            "headline": "Inflation unexpectedly held steady at 3.6% in November",
+            "summary": "Figure comes ahead of Bank of England interest rate decision this week",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 07:33:25 GMT",
             "sentiment": "Negative",
-            "confidence": 0.859,
-            "signed_score": -0.78
+            "confidence": 0.565,
+            "signed_score": -0.513
         },
         {
-            "headline": "Markets are not scared enough",
-            "summary": "Fear is spreading but capitulation is a ways off",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3bac88d9-d504-4993-a8c6-8f86d4f58540?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 06:30:09 GMT",
+            "headline": "Global inflation and interest rates tracker",
+            "summary": "Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 07:21:57 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.702,
-            "signed_score": -0.13
+            "confidence": 0.92,
+            "signed_score": -0.004
         },
         {
-            "headline": "How rating agencies raised grades",
-            "summary": "Plus, Hong Kong lures hedge funds, that vital number and Mozart at Covent Garden",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/bec17da3-9c66-4251-a1e6-48d1f7f8e517?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 06:00:10 GMT",
+            "headline": "FirstFT: US rebuffs Ukraine in fractious G20",
+            "summary": "Also in today’s newsletter: betting on Norwegian bonds, and AI bootleggers",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/1501859f-84c3-4fab-89f7-c89cb2a98079?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:30:12 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.848,
-            "signed_score": 0.118
+            "confidence": 0.761,
+            "signed_score": -0.166
         },
         {
-            "headline": "Hyperscaler valuations are not OK",
-            "summary": "The depreciation illusion that suppresses big-tech’s PE ratios",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3e9d5554-0c97-4af5-99f5-a051fc6078ff",
-            "published": "Mon, 14 Dec 2026 06:00:10 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.482,
-            "signed_score": -0.443
-        },
-        {
-            "headline": "Global regulators intensify scrutiny of hedge fund trading in government bonds",
-            "summary": "Financial Stability Board presents plan to collect data on leveraged trades seen as key risk to financial system",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/00792056-c554-4dae-8ec5-12309e6fc409?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 06:00:10 GMT",
+            "headline": "What climate change can teach us about AI",
+            "summary": "Authorities have failed to rein in the threat posed by one human creation and show no signs of changing their stance for the second",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:06 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.766,
-            "signed_score": -0.075
+            "confidence": 0.713,
+            "signed_score": -0.165
+        },
+        {
+            "headline": "Howard Lutnick: Trump’s hard-charging dealmaker in the hot seat over Nvidia",
+            "summary": "Commerce secretary to face lawmakers over how he allowed advanced AI chips to reach Chinese buyers",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b?syn-25a6b1a6=1",
+            "published": "Wed, 16 Dec 2026 05:00:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.585,
+            "signed_score": -0.207
+        },
+        {
+            "headline": "Trump-Xi bonhomie conceals deep US-China tensions",
+            "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 23:49:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.761,
+            "signed_score": 0.026
+        },
+        {
+            "headline": "How Africa could grow faster",
+            "summary": "The continent has weathered shocks to expand at 4.6 per cent this year, but must do better",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
+            "published": "Tue, 15 Dec 2026 18:17:39 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.832,
+            "signed_score": 0.822
         },
         {
             "headline": "Fed independence triumphs over Trump",
@@ -399,6 +489,16 @@
             "signed_score": -0.886
         },
         {
+            "headline": "Four takeaways from Trump’s G20 summit",
+            "summary": "US president hosts world leaders in Florida with Russia’s Putin appearing via video link",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/9af440e4-dd3f-4926-b934-1978ac7f4a6c",
+            "published": "Tue, 15 Dec 2026 04:55:50 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.915,
+            "signed_score": 0.021
+        },
+        {
             "headline": "Where globalisation is still alive and well",
             "summary": "Anti-globalism is making political advances, but commerce tells another story",
             "section": "Global economy",
@@ -409,6 +509,16 @@
             "signed_score": 0.068
         },
         {
+            "headline": "UK 10-year borrowing costs fall below 5% as oil price drop fuels gilt rally",
+            "summary": "Falling energy prices and weak economic data have prompted traders to decrease their bets on interest rate rises",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/b7c1b001-e551-4887-91d2-f6bb9dc57a13?syn-25a6b1a6=1",
+            "published": "Mon, 14 Dec 2026 16:49:53 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.968,
+            "signed_score": -0.955
+        },
+        {
             "headline": "Can the US and Europe make each other great again?",
             "summary": "Both have struggled to reach a consensus about how to deal with Chinese mercantilism",
             "section": "Global economy",
@@ -417,136 +527,6 @@
             "sentiment": "Negative",
             "confidence": 0.784,
             "signed_score": -0.724
-        },
-        {
-            "headline": "In praise of pointless diplomacy",
-            "summary": "‘Nothing burger’ summits can help to build trust — and four US-China leader-level meetings in a year is unprecedented",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/89664f1a-4c2b-4f86-afa9-efd787585ddb",
-            "published": "Mon, 14 Dec 2026 12:52:15 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.751,
-            "signed_score": 0.175
-        },
-        {
-            "headline": "The trade disasters of 2026 that just didn’t happen",
-            "summary": "The constitutional crises, global food calamities and US-Canada trade wars notable by their absence this year",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/b05eadc0-83ec-4924-8587-a9a260306a46?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 12:31:06 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.868,
-            "signed_score": -0.853
-        },
-        {
-            "headline": "FirstFT: Borrowing against AI chips tops $200bn",
-            "summary": "Also in today’s newsletter: Xi’s warning to Europe and US equities outlook",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/85ef0a94-6027-475b-a020-6115421e675e?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 11:02:05 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.695,
-            "signed_score": 0.273
-        },
-        {
-            "headline": "US-China AI dialogue stalled ahead of Xi-Trump meeting in Miami",
-            "summary": "Rules from Washington on access to chips and Nvidia scandal are complicating talks",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/4c3e92a9-8373-4b33-b30b-1f974cab3d06?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 10:32:32 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.967,
-            "signed_score": -0.959
-        },
-        {
-            "headline": "Xi warns EU against ‘de-Sinicising’ trade as G20 opens",
-            "summary": "Chinese president’s comments include rare acknowledgment of Beijing’s trade ‘imbalances’ with bloc",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 09:10:31 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.417,
-            "signed_score": 0.016
-        },
-        {
-            "headline": "Key Nvidia China partner cuts financing for chip purchases",
-            "summary": "Server supplier H3C halves credit guarantee for subsidiaries’ orders as companies prepare for tighter US controls",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/d465f39d-13d1-492d-8e24-7030dde260b0?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 06:28:40 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.964,
-            "signed_score": -0.952
-        },
-        {
-            "headline": "MPR preview: Bank of England’s December meeting",
-            "summary": "The FT’s guide on what to look out for on December 17",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/443471d8-9e37-4698-b730-93f6fd577ddc",
-            "published": "Mon, 14 Dec 2026 05:30:08 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.938,
-            "signed_score": 0.0
-        },
-        {
-            "headline": "China keeps disappointing even the pessimists",
-            "summary": "The world’s worst-performing major stock market reveals a lot about the country’s problems",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/aa930e3b-a67f-4e36-8bf4-41514d1b7e58?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 05:00:19 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.507,
-            "signed_score": -0.325
-        },
-        {
-            "headline": "Weaker oil prices and pay outlook reduce prospect of BoE rate rise",
-            "summary": "Easing inflationary pressures leave policymakers divided over need for further tightening",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/13aea75a-e02a-41df-8ecd-f671c65c34e2?syn-25a6b1a6=1",
-            "published": "Mon, 14 Dec 2026 05:00:19 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.886,
-            "signed_score": -0.79
-        },
-        {
-            "headline": "National leaders head to Miami",
-            "summary": "G20 summit kicks off in Florida, Lutnick to be grilled on Nvidia, inflation stations",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/398381f7-1115-427e-b30b-af6345633b82?syn-25a6b1a6=1",
-            "published": "Sun, 13 Dec 2026 18:15:08 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.71,
-            "signed_score": -0.686
-        },
-        {
-            "headline": "A year of unintended consequences",
-            "summary": "2026 is a reminder of how simplistic and well-intentioned policies can boomerang",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/d527a12a-28cf-4497-a8c2-d95828b584ce?syn-25a6b1a6=1",
-            "published": "Sun, 13 Dec 2026 12:00:09 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.631,
-            "signed_score": -0.599
-        },
-        {
-            "headline": "Will markets deliver a ‘Santa rally’ this Christmas?",
-            "summary": "Market Questions is the FT’s guide to the week ahead",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/60e601ab-491f-4203-a3ac-46c48cd3e8c6?syn-25a6b1a6=1",
-            "published": "Sun, 13 Dec 2026 12:00:08 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.935,
-            "signed_score": 0.007
-        },
-        {
-            "headline": "‘Listen to Trump, smile, leave’: glitz and low expectations at the Miami G20",
-            "summary": "The president will hold court at his Doral golf course as his standing at home and abroad is at a low point",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/ffe8a0c2-18c3-48aa-bf0d-747102e08cb5?syn-25a6b1a6=1",
-            "published": "Sun, 13 Dec 2026 05:00:17 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.517,
-            "signed_score": -0.402
         }
     ]
 }
