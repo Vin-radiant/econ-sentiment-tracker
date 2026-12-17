@@ -5,28 +5,38 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-17T13:11:02.547388+00:00",
-    "headline_count": 54,
+    "fetched_at": "2026-12-17T22:09:14.120931+00:00",
+    "headline_count": 52,
     "headlines": [
         {
-            "headline": "Trump vetoes bill to release more Epstein files",
-            "summary": "US president says legislation would not ‘result in additional public transparency’",
+            "headline": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
+            "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/ff204306-3043-48f3-b521-2dbd0bdcd169?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 06:41:55 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.7,
-            "signed_score": 0.042
+            "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 21:13:00 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.711,
+            "signed_score": 0.48
         },
         {
-            "headline": "Democrats probe Trump DoJ’s ‘failure’ to investigate Jensen Huang case",
-            "summary": "Jamie Raskin, who is set to lead the House judiciary committee, demands interviews with FBI and justice department officials",
+            "headline": "ECB raises interest rates a quarter point to 2.75%",
+            "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/b236bcdf-80b3-4f05-9e0c-9e54a0e0f125?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 09:45:06 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.578,
-            "signed_score": -0.343
+            "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 16:47:17 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.689,
+            "signed_score": 0.448
+        },
+        {
+            "headline": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
+            "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 20:59:36 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.847,
+            "signed_score": -0.815
         },
         {
             "headline": "Sergey Brin’s remaking of Google",
@@ -39,84 +49,64 @@
             "signed_score": 0.207
         },
         {
-            "headline": "The ghosts of corrections past",
-            "summary": "If things get worse for stocks, the Fed won’t be able to save us",
+            "headline": "AI’s new model: Breaking windows and then getting paid to fix them",
+            "summary": "The cost of defending against proliferating cyber threats will eat into the tech’s much trumpeted economic gains",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 05:00:16 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.824,
-            "signed_score": -0.803
-        },
-        {
-            "headline": "Think the unthinkable and nationalise AI",
-            "summary": "Market forces can’t resolve the financial, ethical and existential risks",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/caba8381-995f-4172-9af9-b5953913eb25",
-            "published": "Thu, 17 Dec 2026 05:00:17 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.538,
-            "signed_score": -0.513
-        },
-        {
-            "headline": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
-            "summary": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 05:00:16 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.866,
-            "signed_score": 0.842
-        },
-        {
-            "headline": "Bank of England holds rates steady at 4%",
-            "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 13:01:48 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.885,
-            "signed_score": -0.816
-        },
-        {
-            "headline": "Philippines’ Sara Duterte removed from vice-presidency after Senate trial",
-            "summary": "Frontrunner for next presidential election barred from public office",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a0dec830-1937-40f0-8519-c58402c6bdfd?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 09:32:30 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.752,
-            "signed_score": -0.737
-        },
-        {
-            "headline": "EU fines TikTok almost €2bn for being too addictive",
-            "summary": "Brussels levies highest digital penalty yet and orders changes to app’s infinite scroll and autoplay functions",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/cdc92a44-2db5-48e3-963c-b3421eb0bb69?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 11:00:07 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.96,
-            "signed_score": -0.949
-        },
-        {
-            "headline": "Gulf states seek their own paths out of Iran crosshairs",
-            "summary": "US allies in the region fear any action by Washington could result in attacks on their territory",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/e58d95df-6c8e-401b-bfba-a960f5e6dcec?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 05:00:17 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.895,
-            "signed_score": -0.88
-        },
-        {
-            "headline": "Alleged conman inserted himself into US-Iran talks",
-            "summary": "Discredited FBI informant Gaurav Srivastava has used US Treasury contacts to present himself as a channel between Washington and Tehran",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/219b5814-aafc-4874-9586-4adc6dd5df82?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 20:30:09 GMT",
+            "link": "https://www.ft.com/content/76e1fe0b-338c-4afb-9da8-17d5bc9f2f33?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 13:49:19 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.809,
-            "signed_score": -0.084
+            "confidence": 0.535,
+            "signed_score": 0.04
+        },
+        {
+            "headline": "Congress overrides Trump’s Epstein bill veto",
+            "summary": "Republican-controlled House and Senate overwhelmingly back legislation to force the release of more files",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/0deb55ce-39e2-401a-a71e-8ff22cd3678c?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 19:30:26 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.479,
+            "signed_score": -0.1
+        },
+        {
+            "headline": "New York passes bill targeting Amazon delivery model",
+            "summary": "Legislation backed by mayor Zohran Mamdani will make it mandatory for delivery operators to be licensed",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/83cd8f09-9775-43af-9fce-d1703a22faf0?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 21:25:11 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.81,
+            "signed_score": 0.164
+        },
+        {
+            "headline": "Cash App owner Block pays nearly $1bn to settle US money laundering probe",
+            "summary": "Company admits criminal conduct over failures to prevent transactions financing offences including child exploitation",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/74f7270a-95e7-4d3d-ab95-21d0ec741f4c?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 21:08:37 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.941,
+            "signed_score": -0.929
+        },
+        {
+            "headline": "Two top Perella Weinberg rainmakers set to depart for rival Evercore",
+            "summary": "Wall Street boutique is struggling to retain talent after the collapse of merger talks with Piper Sandler earlier this year",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/df2d51c3-8037-406d-bfb7-0e2219fe1088?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 20:39:24 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.968,
+            "signed_score": -0.959
+        },
+        {
+            "headline": "FirstFT: Nasdaq soars as AI optimism returns",
+            "summary": "Also in today’s newsletter: Philippine Sara Duterte removed from vice-presidency and Congress overrides Trump veto over Epstein bill",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/e1ec8814-a5fd-4137-a4f8-8ed94122995c?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 21:43:48 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.81,
+            "signed_score": -0.792
         },
         {
             "headline": "Is the market too bearish on oil?",
@@ -159,6 +149,16 @@
             "signed_score": -0.129
         },
         {
+            "headline": "US and UK banks enjoy $2.2tn boost from watered-down capital rules",
+            "summary": "Deregulation drive under Donald Trump follows years of lobbying against financial crisis reforms",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ac36022c-be20-4b5e-943e-bae562df7d25?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 05:00:16 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.866,
+            "signed_score": 0.842
+        },
+        {
             "headline": "BP just made itself a more attractive takeover target",
             "summary": "It may not quite have caught up with its rivals, but that’s hardly surprising given its past strategic blunders",
             "section": "Markets",
@@ -167,6 +167,16 @@
             "sentiment": "Positive",
             "confidence": 0.714,
             "signed_score": 0.673
+        },
+        {
+            "headline": "The ghosts of corrections past",
+            "summary": "If things get worse for stocks, the Fed won’t be able to save us",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 05:00:16 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.824,
+            "signed_score": -0.803
         },
         {
             "headline": "CVC sues rival investors alleging they seized UK outdoor furniture business",
@@ -329,24 +339,54 @@
             "signed_score": 0.129
         },
         {
-            "headline": "UK fintech survivors show the value of hard-won self-knowledge",
-            "summary": "Funding Circle, for example, has nearly doubled in value this year",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3cfc59a2-83e5-4160-836f-aa9e9e0d2c22?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 05:00:24 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.87,
-            "signed_score": 0.858
+            "headline": "US passes bill to ban Chinese cars",
+            "summary": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 16:34:39 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.758,
+            "signed_score": -0.722
         },
         {
-            "headline": "UK regulator apologises after scrapping car finance redress scheme",
-            "summary": "FCA chief Nikhil Rathi says he is ‘sorry’ for data errors that culminated in watchdog ditching its compensation plan",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/00cd2b9f-fe96-44cc-b71d-94fd2b794ed1?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 05:00:24 GMT",
+            "headline": "Bank of England holds rates steady at 4%",
+            "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 16:30:36 GMT",
             "sentiment": "Negative",
-            "confidence": 0.953,
-            "signed_score": -0.942
+            "confidence": 0.885,
+            "signed_score": -0.816
+        },
+        {
+            "headline": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
+            "summary": "Official testified before Congress over how sophisticated AI chips fell into the hands of Chinese companies",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 13:42:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.675,
+            "signed_score": -0.61
+        },
+        {
+            "headline": "The ECB raises rates again and forecasts higher inflation next year",
+            "summary": "The expected move puts the central bank into slightly restrictive territory",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
+            "published": "Thu, 17 Dec 2026 13:32:30 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.888,
+            "signed_score": -0.855
+        },
+        {
+            "headline": "Global inflation and interest rates tracker",
+            "summary": "Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
+            "published": "Thu, 17 Dec 2026 13:31:05 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.92,
+            "signed_score": -0.004
         },
         {
             "headline": "Chinese non-exceptionalism",
@@ -459,16 +499,6 @@
             "signed_score": -0.955
         },
         {
-            "headline": "Global inflation and interest rates tracker",
-            "summary": "Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 07:21:57 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.92,
-            "signed_score": -0.004
-        },
-        {
             "headline": "What should Europe do about China?",
             "summary": "The EU response to the flexing of Chinese economic muscle cannot be purely defensive",
             "section": "Global economy",
@@ -497,56 +527,6 @@
             "sentiment": "Negative",
             "confidence": 0.481,
             "signed_score": -0.004
-        },
-        {
-            "headline": "What climate change can teach us about AI",
-            "summary": "Authorities have failed to rein in the threat posed by one human creation and show no signs of changing their stance for the second",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/165754ca-e984-49ea-9f7e-f99f14c8575c?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 05:00:06 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.713,
-            "signed_score": -0.165
-        },
-        {
-            "headline": "Asia’s capex supercycle lives on",
-            "summary": "Even if spending on AI and infrastructure is softer than expected, countries are stepping up capital spending",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/a03a4ada-a26b-45c3-95d0-6897f04f2c84?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 00:01:03 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.834,
-            "signed_score": 0.76
-        },
-        {
-            "headline": "Trump-Xi bonhomie conceals deep US-China tensions",
-            "summary": "Historic four meetings in 12 months produce plenty of pomp but little substance",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/f704b453-3781-4075-9f4a-dc639f801972?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 23:49:03 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.761,
-            "signed_score": 0.026
-        },
-        {
-            "headline": "How Africa could grow faster",
-            "summary": "The continent has weathered shocks to expand at 4.6 per cent this year, but must do better",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/46fd1786-fe39-4d01-a3e2-d5081d69dc32?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 18:17:39 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.832,
-            "signed_score": 0.822
-        },
-        {
-            "headline": "Fed independence triumphs over Trump",
-            "summary": "US president’s aggressive moves amounted to nothing and he is out of ammunition",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/d6a21f28-5ab1-4731-bed5-9d1cd9525148?syn-25a6b1a6=1",
-            "published": "Tue, 15 Dec 2026 12:30:08 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.487,
-            "signed_score": -0.438
         }
     ]
 }
