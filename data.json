@@ -5,7 +5,7 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-19T17:11:19.765130+00:00",
+    "fetched_at": "2026-12-19T21:22:52.057119+00:00",
     "headline_count": 55,
     "headlines": [
         {
@@ -87,16 +87,6 @@
             "sentiment": "Neutral",
             "confidence": 0.588,
             "signed_score": -0.261
-        },
-        {
-            "headline": "How cyber hackers stole Australia’s Christmas",
-            "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-            "published": "Fri, 18 Dec 2026 21:00:09 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.949,
-            "signed_score": -0.94
         },
         {
             "headline": "Chart of the Week: Lacklustre market returns in a volatile year",
@@ -347,6 +337,16 @@
             "sentiment": "Negative",
             "confidence": 0.949,
             "signed_score": -0.938
+        },
+        {
+            "headline": "How cyber hackers stole Australia’s Christmas",
+            "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+            "published": "Fri, 18 Dec 2026 21:00:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.949,
+            "signed_score": -0.94
         },
         {
             "headline": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
