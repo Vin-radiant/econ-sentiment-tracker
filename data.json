@@ -5,78 +5,58 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-19T05:17:28.117269+00:00",
-    "headline_count": 51,
+    "fetched_at": "2026-12-19T12:15:53.859260+00:00",
+    "headline_count": 54,
     "headlines": [
         {
-            "headline": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-            "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+            "headline": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+            "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 20:44:52 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.546,
-            "signed_score": 0.385
-        },
-        {
-            "headline": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-            "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 23:46:30 GMT",
+            "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:30 GMT",
             "sentiment": "Negative",
-            "confidence": 0.949,
-            "signed_score": -0.938
+            "confidence": 0.895,
+            "signed_score": -0.875
         },
         {
-            "headline": "FT People of the Year: Dario and Daniela Amodei",
-            "summary": "Following the biggest IPO in history, Anthropic’s co-founder siblings are defining the trajectory of AI",
+            "headline": "The big cultural quiz of 2026",
+            "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/879ec638-f7ff-43f3-9409-ca734c639a0a?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 13:00:10 GMT",
+            "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:20 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.831,
-            "signed_score": 0.151
+            "confidence": 0.923,
+            "signed_score": -0.006
         },
         {
-            "headline": "The twisted victory of globalisation",
-            "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+            "headline": "Santa Claude is coming to town. No more checking it twice",
+            "summary": "The end of having to fill in online forms is AI’s greatest gift to us",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
-            "published": "Fri, 18 Dec 2026 16:00:09 GMT",
+            "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:41 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.898,
-            "signed_score": 0.005
+            "confidence": 0.894,
+            "signed_score": 0.067
         },
         {
-            "headline": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
-            "summary": "And it’s already causing some funding market stresses",
+            "headline": "Be a Buffett of ideas",
+            "summary": "Contempt for novelty is even more important in intellectual life than in investment",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
-            "published": "Fri, 18 Dec 2026 12:30:10 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.964,
-            "signed_score": -0.954
+            "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:30 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.911,
+            "signed_score": -0.02
         },
         {
-            "headline": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-            "summary": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
+            "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
+            "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 22:58:07 GMT",
+            "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 11:00:00 GMT",
             "sentiment": "Negative",
-            "confidence": 0.909,
-            "signed_score": -0.891
-        },
-        {
-            "headline": "Cambridge university chancellor investigated over sexual misconduct allegations",
-            "summary": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 22:25:29 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.872,
-            "signed_score": -0.855
+            "confidence": 0.944,
+            "signed_score": -0.934
         },
         {
             "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
@@ -89,14 +69,84 @@
             "signed_score": -0.261
         },
         {
-            "headline": "Robinhood users trading with Grok AI can opt out of human controls",
-            "summary": "Retail-focused brokerages are competing to make AI available to traders",
+            "headline": "China pulls first screenings of ‘Dune: Part Three’",
+            "summary": "Cancellations linked to interview with costume designer who said outfits in the film inspired by the Dalai Lama’s robes",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 18:34:38 GMT",
+            "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 11:39:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.952,
+            "signed_score": -0.943
+        },
+        {
+            "headline": "How cyber hackers stole Australia’s Christmas",
+            "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
+            "published": "Fri, 18 Dec 2026 21:00:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.949,
+            "signed_score": -0.94
+        },
+        {
+            "headline": "Chart of the Week: Lacklustre market returns in a volatile year",
+            "summary": "Stocks provided just a little more return than cash this year",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 10:30:00 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.636,
+            "signed_score": -0.379
+        },
+        {
+            "headline": "Germany’s Diehl family enters race for TK Elevator business",
+            "summary": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 09:35:09 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.833,
+            "signed_score": 0.826
+        },
+        {
+            "headline": "Tidings from ‘A Christmas Carol’ for the IPO market",
+            "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
+            "published": "Sat, 19 Dec 2026 05:00:41 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.874,
-            "signed_score": 0.099
+            "confidence": 0.619,
+            "signed_score": 0.363
+        },
+        {
+            "headline": "Car finance fiasco gives banks an unwanted Christmas gift",
+            "summary": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:40 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.89,
+            "signed_score": -0.878
+        },
+        {
+            "headline": "Anthropic analysts take many paths to non-enlightenment",
+            "summary": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:30 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.822,
+            "signed_score": -0.122
+        },
+        {
+            "headline": "The FT stock picking game reaches a thrilling conclusion",
+            "summary": "It was like the hare and the tortoise — if the hare won",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1",
+            "published": "Sat, 19 Dec 2026 05:00:21 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.897,
+            "signed_score": 0.01
         },
         {
             "headline": "US stocks extend gains after one-day surge",
@@ -117,6 +167,16 @@
             "sentiment": "Negative",
             "confidence": 0.883,
             "signed_score": -0.831
+        },
+        {
+            "headline": "Robinhood users trading with Grok AI can opt out of human controls",
+            "summary": "Retail-focused brokerages are competing to make AI available to traders",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/19e602c3-bd41-4c7c-9541-901cce97d725?syn-25a6b1a6=1",
+            "published": "Fri, 18 Dec 2026 18:34:38 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.874,
+            "signed_score": 0.099
         },
         {
             "headline": "It is back to basics for investors",
@@ -167,6 +227,16 @@
             "sentiment": "Neutral",
             "confidence": 0.536,
             "signed_score": 0.368
+        },
+        {
+            "headline": "Scott Bessent’s ‘stealth QE’ is going into overdrive",
+            "summary": "And it’s already causing some funding market stresses",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/9662c4a1-b4af-405f-b1e5-65d3471a57a7",
+            "published": "Fri, 18 Dec 2026 12:30:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.964,
+            "signed_score": -0.954
         },
         {
             "headline": "Aluminium market squeeze hits manufacturers despite global surplus",
@@ -259,74 +329,24 @@
             "signed_score": -0.929
         },
         {
-            "headline": "US retail investors’ exposure to AI stocks grows to more than a third",
-            "summary": "Concentration of holdings adds to fears that slowdown in the sector could hit American consumers and the wider economy",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/c089cba1-d02f-4198-b13a-80534995808b?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 05:00:13 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.939,
-            "signed_score": -0.896
-        },
-        {
-            "headline": "Private equity investor Hg explores selling software businesses",
-            "summary": "Tech-focused group considers sales of Visma and The Access Group units to return cash to backers",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/0a8b0521-ac31-436c-a545-03541c885a8b?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 05:00:13 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.784,
-            "signed_score": 0.196
-        },
-        {
-            "headline": "Chinese IPO applications plummet 94% in second half",
-            "summary": "Only 15 listing bids accepted for review as regulators seek to limit offerings to support markets",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ff0b6d85-e0b6-4619-a2f8-8f333c016b0e?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 04:02:42 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.97,
-            "signed_score": -0.961
-        },
-        {
-            "headline": "Nasdaq soars as traders pivot back into AI stocks in late-year rally",
-            "summary": "Nvidia leads way higher after weeks of volatile trading on Wall Street",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ad0b0a5c-df5c-404d-94d9-3af2a0d99584?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 21:13:00 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.711,
-            "signed_score": 0.48
-        },
-        {
-            "headline": "Do dead robots bounce?",
-            "summary": "Is it too soon to call an end to the AI market correction?",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/dcb290fc-52ab-4d78-a2e1-208afb701672?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 21:00:00 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.561,
-            "signed_score": -0.533
-        },
-        {
-            "headline": "Is the market too bearish on oil?",
-            "summary": "Brent crude prices have fallen to a four-month low, but traders may be underestimating the potential for another supply shock",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/9e4dd02c-427a-4efd-b92a-b1d263303ad2?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 12:00:02 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.973,
-            "signed_score": -0.961
-        },
-        {
-            "headline": "How the cyber hackers stole Australian Christmas",
-            "summary": "Farmers dump produce and shoppers face gaps on shelves as supermarket Woolworths grapples with IT chaos",
+            "headline": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
+            "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
             "section": "Global economy",
-            "link": "https://www.ft.com/content/b48ce165-7fc3-4e72-97a3-64a7bbca7535",
-            "published": "Fri, 18 Dec 2026 21:00:09 GMT",
+            "link": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
+            "published": "Fri, 18 Dec 2026 23:46:30 GMT",
             "sentiment": "Negative",
-            "confidence": 0.935,
-            "signed_score": -0.926
+            "confidence": 0.949,
+            "signed_score": -0.938
+        },
+        {
+            "headline": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
+            "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
+            "published": "Fri, 18 Dec 2026 20:44:52 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.546,
+            "signed_score": 0.385
         },
         {
             "headline": "Santa pause",
@@ -337,6 +357,16 @@
             "sentiment": "Neutral",
             "confidence": 0.855,
             "signed_score": 0.107
+        },
+        {
+            "headline": "The twisted victory of globalisation",
+            "summary": "America in the Trump-Vance era is more globalised than during the Biden, Obama, Bush and Clinton presidencies",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/36faf739-3143-48fd-ab30-90eb2e0bc630",
+            "published": "Fri, 18 Dec 2026 16:00:09 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.898,
+            "signed_score": 0.005
         },
         {
             "headline": "2026 was the most dangerous year for global shipping in decades",
