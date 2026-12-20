@@ -5,9 +5,79 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-20T05:06:21.313111+00:00",
-    "headline_count": 55,
+    "fetched_at": "2026-12-20T12:23:51.409808+00:00",
+    "headline_count": 57,
     "headlines": [
+        {
+            "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
+            "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 11:00:01 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.965,
+            "signed_score": -0.953
+        },
+        {
+            "headline": "Europe warned of threat to tax revenues from AI revolution",
+            "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.897,
+            "signed_score": -0.877
+        },
+        {
+            "headline": "How Iran fought back",
+            "summary": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
+            "section": "Top stories",
+            "link": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.706,
+            "signed_score": -0.144
+        },
+        {
+            "headline": "Year in a word: P(doom)",
+            "summary": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.9,
+            "signed_score": 0.046
+        },
+        {
+            "headline": "The economics of Manchester United’s decline",
+            "summary": "The fall of a footballing giant reveals the costs of a broken production function",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.662,
+            "signed_score": -0.634
+        },
+        {
+            "headline": "Foie gras, turkey and politics: France gears up for divisive Christmas",
+            "summary": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 05:00:11 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.884,
+            "signed_score": 0.052
+        },
+        {
+            "headline": "Dozens injured in Israel as anti-government protests turn violent",
+            "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 08:41:59 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.874,
+            "signed_score": -0.859
+        },
         {
             "headline": "Vance booed by Republican activists as 2028 shadow campaign heats up",
             "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
@@ -19,64 +89,14 @@
             "signed_score": -0.782
         },
         {
-            "headline": "Iran stand-off threatens to derail US defence bill for first time in 65 years",
-            "summary": "Lawmakers are deadlocked over Democrats’ push to curtail Donald Trump’s military action against the Islamic republic",
+            "headline": "Sovereign wealth funds review UK property investments ahead of new tax",
+            "summary": "Major investors in real estate such as Norway’s Norges Bank Investment Management and Singapore’s GIC consider impact on future projects",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/b008e5bd-df29-46ec-962d-5b5c22b5ca2b?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 11:00:00 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.944,
-            "signed_score": -0.934
-        },
-        {
-            "headline": "The big cultural quiz of 2026",
-            "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:20 GMT",
+            "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.923,
-            "signed_score": -0.006
-        },
-        {
-            "headline": "Santa Claude is coming to town. No more checking it twice",
-            "summary": "The end of having to fill in online forms is AI’s greatest gift to us",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:41 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.894,
-            "signed_score": 0.067
-        },
-        {
-            "headline": "Be a Buffett of ideas",
-            "summary": "Contempt for novelty is even more important in intellectual life than in investment",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:30 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.911,
-            "signed_score": -0.02
-        },
-        {
-            "headline": "Gabriel Attal takes aim at French pensioners in bid for presidency",
-            "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:30 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.895,
-            "signed_score": -0.875
-        },
-        {
-            "headline": "China pulls first screenings of ‘Dune: Part Three’",
-            "summary": "Cancellations linked to interview with costume designer who said outfits in the film were inspired by the Dalai Lama’s robes",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/7ca004e1-27a5-4798-b96a-f49deaa33f8d?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 11:39:02 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.958,
-            "signed_score": -0.95
+            "confidence": 0.597,
+            "signed_score": -0.337
         },
         {
             "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
