@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-20T12:23:51.409808+00:00",
-    "headline_count": 57,
+    "fetched_at": "2026-12-20T21:39:50.218908+00:00",
+    "headline_count": 55,
     "headlines": [
         {
             "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
@@ -29,34 +29,14 @@
             "signed_score": -0.877
         },
         {
-            "headline": "How Iran fought back",
-            "summary": "The US and Israeli assaults have left Tehran badly damaged. But these are the reasons it is still fighting",
+            "headline": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
+            "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
             "section": "Top stories",
-            "link": "https://ig.ft.com/iran-fightback?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.706,
-            "signed_score": -0.144
-        },
-        {
-            "headline": "Year in a word: P(doom)",
-            "summary": "Quasi-statistical attempt to rate humanity’s chances of surviving an AI apocalypse",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/79613771-f00b-4610-b659-63df6dae857a?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.9,
-            "signed_score": 0.046
-        },
-        {
-            "headline": "The economics of Manchester United’s decline",
-            "summary": "The fall of a footballing giant reveals the costs of a broken production function",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
+            "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 20:30:37 GMT",
             "sentiment": "Negative",
-            "confidence": 0.662,
-            "signed_score": -0.634
+            "confidence": 0.541,
+            "signed_score": -0.486
         },
         {
             "headline": "Foie gras, turkey and politics: France gears up for divisive Christmas",
@@ -69,34 +49,64 @@
             "signed_score": 0.052
         },
         {
-            "headline": "Dozens injured in Israel as anti-government protests turn violent",
-            "summary": "Supporters of Benjamin Netanyahu clash with police, block major highway and start fires",
+            "headline": "The economics of Manchester United’s decline",
+            "summary": "The fall of a footballing giant reveals the costs of a broken production function",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/19c4617a-9541-4b41-8fb8-5fffbc22fd95?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 08:41:59 GMT",
+            "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
             "sentiment": "Negative",
-            "confidence": 0.874,
-            "signed_score": -0.859
+            "confidence": 0.662,
+            "signed_score": -0.634
         },
         {
-            "headline": "Vance booed by Republican activists as 2028 shadow campaign heats up",
-            "summary": "Tough reception at Turning Point conference highlights challenge for US vice-president and Marco Rubio as they ponder presidential runs",
+            "headline": "US intelligence points to Russia in deadly Serbian blast",
+            "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/778fbc8e-fcea-45f4-999a-0cc07f0bd93e?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 22:08:57 GMT",
+            "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 18:28:16 GMT",
             "sentiment": "Negative",
-            "confidence": 0.81,
-            "signed_score": -0.782
+            "confidence": 0.822,
+            "signed_score": -0.797
         },
         {
-            "headline": "Sovereign wealth funds review UK property investments ahead of new tax",
-            "summary": "Major investors in real estate such as Norway’s Norges Bank Investment Management and Singapore’s GIC consider impact on future projects",
+            "headline": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
+            "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/2ba074c7-1482-4c4f-a9a8-9b54684b099a?syn-25a6b1a6=1",
+            "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 19:36:20 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.935,
+            "signed_score": -0.921
+        },
+        {
+            "headline": "Record numbers of people fly home for Christmas",
+            "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 18:00:01 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.79,
+            "signed_score": 0.635
+        },
+        {
+            "headline": "No one wants to be Ukraine’s ambassador to Washington",
+            "summary": "Trump’s behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
             "published": "Sun, 20 Dec 2026 05:00:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.921,
+            "signed_score": -0.91
+        },
+        {
+            "headline": "Is the tech sell-off over?",
+            "summary": "Market Questions is the FT’s guide to the week ahead",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.597,
-            "signed_score": -0.337
+            "confidence": 0.907,
+            "signed_score": -0.043
         },
         {
             "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
@@ -339,14 +349,24 @@
             "signed_score": 0.249
         },
         {
-            "headline": "‘Behaviour has to change’: Meg O’Neill’s culture shift inside BP",
-            "summary": "Overly complex management structures and bad investments have held back UK oil major, says group chief",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/df921643-402d-4125-86b3-964076b949f1?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 05:00:23 GMT",
+            "headline": "Serbians to get a new president for Christmas",
+            "summary": "Balkan election, early market closures, US and UK GDP updates",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/a70180e3-e18c-4dba-b4a0-9d59f017a382?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 18:15:01 GMT",
             "sentiment": "Negative",
-            "confidence": 0.945,
-            "signed_score": -0.929
+            "confidence": 0.605,
+            "signed_score": -0.544
+        },
+        {
+            "headline": "There are two affordability crises",
+            "summary": "Households can’t afford daily life and governments cannot afford to protect them",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/a0e40c1a-fa00-434d-83e6-30b7b6156499?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 16:00:01 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.861,
+            "signed_score": -0.844
         },
         {
             "headline": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
@@ -537,46 +557,6 @@
             "sentiment": "Negative",
             "confidence": 0.716,
             "signed_score": -0.488
-        },
-        {
-            "headline": "The ghosts of corrections past",
-            "summary": "If things get worse for stocks, the Fed won’t be able to save us",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/4ee03488-a81c-4dad-91e3-bf3e5d8b79a3?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 05:00:16 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.824,
-            "signed_score": -0.803
-        },
-        {
-            "headline": "Japan interest rates could climb above 2% next year, economists say",
-            "summary": "Expectations of an increase in borrowing costs on Friday turn attention to BoJ’s tightening pace in 2027",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/cb076129-462c-45b9-b0a0-23aa34c68b5c?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 03:51:22 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.852,
-            "signed_score": 0.745
-        },
-        {
-            "headline": "MPR preview: Bank of Japan’s December meeting",
-            "summary": "The FT’s guide on what to look out for on December 18",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
-            "published": "Wed, 16 Dec 2026 18:10:07 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.94,
-            "signed_score": 0.001
-        },
-        {
-            "headline": "Pound sinks after inflation data casts doubt on extent of rate rises",
-            "summary": "Figure of 3.6% for November comes ahead of Bank of England decision this week",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
-            "published": "Wed, 16 Dec 2026 17:12:06 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.821,
-            "signed_score": -0.77
         }
     ]
 }
