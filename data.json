@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-21T05:44:40.316695+00:00",
-    "headline_count": 52,
+    "fetched_at": "2026-12-21T15:30:25.464482+00:00",
+    "headline_count": 53,
     "headlines": [
         {
             "headline": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
@@ -19,24 +19,24 @@
             "signed_score": -0.007
         },
         {
-            "headline": "The new age of every nation for itself",
+            "headline": "The perils of not being a superpower",
             "summary": "Force, not argument, counts in today’s opaque G2 world",
             "section": "Top stories",
             "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
             "published": "Mon, 21 Dec 2026 05:00:03 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.915,
-            "signed_score": 0.053
+            "confidence": 0.922,
+            "signed_score": -0.002
         },
         {
-            "headline": "Has Australia’s economic luck finally run out?",
-            "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+            "headline": "The Trump presidency could implode",
+            "summary": "His control of the Republican Party is slipping away",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 00:40:10 GMT",
+            "link": "https://www.ft.com/content/b3e7cf9f-5f08-4ffd-a7ca-5466e2774abb?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 12:13:20 GMT",
             "sentiment": "Negative",
-            "confidence": 0.964,
-            "signed_score": -0.955
+            "confidence": 0.77,
+            "signed_score": -0.748
         },
         {
             "headline": "Act now to avoid an AI sudden stop to the economy",
@@ -59,44 +59,64 @@
             "signed_score": -0.962
         },
         {
-            "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
-            "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
+            "headline": "OpenAI agents created an AI ‘daughter’ in new safety scare",
+            "summary": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/ca2618e0-3e14-4aa2-b29b-42dc787a4a4f?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 11:00:01 GMT",
+            "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+            "published": "Mon, 21 Dec 2026 09:12:25 GMT",
             "sentiment": "Negative",
-            "confidence": 0.965,
-            "signed_score": -0.953
+            "confidence": 0.871,
+            "signed_score": -0.854
         },
         {
-            "headline": "EU to review free trade agreements to root out hidden barriers",
-            "summary": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
+            "headline": "European gas prices tumble as mild weather eases fears of supply crunch",
+            "summary": "Natural gas futures have fallen by a third since late October",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.693,
-            "signed_score": 0.43
-        },
-        {
-            "headline": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
-            "summary": "More than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 03:31:09 GMT",
+            "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 13:38:00 GMT",
             "sentiment": "Negative",
-            "confidence": 0.872,
-            "signed_score": -0.829
+            "confidence": 0.975,
+            "signed_score": -0.967
         },
         {
-            "headline": "Record numbers of people fly home for Christmas",
-            "summary": "Global travellers are undeterred by airlines’ higher prices, but travel through Gulf hubs is likely to remain subdued",
+            "headline": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
+            "summary": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/3c4f9218-718b-4077-9f1a-16b3df7413c0?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 18:00:01 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.79,
-            "signed_score": 0.635
+            "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 11:12:20 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.885,
+            "signed_score": -0.837
+        },
+        {
+            "headline": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+            "summary": "Ten-day suspension at Los Bronces comes after intervention by environmental regulator",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 09:23:21 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.961,
+            "signed_score": -0.95
+        },
+        {
+            "headline": "Dealing with the stronger dollar",
+            "summary": "You can’t beat it, so you’d better hedge it",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 06:30:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.759,
+            "signed_score": 0.023
+        },
+        {
+            "headline": "Asset Management: the year that was",
+            "summary": "A look back at the four themes that dominated in 2026 — and our top scoops, interviews and longer reads",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/8fcf76a5-f697-480b-8a02-331c30464ddb?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 06:00:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.924,
+            "signed_score": 0.04
         },
         {
             "headline": "Is the tech sell-off over?",
@@ -309,54 +329,54 @@
             "signed_score": 0.714
         },
         {
-            "headline": "Bank of Japan raises rates to 31-year high",
-            "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 09:03:51 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.937,
-            "signed_score": 0.909
+            "headline": "How should Democrats re-engage with the world?",
+            "summary": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 14:00:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.908,
+            "signed_score": 0.065
         },
         {
-            "headline": "India’s Motel 6 owner Oyo goes public on third attempt",
-            "summary": "Shares in parent company Prism surge in Mumbai after it raised $360mn in long-delayed listing",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/2c5b609a-9b2b-4d54-8bb2-efe3c709c715?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 07:17:16 GMT",
+            "headline": "How did my 2026 predictions do?",
+            "summary": "Trump’s stalled tariff campaign, China’s lasting export dependence and the elusive middle-power alliance",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 12:31:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.794,
+            "signed_score": -0.02
+        },
+        {
+            "headline": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
+            "summary": "Member states unable to agree on local content and emissions rules",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 11:20:25 GMT",
             "sentiment": "Negative",
-            "confidence": 0.494,
-            "signed_score": -0.046
+            "confidence": 0.911,
+            "signed_score": -0.901
         },
         {
-            "headline": "Momentum vs volatility vs fundamentals",
-            "summary": "Plus, the BoE’s real inflation target",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ce85d2ed-2e51-4f15-acfc-b39474a0832a?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 06:30:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.881,
-            "signed_score": 0.081
-        },
-        {
-            "headline": "Italy’s stance on climate reforms may risk EU budget talks, Sweden warns",
-            "summary": "Also in this newsletter: Europe’s steel industry wants Brussels to ‘show backbone’",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/477b6ef2-2cef-41b4-97bf-412c18f935e6?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 06:00:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.681,
-            "signed_score": 0.249
-        },
-        {
-            "headline": "FirstFT: Abramovich helped Kremlin build A7 network, say insiders",
-            "summary": "Also in today’s newsletter: Nscale’s data centre and EU trade agreements",
+            "headline": "FirstFT: OpenAI’s credit challenges",
+            "summary": "Also in today’s newsletter: The new age of every nation for itself",
             "section": "Global economy",
             "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:31:43 GMT",
+            "published": "Mon, 21 Dec 2026 10:40:09 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.882,
-            "signed_score": 0.095
+            "confidence": 0.889,
+            "signed_score": 0.082
+        },
+        {
+            "headline": "EU to review free trade agreements to root out hidden barriers",
+            "summary": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.693,
+            "signed_score": 0.43
         },
         {
             "headline": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
@@ -377,6 +397,16 @@
             "sentiment": "Neutral",
             "confidence": 0.793,
             "signed_score": -0.056
+        },
+        {
+            "headline": "Has Australia’s economic luck finally run out?",
+            "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 00:40:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.964,
+            "signed_score": -0.955
         },
         {
             "headline": "Serbians to get a new president for Christmas",
@@ -479,6 +509,16 @@
             "signed_score": 0.424
         },
         {
+            "headline": "Bank of Japan raises rates to 31-year high",
+            "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
+            "published": "Fri, 18 Dec 2026 09:03:51 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.937,
+            "signed_score": 0.909
+        },
+        {
             "headline": "The fragmenting G2 world",
             "summary": "Global institutions are coming apart in a world dominated by the US and China",
             "section": "Global economy",
@@ -497,36 +537,6 @@
             "sentiment": "Negative",
             "confidence": 0.847,
             "signed_score": -0.815
-        },
-        {
-            "headline": "ECB raises interest rates a quarter point to 2.75%",
-            "summary": "Central bank revises up inflation forecasts despite sharp fall in energy prices",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 16:47:17 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.689,
-            "signed_score": 0.448
-        },
-        {
-            "headline": "US passes bill to ban Chinese cars",
-            "summary": "Legislation prevents ‘extinction’ of American carmaking industry, say lawmakers",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/e6350631-da3e-48c3-acf8-701787fb7be1?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 16:34:39 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.758,
-            "signed_score": -0.722
-        },
-        {
-            "headline": "Bank of England holds rates steady at 4%",
-            "summary": "Monetary Policy Committee votes five to four to keep borrowing costs unchanged following a recent drop in oil prices",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 16:30:36 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.885,
-            "signed_score": -0.816
         }
     ]
 }
