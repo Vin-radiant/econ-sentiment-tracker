@@ -5,9 +5,59 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-20T21:39:50.218908+00:00",
-    "headline_count": 55,
+    "fetched_at": "2026-12-21T05:44:40.316695+00:00",
+    "headline_count": 52,
     "headlines": [
+        {
+            "headline": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
+            "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/81145e9f-60c9-48e9-9015-5d350969cbbc?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:04 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.882,
+            "signed_score": -0.007
+        },
+        {
+            "headline": "The new age of every nation for itself",
+            "summary": "Force, not argument, counts in today’s opaque G2 world",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.915,
+            "signed_score": 0.053
+        },
+        {
+            "headline": "Has Australia’s economic luck finally run out?",
+            "summary": "Inflation, rising interest rates, plunging house prices and low productivity paint a grim picture for 2027",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/e3e83639-086c-47c1-97d6-02b31f2eb291?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 00:40:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.964,
+            "signed_score": -0.955
+        },
+        {
+            "headline": "Act now to avoid an AI sudden stop to the economy",
+            "summary": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.526,
+            "signed_score": -0.382
+        },
+        {
+            "headline": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+            "summary": "Development for Anthropic in West Virginia has been held up amid financing and environmental troubles",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:04 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.97,
+            "signed_score": -0.962
+        },
         {
             "headline": "OpenAI faces harsher demands from lenders as doubts about its future grow",
             "summary": "ChatGPT maker is being offered stricter terms because of ballooning losses and spending",
@@ -19,64 +69,24 @@
             "signed_score": -0.953
         },
         {
-            "headline": "Europe warned of threat to tax revenues from AI revolution",
-            "summary": "Governments must ‘urgently’ game-plan how they would replace income from labour if more jobs are automated, experts warn",
+            "headline": "EU to review free trade agreements to root out hidden barriers",
+            "summary": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/7be3e3f9-4015-4adf-b2e2-fb513081e4b8?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.897,
-            "signed_score": -0.877
+            "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.693,
+            "signed_score": 0.43
         },
         {
-            "headline": "Is ‘Doomsday’ a big enough hit to save Disney’s ageing Avengers?",
-            "summary": "Questions remain over whether the Hollywood studio can continue to rely on revenue from the superhero franchise",
+            "headline": "Singapore auctions Hermès handbags, jewellery and supercars seized from money launderers",
+            "summary": "More than 200 properties, dozens of cars and cash recovered from international gang that funnelled $2.3bn through city-state",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/a9297b37-50b7-476b-9e6e-a853bba8138c?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 20:30:37 GMT",
+            "link": "https://www.ft.com/content/9e4a959c-3067-44ae-a41c-13abfbbbb9a0?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 03:31:09 GMT",
             "sentiment": "Negative",
-            "confidence": 0.541,
-            "signed_score": -0.486
-        },
-        {
-            "headline": "Foie gras, turkey and politics: France gears up for divisive Christmas",
-            "summary": "Presidential candidates arm supporters for festive dinner table debates ahead of wide-open 2027 presidential election",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/25f78881-262a-4393-836e-08d777bb4e1b?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 05:00:11 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.884,
-            "signed_score": 0.052
-        },
-        {
-            "headline": "The economics of Manchester United’s decline",
-            "summary": "The fall of a footballing giant reveals the costs of a broken production function",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.662,
-            "signed_score": -0.634
-        },
-        {
-            "headline": "US intelligence points to Russia in deadly Serbian blast",
-            "summary": "Belgrade is reluctant to blame its traditional ally Moscow for the explosion ahead of presidential elections on December 27",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/62bc5695-3346-4886-86ac-966604afb562?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 18:28:16 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.822,
-            "signed_score": -0.797
-        },
-        {
-            "headline": "Hizbollah supporters mobilise in central Beirut, deepening government stand-off",
-            "summary": "One man was killed after a gunman opened fire on the Iran-backed militant group’s followers",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/bda7bfbd-bb32-4816-ab83-0f5774e9f28a?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 19:36:20 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.935,
-            "signed_score": -0.921
+            "confidence": 0.872,
+            "signed_score": -0.829
         },
         {
             "headline": "Record numbers of people fly home for Christmas",
@@ -87,16 +97,6 @@
             "sentiment": "Positive",
             "confidence": 0.79,
             "signed_score": 0.635
-        },
-        {
-            "headline": "No one wants to be Ukraine’s ambassador to Washington",
-            "summary": "Trump’s behaviour means Zelenskyy is struggling to fill one of his most important diplomatic posts",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/85828544-660c-428b-b5a5-9d38202e6a82?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 05:00:02 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.921,
-            "signed_score": -0.91
         },
         {
             "headline": "Is the tech sell-off over?",
@@ -349,6 +349,36 @@
             "signed_score": 0.249
         },
         {
+            "headline": "FirstFT: Abramovich helped Kremlin build A7 network, say insiders",
+            "summary": "Also in today’s newsletter: Nscale’s data centre and EU trade agreements",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:31:43 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.882,
+            "signed_score": 0.095
+        },
+        {
+            "headline": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
+            "summary": "Much-vaunted efforts to deepen ties with US in digital sector have run into sand, says BritishAmerican Business",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:12 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.964,
+            "signed_score": -0.953
+        },
+        {
+            "headline": "Israeli PM Eisenkot prepares to meet with US President Trump",
+            "summary": "In the wake of anti-government protests across Israel, the country's newly elected leader will meet his US counterpart in Florida",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/cd77a621-da72-47e7-8016-5f85f890134b?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.793,
+            "signed_score": -0.056
+        },
+        {
             "headline": "Serbians to get a new president for Christmas",
             "summary": "Balkan election, early market closures, US and UK GDP updates",
             "section": "Global economy",
@@ -367,6 +397,16 @@
             "sentiment": "Negative",
             "confidence": 0.861,
             "signed_score": -0.844
+        },
+        {
+            "headline": "The economics of Manchester United’s decline",
+            "summary": "The fall of a footballing giant reveals the costs of a broken production function",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/b63daae0-adcd-47b0-85c7-ae3bd61925f7?syn-25a6b1a6=1",
+            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.662,
+            "signed_score": -0.634
         },
         {
             "headline": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
@@ -487,76 +527,6 @@
             "sentiment": "Negative",
             "confidence": 0.885,
             "signed_score": -0.816
-        },
-        {
-            "headline": "Lutnick spars with US lawmakers in fiery hearing over Nvidia scandal",
-            "summary": "Official testified before Congress over how sophisticated AI chips fell into the hands of Chinese companies",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 13:42:07 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.675,
-            "signed_score": -0.61
-        },
-        {
-            "headline": "The ECB raises rates again and forecasts higher inflation next year",
-            "summary": "The expected move puts the central bank into slightly restrictive territory",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/cf98e7a3-ebf2-4cae-9ddd-8236ce59b7bd",
-            "published": "Thu, 17 Dec 2026 13:32:30 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.888,
-            "signed_score": -0.855
-        },
-        {
-            "headline": "Global inflation and interest rates tracker",
-            "summary": "Explore the latest data on consumer price inflation (CPI) and central bank policy rates across major economies",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/088d3368-bb8b-4ff3-9df7-a7680d4d81b2?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 13:31:05 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.92,
-            "signed_score": -0.004
-        },
-        {
-            "headline": "Chinese non-exceptionalism",
-            "summary": "Beijing’s turn from capitalism to statism has not brought greater economic benefits to China’s citizens, says Yasheng Huang",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/ee0138ed-5246-4cab-9e71-d727df3e227b?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 11:00:07 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.939,
-            "signed_score": 0.921
-        },
-        {
-            "headline": "FirstFT: Trump vetoes bill to release more Epstein files",
-            "summary": "Also in today’s newsletter: China confirms trade truce and Burnham’s 10-year plan for Britain",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/a1fa2f3b-dd2b-4669-ba9f-aa8534237dc4?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 10:51:44 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.878,
-            "signed_score": 0.042
-        },
-        {
-            "headline": "China signals extension of US trade war truce",
-            "summary": "Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/3c0ab26b-4e82-4f1a-ac42-af2f9279d9ea?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 10:04:44 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.645,
-            "signed_score": -0.199
-        },
-        {
-            "headline": "Europe’s monetary plumbing",
-            "summary": "Plus, the tightening US job market",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/d7d65b4f-bce8-44ab-89ef-91538baa852c?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 06:30:06 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.716,
-            "signed_score": -0.488
         }
     ]
 }
