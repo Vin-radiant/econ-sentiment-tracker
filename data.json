@@ -5,9 +5,19 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-21T15:30:25.464482+00:00",
-    "headline_count": 53,
+    "fetched_at": "2026-12-22T00:39:58.542598+00:00",
+    "headline_count": 56,
     "headlines": [
+        {
+            "headline": "US lawmakers vote for sweeping controls on AI chip exports to China",
+            "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 23:11:12 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.741,
+            "signed_score": -0.612
+        },
         {
             "headline": "Abramovich helped Kremlin build sanctions-busting network, say insiders",
             "summary": "Oligarch and former owner of Chelsea FC played crucial role in rise of A7, a money-laundering enterprise that is Russia’s main foreign payments channel",
@@ -39,14 +49,34 @@
             "signed_score": -0.748
         },
         {
-            "headline": "Act now to avoid an AI sudden stop to the economy",
-            "summary": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+            "headline": "OpenAI agents created an AI ‘daughter’ in new safety scare",
+            "summary": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
+            "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
+            "published": "Mon, 21 Dec 2026 09:12:25 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.871,
+            "signed_score": -0.854
+        },
+        {
+            "headline": "The woeful role of AI in Britain’s 10-year plan",
+            "summary": "Andy Burnham may have changed his mind about its importance, but he hasn’t gone far enough",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/1f60edc8-3a9b-4632-b3f2-bb8ad04c146f",
+            "published": "Mon, 21 Dec 2026 13:37:48 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.526,
-            "signed_score": -0.382
+            "confidence": 0.689,
+            "signed_score": -0.198
+        },
+        {
+            "headline": "Musk and SpaceX donation to Trump Accounts could top $20bn",
+            "summary": "Gifted shares in aerospace company stand to become second-largest philanthropic gift on record",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/f3c17260-3955-4ae3-96f8-0a94ab97c3f8?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 21:59:01 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.701,
+            "signed_score": 0.693
         },
         {
             "headline": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
@@ -59,44 +89,44 @@
             "signed_score": -0.962
         },
         {
-            "headline": "OpenAI agents created an AI ‘daughter’ in new safety scare",
-            "summary": "Lab halted internal exercise after finding agents had ‘sought to preserve aspects of their identity’",
+            "headline": "UN to appoint its first interim leader in more than 60 years",
+            "summary": "Veteran official Catherine Pollard to serve as secretary-general for two months after Security Council powers fail to agree on long-term holder of the role",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/2af2ea79-00f5-4151-aab3-a82b988c46fd",
-            "published": "Mon, 21 Dec 2026 09:12:25 GMT",
+            "link": "https://www.ft.com/content/bc6036b8-57df-4bbb-a890-f940e60cfc40?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 22:26:16 GMT",
             "sentiment": "Negative",
-            "confidence": 0.871,
-            "signed_score": -0.854
+            "confidence": 0.633,
+            "signed_score": -0.612
+        },
+        {
+            "headline": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
+            "summary": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 19:28:28 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.961,
+            "signed_score": -0.951
         },
         {
             "headline": "European gas prices tumble as mild weather eases fears of supply crunch",
             "summary": "Natural gas futures have fallen by a third since late October",
-            "section": "Top stories",
+            "section": "Markets",
             "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 13:38:00 GMT",
+            "published": "Mon, 21 Dec 2026 17:37:58 GMT",
             "sentiment": "Negative",
             "confidence": 0.975,
             "signed_score": -0.967
         },
         {
-            "headline": "Pedro Sánchez sparks fury by pardoning ally as he leaves office",
-            "summary": "Outgoing Spanish premier reduces punishment for former attorney-general convicted of leaking information about boyfriend of PM’s rival",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 11:12:20 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.885,
-            "signed_score": -0.837
-        },
-        {
-            "headline": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
-            "summary": "Ten-day suspension at Los Bronces comes after intervention by environmental regulator",
+            "headline": "Argentina taps China facility to ease debt repayment concerns",
+            "summary": "Economy minister says $17bn bond repayments are covered after prolonged sell-off",
             "section": "Markets",
-            "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 09:23:21 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.961,
-            "signed_score": -0.95
+            "link": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 17:23:49 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.915,
+            "signed_score": 0.875
         },
         {
             "headline": "Dealing with the stronger dollar",
@@ -319,14 +349,24 @@
             "signed_score": -0.057
         },
         {
-            "headline": "Bank of Japan raises rates amid inflation pressure and yen weakness",
-            "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
-            "published": "Fri, 18 Dec 2026 09:38:35 GMT",
+            "headline": "China is strengthening the plumbing for global use of the renminbi",
+            "summary": "London is playing a key role in the development of offshore hubs for the currency",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+            "published": "Tue, 22 Dec 2026 00:01:02 GMT",
             "sentiment": "Positive",
-            "confidence": 0.838,
-            "signed_score": 0.714
+            "confidence": 0.802,
+            "signed_score": 0.795
+        },
+        {
+            "headline": "EU and UK approve plan to delay EV tariffs",
+            "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 15:29:39 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.895,
+            "signed_score": -0.854
         },
         {
             "headline": "How should Democrats re-engage with the world?",
@@ -367,6 +407,16 @@
             "sentiment": "Neutral",
             "confidence": 0.889,
             "signed_score": 0.082
+        },
+        {
+            "headline": "Act now to avoid an AI sudden stop to the economy",
+            "summary": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.526,
+            "signed_score": -0.382
         },
         {
             "headline": "EU to review free trade agreements to root out hidden barriers",
@@ -509,34 +559,14 @@
             "signed_score": 0.424
         },
         {
-            "headline": "Bank of Japan raises rates to 31-year high",
-            "summary": "Quarter-point increase comes as Japanese inflation accelerates to its quickest pace in a year",
+            "headline": "Bank of Japan raises rates amid inflation pressure and yen weakness",
+            "summary": "Policy rates at 1.5% mark a 31-year high following Friday’s move",
             "section": "Global economy",
-            "link": "https://www.ft.com/content/d7637fa3-197f-4c83-9b13-5ce3d6488898?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 09:03:51 GMT",
+            "link": "https://www.ft.com/content/71e0f823-6fbe-4731-b1f7-c0f290ac9b8b",
+            "published": "Fri, 18 Dec 2026 09:38:35 GMT",
             "sentiment": "Positive",
-            "confidence": 0.937,
-            "signed_score": 0.909
-        },
-        {
-            "headline": "The fragmenting G2 world",
-            "summary": "Global institutions are coming apart in a world dominated by the US and China",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/76befb67-a397-42d6-925e-700a8690a5d0?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 05:00:23 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.915,
-            "signed_score": -0.903
-        },
-        {
-            "headline": "Lutnick blames Bessent and other Trump officials over Nvidia scandal",
-            "summary": "US attorney-general casts doubt on commerce secretary’s claim that the suspected spy Alice Huang will soon be indicted",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/76c7daff-165c-48a3-9091-5a840f5c0579?syn-25a6b1a6=1",
-            "published": "Thu, 17 Dec 2026 20:59:36 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.847,
-            "signed_score": -0.815
+            "confidence": 0.838,
+            "signed_score": 0.714
         }
     ]
 }
