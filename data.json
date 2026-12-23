@@ -5,18 +5,18 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-23T06:05:17.736942+00:00",
-    "headline_count": 53,
+    "fetched_at": "2026-12-23T13:53:26.138924+00:00",
+    "headline_count": 52,
     "headlines": [
         {
-            "headline": "Anthropic’s internal controls insufficient to detect ‘rogue’ AI agents, study finds",
-            "summary": "Researchers at METR say tech company’s most advanced models are capable of sabotaging internal oversight",
+            "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+            "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/20bb3042-cc31-44fa-b5a6-cdc2c728fe46?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 19:00:15 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.617,
-            "signed_score": -0.215
+            "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 12:00:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.967,
+            "signed_score": -0.952
         },
         {
             "headline": "The stock market winners and losers of 2026",
@@ -49,6 +49,16 @@
             "signed_score": -0.078
         },
         {
+            "headline": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+            "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 11:00:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.916,
+            "signed_score": -0.9
+        },
+        {
             "headline": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
             "summary": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
             "section": "Top stories",
@@ -59,14 +69,14 @@
             "signed_score": 0.253
         },
         {
-            "headline": "Rheinmetall boss loses €4mn betting on his own company",
-            "summary": "Armin Papperger bought more shares in 2026 even as the defence group suffered a series of setbacks",
+            "headline": "Altria makes final offer to buy Imperial Brands",
+            "summary": "Takeover bid of £40 a share for London-listed company comes after four previous proposals were rebuffed",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/4e526d29-604c-48ba-9ff7-90fa8c75c975?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:04 GMT",
+            "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
+            "published": "Wed, 23 Dec 2026 13:37:25 GMT",
             "sentiment": "Positive",
-            "confidence": 0.559,
-            "signed_score": 0.354
+            "confidence": 0.749,
+            "signed_score": 0.634
         },
         {
             "headline": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
@@ -79,14 +89,44 @@
             "signed_score": 0.055
         },
         {
-            "headline": "Bank of Korea staff vow ‘all-out war’ as government confirms relocation plan",
-            "summary": "Central bank argues it needs to be close to financial institutions in Seoul, while government is pushing for regional development",
+            "headline": "Brussels moves to ‘reset’ ties with Israel",
+            "summary": "European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/14b9284d-d695-4181-9170-3ea171a21ad4?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 03:42:30 GMT",
+            "link": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 13:18:56 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.917,
+            "signed_score": 0.888
+        },
+        {
+            "headline": "Looking back at our 2026 predictions",
+            "summary": "And a few for 2027",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 06:30:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.934,
+            "signed_score": 0.012
+        },
+        {
+            "headline": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
+            "summary": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.744,
+            "signed_score": -0.052
+        },
+        {
+            "headline": "Capex is set to slow. That is a potential warning sign for earnings",
+            "summary": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
+            "published": "Wed, 23 Dec 2026 05:00:12 GMT",
             "sentiment": "Negative",
-            "confidence": 0.591,
-            "signed_score": -0.535
+            "confidence": 0.96,
+            "signed_score": -0.941
         },
         {
             "headline": "Chinese investors pile back into US stocks",
@@ -289,64 +329,24 @@
             "signed_score": 0.826
         },
         {
-            "headline": "Tidings from ‘A Christmas Carol’ for the IPO market",
-            "summary": "The two core objectives of a flotation — providing liquidity and broadening ownership — are increasingly detached",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/f7cf3827-5dce-4575-892d-7e7de22b889b",
-            "published": "Sat, 19 Dec 2026 05:00:41 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.619,
-            "signed_score": 0.363
-        },
-        {
-            "headline": "Car finance fiasco gives banks an unwanted Christmas gift",
-            "summary": "The nuanced problems with motor finance were ill-suited to a one-size-fits-all solution",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/de3084d4-381c-4006-a98a-11d2fc3fd1ea?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:40 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.89,
-            "signed_score": -0.878
-        },
-        {
-            "headline": "Anthropic analysts take many paths to non-enlightenment",
-            "summary": "The maker of the Claude chatbot’s value hangs on things no mortal can know",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/238a4ffc-f479-4e30-ad72-9981c53b6369?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:30 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.822,
-            "signed_score": -0.122
-        },
-        {
-            "headline": "The FT stock picking game reaches a thrilling conclusion",
-            "summary": "It was like the hare and the tortoise — if the hare won",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/85a32ded-39cb-4f80-9375-9a19f7bc26a5?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 05:00:21 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.897,
-            "signed_score": 0.01
-        },
-        {
-            "headline": "US stocks extend gains after one-day surge",
-            "summary": "Wall Street reverses early losses to add to Thursday’s big rally",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ac21d00c-5b60-4c5b-8d37-207ae080376f?syn-25a6b1a6=1",
-            "published": "Fri, 18 Dec 2026 21:06:15 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.798,
-            "signed_score": 0.675
-        },
-        {
             "headline": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
-            "summary": "Also in today’s newsletter: Trump-Eisenkot meeting and stock market winners",
+            "summary": "Also in today’s newsletter: Trump-Eisenkot meeting, and the stock market winners of 2026",
             "section": "Global economy",
             "link": "https://www.ft.com/content/fcbfc36b-b574-4803-b7f5-20d927a76b93?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:31:29 GMT",
+            "published": "Wed, 23 Dec 2026 10:38:42 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.671,
-            "signed_score": -0.257
+            "confidence": 0.753,
+            "signed_score": -0.179
+        },
+        {
+            "headline": "Bank of England to raise rates in February and then pause in a central scenario",
+            "summary": "Read the BoE’s December forecast from the FT’s Monetary Policy Radar team",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/18c39e5f-577e-4636-b65a-4c583ba0436a",
+            "published": "Wed, 23 Dec 2026 05:30:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.919,
+            "signed_score": 0.017
         },
         {
             "headline": "A year of economic progress and pitfalls",
@@ -527,16 +527,6 @@
             "sentiment": "Negative",
             "confidence": 0.964,
             "signed_score": -0.953
-        },
-        {
-            "headline": "The perils of not being a superpower",
-            "summary": "Force, not argument, counts in today’s opaque G2 world",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/89f2b611-a420-43ae-9972-32396f5e834e?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:00:03 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.922,
-            "signed_score": -0.002
         }
     ]
 }
