@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-23T13:53:26.138924+00:00",
-    "headline_count": 52,
+    "fetched_at": "2026-12-23T23:00:34.313982+00:00",
+    "headline_count": 51,
     "headlines": [
         {
             "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
@@ -19,14 +19,14 @@
             "signed_score": -0.952
         },
         {
-            "headline": "The stock market winners and losers of 2026",
-            "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+            "headline": "Why it takes 36 months to build a Patriot interceptor",
+            "summary": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:13 GMT",
+            "link": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 05:00:04 GMT",
             "sentiment": "Positive",
-            "confidence": 0.889,
-            "signed_score": 0.869
+            "confidence": 0.833,
+            "signed_score": 0.82
         },
         {
             "headline": "Clint Eastwood, actor and director, 1930-2026",
@@ -39,44 +39,24 @@
             "signed_score": 0.061
         },
         {
-            "headline": "2026 was a year of extremes",
-            "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
+            "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
+            "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 18:04:47 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.755,
-            "signed_score": -0.078
-        },
-        {
-            "headline": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-            "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 11:00:02 GMT",
+            "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 19:28:30 GMT",
             "sentiment": "Negative",
-            "confidence": 0.916,
-            "signed_score": -0.9
+            "confidence": 0.467,
+            "signed_score": -0.116
         },
         {
-            "headline": "McKinsey curbs ‘mindless’ AI spending by consultants as costs soar",
-            "summary": "Move underlines dilemma between encouraging employees to embrace the technology while grappling with rapid rise in bills",
+            "headline": "US and China agree 6-month extension to trade truce",
+            "summary": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/0698c2d4-97f8-4730-b086-435755c6535b?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:03 GMT",
+            "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 21:28:25 GMT",
             "sentiment": "Positive",
-            "confidence": 0.58,
-            "signed_score": 0.253
-        },
-        {
-            "headline": "Altria makes final offer to buy Imperial Brands",
-            "summary": "Takeover bid of £40 a share for London-listed company comes after four previous proposals were rebuffed",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a025b30b-49d4-401d-928b-99ee12a9ea49",
-            "published": "Wed, 23 Dec 2026 13:37:25 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.749,
-            "signed_score": 0.634
+            "confidence": 0.473,
+            "signed_score": 0.408
         },
         {
             "headline": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
@@ -89,14 +69,34 @@
             "signed_score": 0.055
         },
         {
-            "headline": "Brussels moves to ‘reset’ ties with Israel",
-            "summary": "European Commission says it has agreed ‘roadmap’ to restore frayed ties after change of government in Israel",
+            "headline": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
+            "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/564fb416-f3cd-4a58-bb9c-b5724c8bea23?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 13:18:56 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.917,
-            "signed_score": 0.888
+            "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 11:00:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.916,
+            "signed_score": -0.9
+        },
+        {
+            "headline": "PwC international executives rush to limit damage from Japan accounting fraud",
+            "summary": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 01:07:43 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.944,
+            "signed_score": -0.932
+        },
+        {
+            "headline": "In tomorrow’s markets, what will abide?",
+            "summary": "The leaders of digital monopolies see their golden age slipping away",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 14:34:42 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.766,
+            "signed_score": -0.128
         },
         {
             "headline": "Looking back at our 2026 predictions",
@@ -107,6 +107,16 @@
             "sentiment": "Neutral",
             "confidence": 0.934,
             "signed_score": 0.012
+        },
+        {
+            "headline": "The stock market winners and losers of 2026",
+            "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 05:00:13 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.889,
+            "signed_score": 0.869
         },
         {
             "headline": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
@@ -309,24 +319,14 @@
             "signed_score": -0.261
         },
         {
-            "headline": "Chart of the Week: Lacklustre market returns in a volatile year",
-            "summary": "Stocks provided just a little more return than cash this year",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/12b90adc-bca7-447f-b8fa-636c121a5c2d?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 10:30:00 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.636,
-            "signed_score": -0.379
-        },
-        {
-            "headline": "Germany’s Diehl family enters race for TK Elevator business",
-            "summary": "Industrialist group seeks to diversify business in deal that has attracted global private equity firms",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/70964d13-4dc0-4261-ac57-c332c480e996?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 09:35:09 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.833,
-            "signed_score": 0.826
+            "headline": "Bank of Japan to stick with quarterly rate rises for now",
+            "summary": "Read the BoJ’s December forecast from the FT’s Monetary Policy Radar team",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/8d077fa2-434a-4299-801a-f5de8c48f4f5",
+            "published": "Wed, 23 Dec 2026 14:30:06 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.911,
+            "signed_score": -0.004
         },
         {
             "headline": "FirstFT: Anthropic’s AI agent guardrails are insufficient, study warns",
@@ -347,6 +347,16 @@
             "sentiment": "Neutral",
             "confidence": 0.919,
             "signed_score": 0.017
+        },
+        {
+            "headline": "2026 was a year of extremes",
+            "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
+            "published": "Tue, 22 Dec 2026 18:04:47 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.755,
+            "signed_score": -0.078
         },
         {
             "headline": "A year of economic progress and pitfalls",
@@ -507,26 +517,6 @@
             "sentiment": "Neutral",
             "confidence": 0.526,
             "signed_score": -0.382
-        },
-        {
-            "headline": "EU to review free trade agreements to root out hidden barriers",
-            "summary": "Maroš Šefčovič tells FT that Brussels wants to avoid a repeat of its €1bn-a-day deficit with China with other countries",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/ee7e6b66-1ce8-4332-a127-f5903b5d11e0?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.693,
-            "signed_score": 0.43
-        },
-        {
-            "headline": "UK-US trade pact has ‘stalled’ in crucial areas, warns business group",
-            "summary": "Much-vaunted efforts to deepen ties with US in digital sector have run into sand, says BritishAmerican Business",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/ae8dfb0d-dee3-45bd-92de-3c9758e23d65?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:00:12 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.964,
-            "signed_score": -0.953
         }
     ]
 }
