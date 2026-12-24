@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-24T06:11:02.162261+00:00",
-    "headline_count": 47,
+    "fetched_at": "2026-12-24T13:57:34.377013+00:00",
+    "headline_count": 51,
     "headlines": [
         {
             "headline": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
@@ -22,7 +22,7 @@
             "headline": "The SpaceX moonshot | FT Film",
             "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+            "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
             "published": "Thu, 24 Dec 2026 05:01:35 GMT",
             "sentiment": "Neutral",
             "confidence": 0.909,
@@ -39,14 +39,14 @@
             "signed_score": -0.946
         },
         {
-            "headline": "Global trade: a nativity story",
-            "summary": "The Markangel Carney, the three wise men and a Starlink in the east",
+            "headline": "Democrats acquire the ‘Jesus-speak secret sauce’",
+            "summary": "Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:17 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.909,
-            "signed_score": 0.043
+            "link": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:09 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.639,
+            "signed_score": 0.627
         },
         {
             "headline": "Trump family crypto ventures hard hit in digital assets slump",
@@ -69,14 +69,24 @@
             "signed_score": -0.116
         },
         {
-            "headline": "US eyes $45bn windfall from EU ban on Russian LNG",
-            "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+            "headline": "Embattled asset managers notch up record dealmaking streak",
+            "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:27 GMT",
+            "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 13:00:08 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.933,
+            "signed_score": 0.907
+        },
+        {
+            "headline": "Russia and Ukraine begin holiday ceasefire",
+            "summary": "Conflict slows but both sides report violations of truce brokered by US President Donald Trump",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/354a790d-58e5-4005-a0dc-b43c4704367c?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 11:40:08 GMT",
             "sentiment": "Negative",
-            "confidence": 0.661,
-            "signed_score": -0.549
+            "confidence": 0.764,
+            "signed_score": -0.659
         },
         {
             "headline": "SpaceX confirms it slowed satellite communication system in Ukraine",
@@ -89,24 +99,24 @@
             "signed_score": 0.442
         },
         {
-            "headline": "US and China agree 6-month extension to trade truce",
-            "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+            "headline": "US eyes $45bn windfall from EU ban on Russian LNG",
+            "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:28:15 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.518,
-            "signed_score": 0.323
+            "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:27 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.661,
+            "signed_score": -0.549
         },
         {
-            "headline": "Is this the end for Nvidia in China?",
-            "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 01:04:15 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.797,
-            "signed_score": -0.713
+            "headline": "Carlsberg and Pernod chase growth in India with stock market listings",
+            "summary": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 06:07:06 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.924,
+            "signed_score": 0.902
         },
         {
             "headline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
@@ -119,16 +129,6 @@
             "signed_score": -0.923
         },
         {
-            "headline": "An FT podcast pick: Try Unhedged",
-            "summary": "The Unhedged 2026 year-end quiz",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.92,
-            "signed_score": 0.036
-        },
-        {
             "headline": "This year’s stock market winners are…",
             "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
             "section": "Markets",
@@ -137,6 +137,16 @@
             "sentiment": "Neutral",
             "confidence": 0.874,
             "signed_score": 0.009
+        },
+        {
+            "headline": "An FT podcast pick: Try Unhedged",
+            "summary": "The Unhedged 2026 year-end quiz",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.92,
+            "signed_score": 0.036
         },
         {
             "headline": "In tomorrow’s markets, what will abide?",
@@ -289,24 +299,24 @@
             "signed_score": -0.516
         },
         {
-            "headline": "Indian stocks reverse all of year’s losses on ‘anti-AI trade’",
-            "summary": "Investors fleeing global tech rout lift market from one of world’s worst performers to flat for 2026",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/eeeb63b5-ffcd-4fb1-9e59-ab2dc2bca602?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 01:40:53 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.841,
-            "signed_score": -0.715
+            "headline": "US and China agree 6-month extension to trade truce",
+            "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:28:15 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.518,
+            "signed_score": 0.323
         },
         {
-            "headline": "China is strengthening the plumbing for global use of the renminbi",
-            "summary": "London is playing a key role in the development of offshore hubs for the currency",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
-            "published": "Tue, 22 Dec 2026 00:01:02 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.802,
-            "signed_score": 0.795
+            "headline": "Hark! The Markangel Carney sings",
+            "summary": "A global trade nativity story with three wise men and a Starlink in the east",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:17 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.918,
+            "signed_score": 0.037
         },
         {
             "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
@@ -327,6 +337,16 @@
             "sentiment": "Neutral",
             "confidence": 0.805,
             "signed_score": -0.097
+        },
+        {
+            "headline": "Is this the end for Nvidia in China?",
+            "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 01:04:15 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.797,
+            "signed_score": -0.713
         },
         {
             "headline": "Bank of Japan to stick with quarterly rate rises for now",
@@ -469,6 +489,16 @@
             "signed_score": -0.612
         },
         {
+            "headline": "China is strengthening the plumbing for global use of the renminbi",
+            "summary": "London is playing a key role in the development of offshore hubs for the currency",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
+            "published": "Tue, 22 Dec 2026 00:01:02 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.802,
+            "signed_score": 0.795
+        },
+        {
             "headline": "EU and UK approve plan to delay EV tariffs",
             "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
             "section": "Global economy",
@@ -477,6 +507,16 @@
             "sentiment": "Negative",
             "confidence": 0.895,
             "signed_score": -0.854
+        },
+        {
+            "headline": "How should Democrats re-engage with the world?",
+            "summary": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
+            "published": "Mon, 21 Dec 2026 14:00:02 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.908,
+            "signed_score": 0.065
         }
     ]
 }
