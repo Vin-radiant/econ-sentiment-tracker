@@ -5,38 +5,58 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-23T23:00:34.313982+00:00",
-    "headline_count": 51,
+    "fetched_at": "2026-12-24T06:11:02.162261+00:00",
+    "headline_count": 47,
     "headlines": [
         {
-            "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-            "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+            "headline": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
+            "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 12:00:07 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.967,
-            "signed_score": -0.952
-        },
-        {
-            "headline": "Why it takes 36 months to build a Patriot interceptor",
-            "summary": "Lockheed is ‘on a war footing’ to boost missile supplies after Iran war depletes stocks",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/eb962b8c-4aff-4a61-b6ba-38376061ff4d?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:04 GMT",
+            "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
+            "published": "Thu, 24 Dec 2026 05:00:18 GMT",
             "sentiment": "Positive",
-            "confidence": 0.833,
-            "signed_score": 0.82
+            "confidence": 0.572,
+            "signed_score": 0.25
         },
         {
-            "headline": "Clint Eastwood, actor and director, 1930-2026",
-            "summary": "After making his name in westerns and action flicks, he later became an Oscar-winning director — and mayor of Carmel",
+            "headline": "The SpaceX moonshot | FT Film",
+            "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/493faa5e-5ad7-458f-98d6-a6fcc601a1db?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 02:33:55 GMT",
+            "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+            "published": "Thu, 24 Dec 2026 05:01:35 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.871,
-            "signed_score": 0.061
+            "confidence": 0.909,
+            "signed_score": 0.065
+        },
+        {
+            "headline": "Tokyo’s dying nightlife",
+            "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 01:00:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.954,
+            "signed_score": -0.946
+        },
+        {
+            "headline": "Global trade: a nativity story",
+            "summary": "The Markangel Carney, the three wise men and a Starlink in the east",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/fd7ce2be-d82f-4cf4-8257-104afb831021?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:17 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.909,
+            "signed_score": 0.043
+        },
+        {
+            "headline": "Trump family crypto ventures hard hit in digital assets slump",
+            "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:18 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.964,
+            "signed_score": -0.956
         },
         {
             "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
@@ -49,44 +69,74 @@
             "signed_score": -0.116
         },
         {
+            "headline": "US eyes $45bn windfall from EU ban on Russian LNG",
+            "summary": "US ambassador to Belgium Bill White tells the FT that there is a ‘huge gap’ that America is going to fill",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/dc06fb37-a001-4710-bc43-ad726bc495ae?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:27 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.661,
+            "signed_score": -0.549
+        },
+        {
+            "headline": "SpaceX confirms it slowed satellite communication system in Ukraine",
+            "summary": "Elon Musk’s group acknowledges for the first time that it restricted the war-torn country’s use of its Starshield system",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 23:40:38 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.489,
+            "signed_score": 0.442
+        },
+        {
             "headline": "US and China agree 6-month extension to trade truce",
-            "summary": "Treasury secretary Scott Bessent says the two nations agree to move Busan Agreement expiration to July",
+            "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
             "section": "Top stories",
             "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 21:28:25 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.473,
-            "signed_score": 0.408
-        },
-        {
-            "headline": "Andreessen Horowitz has invested in ‘nudify’ apps and sex chatbots",
-            "summary": "Influential venture capital firm’s portfolio includes companies that offer explicit images, including AI-generated bikini or lingerie snaps",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:22 GMT",
+            "published": "Thu, 24 Dec 2026 05:28:15 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.919,
-            "signed_score": 0.055
+            "confidence": 0.518,
+            "signed_score": 0.323
         },
         {
-            "headline": "PwC boss sparked concern by downing whiskey on stage with Jensen Huang",
-            "summary": "Paul Griggs’ behaviour in front of hundreds of colleagues came weeks before Nvidia scandal erupted",
+            "headline": "Is this the end for Nvidia in China?",
+            "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/ce4a3982-07a0-4d68-9eed-19e109665276?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 11:00:02 GMT",
+            "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 01:04:15 GMT",
             "sentiment": "Negative",
-            "confidence": 0.916,
-            "signed_score": -0.9
+            "confidence": 0.797,
+            "signed_score": -0.713
         },
         {
-            "headline": "PwC international executives rush to limit damage from Japan accounting fraud",
-            "summary": "Big Four accounting firm has repeatedly refused to sign off Nidec’s financial results",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/f5970bd7-1b66-427c-8b71-086f508b6278?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 01:07:43 GMT",
+            "headline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
+            "summary": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:27 GMT",
             "sentiment": "Negative",
-            "confidence": 0.944,
-            "signed_score": -0.932
+            "confidence": 0.947,
+            "signed_score": -0.923
+        },
+        {
+            "headline": "An FT podcast pick: Try Unhedged",
+            "summary": "The Unhedged 2026 year-end quiz",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.92,
+            "signed_score": 0.036
+        },
+        {
+            "headline": "This year’s stock market winners are…",
+            "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.874,
+            "signed_score": 0.009
         },
         {
             "headline": "In tomorrow’s markets, what will abide?",
@@ -97,6 +147,16 @@
             "sentiment": "Neutral",
             "confidence": 0.766,
             "signed_score": -0.128
+        },
+        {
+            "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
+            "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 12:00:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.967,
+            "signed_score": -0.952
         },
         {
             "headline": "Looking back at our 2026 predictions",
@@ -249,74 +309,24 @@
             "signed_score": 0.795
         },
         {
-            "headline": "Anglo American shuts Chilean copper mine as pollution crisis deepens",
-            "summary": "Ten-day suspension at the Los Bronces facility comes after intervention by environmental regulator",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/621d9e30-1398-4878-bb28-896f7359279a?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 19:28:28 GMT",
+            "headline": "China’s export curbs on mini jet engines punish Ukraine’s war effort",
+            "summary": "Kyiv officials and defence manufacturers say Chinese trade regime is harder on Ukraine than on Russian companies",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/54a70def-fd70-4950-bea6-4cfa0bd42def?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:09 GMT",
             "sentiment": "Negative",
-            "confidence": 0.961,
-            "signed_score": -0.951
+            "confidence": 0.958,
+            "signed_score": -0.945
         },
         {
-            "headline": "European gas prices tumble as mild weather eases fears of supply crunch",
-            "summary": "Natural gas futures have fallen by a third since late October",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/95b375bd-b6f1-4fcb-be4f-50483e6d0e2f?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 17:37:58 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.975,
-            "signed_score": -0.967
-        },
-        {
-            "headline": "Argentina taps China facility to ease debt repayment concerns",
-            "summary": "Economy minister says $17bn bond repayments are covered after prolonged sell-off",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/88969316-94c9-46b3-8f46-048ba145a61b?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 17:23:49 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.915,
-            "signed_score": 0.875
-        },
-        {
-            "headline": "Dealing with the stronger dollar",
-            "summary": "You can’t beat it, so you’d better hedge it",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/0f6086bf-9eaf-485a-9f51-38ca17e00553?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 06:30:02 GMT",
+            "headline": "Is the world heading for a debt crisis?",
+            "summary": "Ray Dalio explains how countries 'go broke'",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/e4eafd46-f367-4f7a-a854-5c14efe076b7?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.759,
-            "signed_score": 0.023
-        },
-        {
-            "headline": "Asset Management: the year that was",
-            "summary": "A look back at the four themes that dominated in 2026 — and our top scoops, interviews and longer reads",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/8fcf76a5-f697-480b-8a02-331c30464ddb?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 06:00:03 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.924,
-            "signed_score": 0.04
-        },
-        {
-            "headline": "Is the tech sell-off over?",
-            "summary": "Market Questions is the FT’s guide to the week ahead",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3ddbd7f4-b1d8-4caa-b22e-88fc77e8cd07?syn-25a6b1a6=1",
-            "published": "Sun, 20 Dec 2026 12:00:01 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.907,
-            "signed_score": -0.043
-        },
-        {
-            "headline": "US soldier who bet on Maduro capture convicted in Polymarket trading case",
-            "summary": "Special forces operative made more than $400,000 from prediction market trades on Venezuela raid",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3178036f-87d0-46f1-a764-baf274cf7a27?syn-25a6b1a6=1",
-            "published": "Sat, 19 Dec 2026 14:25:15 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.588,
-            "signed_score": -0.261
+            "confidence": 0.805,
+            "signed_score": -0.097
         },
         {
             "headline": "Bank of Japan to stick with quarterly rate rises for now",
@@ -467,56 +477,6 @@
             "sentiment": "Negative",
             "confidence": 0.895,
             "signed_score": -0.854
-        },
-        {
-            "headline": "How should Democrats re-engage with the world?",
-            "summary": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 14:00:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.908,
-            "signed_score": 0.065
-        },
-        {
-            "headline": "How did my 2026 predictions do?",
-            "summary": "Trump’s stalled tariff campaign, China’s lasting export dependence and the elusive middle-power alliance",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/53d07ab0-2b4d-4483-b56d-ac6951073aad?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 12:31:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.794,
-            "signed_score": -0.02
-        },
-        {
-            "headline": "EU talks on ‘Made in Europe’ rules and car emissions collapse",
-            "summary": "Member states unable to agree on local content and emissions rules",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/7c31aa7f-32fc-499b-b81a-7deeeb57137e?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 11:20:25 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.911,
-            "signed_score": -0.901
-        },
-        {
-            "headline": "FirstFT: OpenAI’s credit challenges",
-            "summary": "Also in today’s newsletter: The new age of every nation for itself",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/eca8131b-dd44-40d0-ab55-0aacf6393432?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 10:40:09 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.889,
-            "signed_score": 0.082
-        },
-        {
-            "headline": "Act now to avoid an AI sudden stop to the economy",
-            "summary": "There are as yet no credible ‘circuit breakers’ ready to deploy if crisis management becomes necessary",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/9a13f226-2d90-4e5c-88bf-c7ed5d59f8e9?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 05:00:13 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.526,
-            "signed_score": -0.382
         }
     ]
 }
