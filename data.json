@@ -5,8 +5,8 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-25T06:06:56.700145+00:00",
-    "headline_count": 50,
+    "fetched_at": "2026-12-25T13:52:39.469114+00:00",
+    "headline_count": 51,
     "headlines": [
         {
             "headline": "Wine investors toast gains after three years in the red",
@@ -19,14 +19,14 @@
             "signed_score": 0.929
         },
         {
-            "headline": "Can Oxford’s great library adapt to the AI era?",
+            "headline": "‘Technologies come and go’: inside Oxford’s great library",
             "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
             "section": "Top stories",
             "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
             "published": "Fri, 25 Dec 2026 05:00:09 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.725,
-            "signed_score": 0.257
+            "confidence": 0.797,
+            "signed_score": 0.18
         },
         {
             "headline": "There’s a reason we return to old films at Christmas",
@@ -49,6 +49,36 @@
             "signed_score": -0.821
         },
         {
+            "headline": "Suite spot: how 5-star hotels are bucking luxury downturn",
+            "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.667,
+            "signed_score": -0.479
+        },
+        {
+            "headline": "Amazon opens door to AI shopping assistants despite ad revenue threat",
+            "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 11:00:08 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.709,
+            "signed_score": 0.7
+        },
+        {
+            "headline": "Spectacular Northern Lights draw tourists during dark Nordic winter",
+            "summary": "Norway and Iceland are among the countries experiencing a boom in visitors hoping to see the aurora borealis",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/338a835d-8787-47e4-a572-646c9b0bd20d?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:18 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.527,
+            "signed_score": 0.434
+        },
+        {
             "headline": "Trump set to impose export controls on AI chips to China",
             "summary": "President says he will not veto the legislation even though it will ‘cause lots of problems’ amid fragile trade truce",
             "section": "Top stories",
@@ -61,32 +91,12 @@
         {
             "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
             "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
-            "section": "Top stories",
+            "section": "Markets",
             "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
             "published": "Fri, 25 Dec 2026 05:00:18 GMT",
             "sentiment": "Negative",
             "confidence": 0.792,
             "signed_score": -0.622
-        },
-        {
-            "headline": "KPMG global bosses approve bailout of scandal-hit Australia business",
-            "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 18:13:50 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.673,
-            "signed_score": -0.377
-        },
-        {
-            "headline": "Suite spot: how 5-star hotels are bucking luxury downturn",
-            "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
-            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.667,
-            "signed_score": -0.479
         },
         {
             "headline": "Former BP boss lined up as chair of trading house Mercuria",
