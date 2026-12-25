@@ -5,48 +5,48 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-24T22:58:53.743346+00:00",
-    "headline_count": 52,
+    "fetched_at": "2026-12-25T06:06:56.700145+00:00",
+    "headline_count": 50,
     "headlines": [
         {
-            "headline": "KPMG global bosses approve bailout of scandal-hit Australia business",
-            "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
+            "headline": "Wine investors toast gains after three years in the red",
+            "summary": "Michael Burry’s endorsement helps restore confidence in market for vintage champagne and burgundy",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 18:13:50 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.673,
-            "signed_score": -0.377
-        },
-        {
-            "headline": "Inside Moderna’s cancer vaccine factory",
-            "summary": "The US drugmaker’s oncology ambitions are sky-high. Can it pull them off?",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a181e32e-45a1-44bc-879e-3fe273dd0007?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:09 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.81,
-            "signed_score": 0.16
-        },
-        {
-            "headline": "Democrats acquire the ‘Jesus-speak secret sauce’",
-            "summary": "Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:09 GMT",
+            "link": "https://www.ft.com/content/2d1b119a-1bb0-496f-bd37-99b7246084e0?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:18 GMT",
             "sentiment": "Positive",
-            "confidence": 0.639,
-            "signed_score": 0.627
+            "confidence": 0.945,
+            "signed_score": 0.929
         },
         {
-            "headline": "Tokyo’s dying nightlife",
-            "summary": "Inflation and growing abstinence among salarymen are forcing many ‘izakaya’ to close",
+            "headline": "Can Oxford’s great library adapt to the AI era?",
+            "summary": "As technology reshapes learning, the Bodleian remains committed to the benefits of paper, silence and scholarly community",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/fd97e9af-dd0b-497a-a5ed-28dc792d672e?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 01:00:07 GMT",
+            "link": "https://www.ft.com/content/1e5a58b7-654c-4abc-931c-a4e69424f444?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.725,
+            "signed_score": 0.257
+        },
+        {
+            "headline": "There’s a reason we return to old films at Christmas",
+            "summary": "This is the season for temporarily liberating ourselves from the tyranny of the new",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/b2e4dc72-af16-46d4-8bde-b4e7d7ee10c5",
+            "published": "Fri, 25 Dec 2026 05:00:18 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.822,
+            "signed_score": -0.032
+        },
+        {
+            "headline": "How the Gulf conflict reshaped the global airline map",
+            "summary": "Airspace closures and rerouted flights have led to carriers adding millions of extra miles and billions to their costs",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/c2af9c85-6309-4352-8c4b-81d9dcb165a7?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
             "sentiment": "Negative",
-            "confidence": 0.954,
-            "signed_score": -0.946
+            "confidence": 0.854,
+            "signed_score": -0.821
         },
         {
             "headline": "Trump set to impose export controls on AI chips to China",
@@ -59,39 +59,39 @@
             "signed_score": -0.675
         },
         {
-            "headline": "Is this the end for Nvidia in China?",
-            "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+            "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+            "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 01:04:15 GMT",
+            "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:18 GMT",
             "sentiment": "Negative",
-            "confidence": 0.797,
-            "signed_score": -0.713
+            "confidence": 0.792,
+            "signed_score": -0.622
         },
         {
-            "headline": "Democrats say they will oppose any US military action in Cuba",
-            "summary": "Donald Trump has escalated the rhetoric against the communist island and weighed launching strikes",
+            "headline": "KPMG global bosses approve bailout of scandal-hit Australia business",
+            "summary": "Funding is designed to stem a partner exodus after revelations about misuse of confidential audit information",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/dac1d333-9042-486a-9dfe-6a31e3aacdf1?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 16:33:57 GMT",
+            "link": "https://www.ft.com/content/005b7a16-976c-4f55-8b95-74246e56f652?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 18:13:50 GMT",
             "sentiment": "Negative",
-            "confidence": 0.661,
-            "signed_score": -0.603
+            "confidence": 0.673,
+            "signed_score": -0.377
         },
         {
-            "headline": "Trump family crypto ventures hard hit in digital assets slump",
-            "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+            "headline": "Suite spot: how 5-star hotels are bucking luxury downturn",
+            "summary": "Prices at world’s most opulent destinations soar even as high-end fashion labels struggle with weaker demand",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:18 GMT",
+            "link": "https://www.ft.com/content/3dbeb85c-6d1f-43d0-bca5-5f2704f2e2ab?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
             "sentiment": "Negative",
-            "confidence": 0.964,
-            "signed_score": -0.956
+            "confidence": 0.667,
+            "signed_score": -0.479
         },
         {
             "headline": "Former BP boss lined up as chair of trading house Mercuria",
             "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
-            "section": "Top stories",
+            "section": "Markets",
             "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
             "published": "Thu, 24 Dec 2026 16:27:17 GMT",
             "sentiment": "Neutral",
@@ -147,6 +147,16 @@
             "sentiment": "Positive",
             "confidence": 0.572,
             "signed_score": 0.25
+        },
+        {
+            "headline": "Trump family crypto ventures hard hit in digital assets slump",
+            "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:18 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.964,
+            "signed_score": -0.956
         },
         {
             "headline": "An FT podcast pick: Try Unhedged",
@@ -299,24 +309,14 @@
             "signed_score": 0.068
         },
         {
-            "headline": "Italian agribusiness group explores London IPO of international division",
-            "summary": "Parent company of Bonifiche Ferraresi is seeking capital to fund expansion in Africa and South America",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/1f036a60-fe7d-4dc8-ac7d-47b6ec0fe20e?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 05:00:23 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.736,
-            "signed_score": 0.727
-        },
-        {
-            "headline": "Lion Finance proves London’s deal traffic runs both ways",
-            "summary": "Amid all the departures from the city, there are still bright spots",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/4f6bc00e-c238-471b-95a0-911a632e1363?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 05:00:23 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.783,
-            "signed_score": 0.75
+            "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
+            "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.965,
+            "signed_score": -0.948
         },
         {
             "headline": "US and China agree 6-month extension to trade truce",
@@ -357,6 +357,16 @@
             "sentiment": "Neutral",
             "confidence": 0.805,
             "signed_score": -0.097
+        },
+        {
+            "headline": "Is this the end for Nvidia in China?",
+            "summary": "New US export controls on AI chips make the outlook for Jensen Huang’s company even dimmer",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/4d424279-6fb1-4ca0-92f1-57cb9ab4a1ef?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 01:04:15 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.797,
+            "signed_score": -0.713
         },
         {
             "headline": "Bank of Japan to stick with quarterly rate rises for now",
@@ -497,36 +507,6 @@
             "sentiment": "Negative",
             "confidence": 0.741,
             "signed_score": -0.612
-        },
-        {
-            "headline": "China is strengthening the plumbing for global use of the renminbi",
-            "summary": "London is playing a key role in the development of offshore hubs for the currency",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/f3d50c16-8f2e-46bc-b437-6c8cdcafb47d",
-            "published": "Tue, 22 Dec 2026 00:01:02 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.802,
-            "signed_score": 0.795
-        },
-        {
-            "headline": "EU and UK approve plan to delay EV tariffs",
-            "summary": "Pair opened loopholes in post-Brexit trade deal to avoid 10% levies on cars moving between the two markets",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/3c932902-fe96-4f42-ae8c-053b21b58246?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 15:29:39 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.895,
-            "signed_score": -0.854
-        },
-        {
-            "headline": "How should Democrats re-engage with the world?",
-            "summary": "The future isn’t just for the US or China to shape — the ‘middle powers’ will have a say too",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/6178c2c0-653e-4dc0-a6fb-823d6d183b8b?syn-25a6b1a6=1",
-            "published": "Mon, 21 Dec 2026 14:00:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.908,
-            "signed_score": 0.065
         }
     ]
 }
