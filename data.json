@@ -5,18 +5,18 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-26T13:11:08.648047+00:00",
-    "headline_count": 54,
+    "fetched_at": "2026-12-26T21:54:01.172326+00:00",
+    "headline_count": 53,
     "headlines": [
         {
-            "headline": "China on course for $300bn tax record after crackdown on wealthy",
-            "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+            "headline": "Global real house prices suffer longest losing streak since 2008",
+            "summary": "Rises in interest rates and strains on household budgets have put pressure on property markets in many economies",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
-            "published": "Sat, 26 Dec 2026 05:00:20 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.863,
-            "signed_score": 0.834
+            "link": "https://www.ft.com/content/0ab543a7-7afb-4aa5-b743-95408def1759?syn-25a6b1a6=1",
+            "published": "Sat, 26 Dec 2026 14:00:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.97,
+            "signed_score": -0.96
         },
         {
             "headline": "The wild year in the world’s hottest stock market",
@@ -53,20 +53,10 @@
             "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
             "section": "Top stories",
             "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
-            "published": "Sat, 26 Dec 2026 09:33:47 GMT",
+            "published": "Sat, 26 Dec 2026 13:23:33 GMT",
             "sentiment": "Negative",
             "confidence": 0.939,
             "signed_score": -0.929
-        },
-        {
-            "headline": "Finland says downed object was probably a Russian cruise missile",
-            "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6?syn-25a6b1a6=1",
-            "published": "Fri, 25 Dec 2026 23:29:11 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.874,
-            "signed_score": -0.83
         },
         {
             "headline": "Amazon falls further behind Starlink in satellite internet race",
@@ -87,6 +77,16 @@
             "sentiment": "Positive",
             "confidence": 0.724,
             "signed_score": 0.708
+        },
+        {
+            "headline": "China on course for $300bn tax record after crackdown on wealthy",
+            "summary": "Beijing has stepped up enforcement in 2026 to boost central government revenues",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/9e6def1b-13f7-42bb-899a-a4dd7c20beda?syn-25a6b1a6=1",
+            "published": "Sat, 26 Dec 2026 05:00:20 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.863,
+            "signed_score": 0.834
         },
         {
             "headline": "Luxury yachts prove no safe harbour from cyber attack",
@@ -219,16 +219,6 @@
             "signed_score": -0.956
         },
         {
-            "headline": "An FT podcast pick: Try Unhedged",
-            "summary": "The Unhedged 2026 year-end quiz",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.92,
-            "signed_score": 0.036
-        },
-        {
             "headline": "This year’s stock market winners are…",
             "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
             "section": "Markets",
@@ -237,6 +227,16 @@
             "sentiment": "Neutral",
             "confidence": 0.874,
             "signed_score": 0.009
+        },
+        {
+            "headline": "An FT podcast pick: Try Unhedged",
+            "summary": "The Unhedged 2026 year-end quiz",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.92,
+            "signed_score": 0.036
         },
         {
             "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
@@ -537,16 +537,6 @@
             "sentiment": "Neutral",
             "confidence": 0.568,
             "signed_score": 0.384
-        },
-        {
-            "headline": "How China is manufacturing a new world order",
-            "summary": "Investment is helping Beijing to win the battle for influence in developing countries",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/825e2460-83eb-4091-ad58-23ea8f1a6c26?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 05:00:05 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.662,
-            "signed_score": 0.652
         }
     ]
 }
