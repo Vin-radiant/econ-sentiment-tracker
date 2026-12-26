@@ -5,7 +5,7 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-26T05:58:02.530686+00:00",
+    "fetched_at": "2026-12-26T13:11:08.648047+00:00",
     "headline_count": 54,
     "headlines": [
         {
@@ -49,6 +49,16 @@
             "signed_score": -0.915
         },
         {
+            "headline": "Russia launches missile strikes on Ukraine as ceasefire ends",
+            "summary": "At least one person killed and 13 injured as parts of Kyiv were left without power and water",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/5ae852fa-4c64-4db0-a5c4-2fde23e9162e",
+            "published": "Sat, 26 Dec 2026 09:33:47 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.939,
+            "signed_score": -0.929
+        },
+        {
             "headline": "Finland says downed object was probably a Russian cruise missile",
             "summary": "Incursions into Nato airspace come as Moscow marks end of Ukraine Christmas ceasefire with missile attack on Kyiv",
             "section": "Top stories",
@@ -67,16 +77,6 @@
             "sentiment": "Neutral",
             "confidence": 0.772,
             "signed_score": -0.083
-        },
-        {
-            "headline": "Amazon opens door to AI shopping assistants despite ad revenue threat",
-            "summary": "The ecommerce giant is partnering with AI agent Instinct to recommend Amazon products, and discussing tie-ins with Meta and OpenAI",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/6489947b-c3c4-41b2-a175-f8d1b5427191?syn-25a6b1a6=1",
-            "published": "Fri, 25 Dec 2026 11:00:08 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.709,
-            "signed_score": 0.7
         },
         {
             "headline": "Saab: the Swedish defence champion riding Europe’s rearmament wave",
@@ -219,16 +219,6 @@
             "signed_score": -0.956
         },
         {
-            "headline": "This year’s stock market winners are…",
-            "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.874,
-            "signed_score": 0.009
-        },
-        {
             "headline": "An FT podcast pick: Try Unhedged",
             "summary": "The Unhedged 2026 year-end quiz",
             "section": "Markets",
@@ -237,6 +227,16 @@
             "sentiment": "Neutral",
             "confidence": 0.92,
             "signed_score": 0.036
+        },
+        {
+            "headline": "This year’s stock market winners are…",
+            "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.874,
+            "signed_score": 0.009
         },
         {
             "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
@@ -327,6 +327,16 @@
             "sentiment": "Negative",
             "confidence": 0.962,
             "signed_score": -0.952
+        },
+        {
+            "headline": "Mexico’s drive to build a chip sector on back of AI boom",
+            "summary": "US infrastructure spending is fuelling a surge in Mexican tech exports, but the country wants a bigger share of the rewards",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/07765ca9-1f3a-4a12-be50-782b84ca906e?syn-25a6b1a6=1",
+            "published": "Sat, 26 Dec 2026 05:00:10 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.941,
+            "signed_score": 0.928
         },
         {
             "headline": "US chip controls would cause ‘massive shocks’ to supply chains, warns China",
@@ -537,16 +547,6 @@
             "sentiment": "Positive",
             "confidence": 0.662,
             "signed_score": 0.652
-        },
-        {
-            "headline": "US lawmakers vote for sweeping controls on AI chip exports to China",
-            "summary": "Bipartisan support for legislation is a rebuke to the Trump administration’s handling of the Nvidia scandal",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/e517cb5f-6522-4c66-af47-6707fc99d8ae?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 00:55:14 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.741,
-            "signed_score": -0.612
         }
     ]
 }
