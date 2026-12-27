@@ -5,28 +5,28 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-27T13:24:16.286909+00:00",
-    "headline_count": 54,
+    "fetched_at": "2026-12-27T22:20:22.635370+00:00",
+    "headline_count": 52,
     "headlines": [
         {
-            "headline": "Wall Street’s value stocks beat growth by widest margin in decades",
-            "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+            "headline": "AI debt insurance cost surges to record level",
+            "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+            "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 17:00:00 GMT",
             "sentiment": "Positive",
-            "confidence": 0.925,
-            "signed_score": 0.893
+            "confidence": 0.943,
+            "signed_score": 0.911
         },
         {
-            "headline": "Inside Ukraine’s $12bn scam call centre industry",
-            "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
+            "headline": "US builds up military presence near Cuba as speculation of strike mounts",
+            "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/7d3612fb-a1e5-4bb0-bb82-91c6a6107d0b?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+            "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 20:13:52 GMT",
             "sentiment": "Negative",
-            "confidence": 0.486,
-            "signed_score": -0.457
+            "confidence": 0.566,
+            "signed_score": -0.296
         },
         {
             "headline": "Japan’s infrastructure ‘time bombs’",
@@ -49,24 +49,24 @@
             "signed_score": 0.117
         },
         {
-            "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
-            "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
+            "headline": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
+            "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
-            "published": "Sun, 27 Dec 2026 10:27:15 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.895,
-            "signed_score": -0.878
+            "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 19:00:00 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.878,
+            "signed_score": 0.802
         },
         {
-            "headline": "Gazans repay loans for destroyed homes",
-            "summary": "Palestinian banks are deducting payments for assets that often no longer exist",
+            "headline": "Wall Street’s value stocks beat growth by widest margin in decades",
+            "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/3dd84a97-024b-432b-8898-f6f4cbd0a6d6?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:11 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.66,
-            "signed_score": -0.637
+            "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.925,
+            "signed_score": 0.893
         },
         {
             "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
@@ -79,24 +79,14 @@
             "signed_score": 0.86
         },
         {
-            "headline": "Serbs vote for president to succeed Vučić in new political era",
-            "summary": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
+            "headline": "Kremlin’s war against Ukraine spills across borders",
+            "summary": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 11:44:46 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.478,
-            "signed_score": -0.298
-        },
-        {
-            "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
-            "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/b60effa4-4885-4f2b-856d-54e16a80b160?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 02:00:10 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.856,
-            "signed_score": 0.073
+            "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 17:03:44 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.943,
+            "signed_score": -0.931
         },
         {
             "headline": "Private equity deal with corporate climate data group causes investor disquiet",
@@ -249,16 +239,6 @@
             "signed_score": -0.956
         },
         {
-            "headline": "This year’s stock market winners are…",
-            "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.874,
-            "signed_score": 0.009
-        },
-        {
             "headline": "An FT podcast pick: Try Unhedged",
             "summary": "The Unhedged 2026 year-end quiz",
             "section": "Markets",
@@ -267,6 +247,16 @@
             "sentiment": "Neutral",
             "confidence": 0.92,
             "signed_score": 0.036
+        },
+        {
+            "headline": "This year’s stock market winners are…",
+            "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
+            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.874,
+            "signed_score": 0.009
         },
         {
             "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
@@ -307,16 +297,6 @@
             "sentiment": "Neutral",
             "confidence": 0.934,
             "signed_score": 0.012
-        },
-        {
-            "headline": "The stock market winners and losers of 2026",
-            "summary": "Memory stocks, US refiners and Moderna thrived, while European luxury and carmakers struggled",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/9c5caedc-cac6-44b8-bd66-176f82ecbafd?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:13 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.889,
-            "signed_score": 0.869
         },
         {
             "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
