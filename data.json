@@ -5,7 +5,7 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-27T05:50:29.212600+00:00",
+    "fetched_at": "2026-12-27T13:24:16.286909+00:00",
     "headline_count": 54,
     "headlines": [
         {
@@ -19,16 +19,6 @@
             "signed_score": 0.893
         },
         {
-            "headline": "Japan’s infrastructure ‘time bombs’",
-            "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 02:00:10 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.949,
-            "signed_score": -0.937
-        },
-        {
             "headline": "Inside Ukraine’s $12bn scam call centre industry",
             "summary": "In a country at war, Dmytro found work in an ‘office’ with all the trappings of an ordinary corporate job. But he had walked into a criminal underworld",
             "section": "Top stories",
@@ -37,6 +27,16 @@
             "sentiment": "Negative",
             "confidence": 0.486,
             "signed_score": -0.457
+        },
+        {
+            "headline": "Japan’s infrastructure ‘time bombs’",
+            "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 02:00:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.949,
+            "signed_score": -0.937
         },
         {
             "headline": "Can a bit more discipline liberate me in 2027?",
@@ -49,14 +49,14 @@
             "signed_score": 0.117
         },
         {
-            "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-            "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+            "headline": "Israel kills Hizbollah commander as protests flare against Eisenkot’s government",
+            "summary": "Bilal Abu Issa targeted in air strike near Beirut while more than 120 are injured in clashes in Tel Aviv",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
+            "link": "https://www.ft.com/content/9d0b3304-8b2e-4b7b-ba77-d8d7afdf9363",
+            "published": "Sun, 27 Dec 2026 10:27:15 GMT",
             "sentiment": "Negative",
-            "confidence": 0.849,
-            "signed_score": -0.801
+            "confidence": 0.895,
+            "signed_score": -0.878
         },
         {
             "headline": "Gazans repay loans for destroyed homes",
@@ -79,6 +79,16 @@
             "signed_score": 0.86
         },
         {
+            "headline": "Serbs vote for president to succeed Vučić in new political era",
+            "summary": "Grassroots student movement’s candidate Radomir Saičić is expected to win Sunday’s election in wake of deadly arms factory blast",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/d82db636-c3d5-4843-bea3-8707f2d64dda?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 11:44:46 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.478,
+            "signed_score": -0.298
+        },
+        {
             "headline": "Forget humanoids for routine factory work, says Japanese robotics boss",
             "summary": "Robots’ ability to shake up manufacturing is far from certain, says Kawasaki Heavy Industries chief",
             "section": "Top stories",
@@ -87,6 +97,26 @@
             "sentiment": "Neutral",
             "confidence": 0.856,
             "signed_score": 0.073
+        },
+        {
+            "headline": "Private equity deal with corporate climate data group causes investor disquiet",
+            "summary": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.967,
+            "signed_score": -0.957
+        },
+        {
+            "headline": "Hormuz attacks cause ‘catastrophic’ oil spills",
+            "summary": "Seabed pollution threatens food chain and commercial fish stocks",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/ffeec70b-fe7a-4521-8ae0-766c4924646f",
+            "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.897,
+            "signed_score": -0.886
         },
         {
             "headline": "Revolut and Monzo account for a quarter of UK bank fraud complaints",
@@ -289,44 +319,14 @@
             "signed_score": 0.869
         },
         {
-            "headline": "Energy supply shock from Iran war will cast ‘dark and long shadow’, warns IEA",
-            "summary": "Agency chief says a ‘new world’ now exists where countries prioritise secure supplies even if they have to pay a premium",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/26a14a5e-391c-460f-9630-49f12b07bd8d?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 05:00:12 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.744,
-            "signed_score": -0.052
-        },
-        {
-            "headline": "Capex is set to slow. That is a potential warning sign for earnings",
-            "summary": "The coming deceleration is at odds with more bullish estimates for corporate profits, particularly in the US",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/631497f4-456b-4479-86b8-61c887aaebe4",
-            "published": "Wed, 23 Dec 2026 05:00:12 GMT",
+            "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+            "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
             "sentiment": "Negative",
-            "confidence": 0.96,
-            "signed_score": -0.941
-        },
-        {
-            "headline": "Chinese investors pile back into US stocks",
-            "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 04:07:40 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.968,
-            "signed_score": -0.96
-        },
-        {
-            "headline": "Chip stocks fall on US export curbs",
-            "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 22:22:26 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.962,
-            "signed_score": -0.952
+            "confidence": 0.849,
+            "signed_score": -0.801
         },
         {
             "headline": "Global real house prices suffer longest losing streak since 2008",
@@ -449,6 +449,26 @@
             "signed_score": 0.017
         },
         {
+            "headline": "Chinese investors pile back into US stocks",
+            "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
+            "published": "Wed, 23 Dec 2026 04:07:40 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.968,
+            "signed_score": -0.96
+        },
+        {
+            "headline": "Chip stocks fall on US export curbs",
+            "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
+            "published": "Tue, 22 Dec 2026 22:22:26 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.962,
+            "signed_score": -0.952
+        },
+        {
             "headline": "2026 was a year of extremes",
             "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
             "section": "Global economy",
@@ -527,26 +547,6 @@
             "sentiment": "Negative",
             "confidence": 0.935,
             "signed_score": -0.919
-        },
-        {
-            "headline": "ECB likely to raise rates again at start of the de Cos era",
-            "summary": "Read the December scenario by the FT’s Monetary Policy Radar team",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/161a76ab-fa05-40d6-9e14-1113f9bdc4e5",
-            "published": "Tue, 22 Dec 2026 05:30:03 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.904,
-            "signed_score": -0.001
-        },
-        {
-            "headline": "Wealth taxes ‘discussed everywhere’ despite setbacks, says Zucman",
-            "summary": "Leading proponent insists global push to make the rich pay more tax remains in its early stages",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/3470e09e-59a1-49ad-8bb6-88a3a46ad0d6?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 05:00:13 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.568,
-            "signed_score": 0.384
         }
     ]
 }
