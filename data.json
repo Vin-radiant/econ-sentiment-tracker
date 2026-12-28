@@ -5,9 +5,99 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-27T22:20:22.635370+00:00",
-    "headline_count": 52,
+    "fetched_at": "2026-12-28T06:42:50.640712+00:00",
+    "headline_count": 56,
     "headlines": [
+        {
+            "headline": "China puts brakes on infrastructure spending splurge",
+            "summary": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.969,
+            "signed_score": -0.961
+        },
+        {
+            "headline": "Trump won’t sign China export controls bill but says it will become law",
+            "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 23:35:47 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.917,
+            "signed_score": -0.894
+        },
+        {
+            "headline": "The silent epidemic unleashed by heat",
+            "summary": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.777,
+            "signed_score": -0.107
+        },
+        {
+            "headline": "America the unexceptional",
+            "summary": "The things that made the country unique are slowly but surely changing",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.917,
+            "signed_score": -0.016
+        },
+        {
+            "headline": "Why sleep is a leadership superpower",
+            "summary": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 04:00:01 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.912,
+            "signed_score": 0.023
+        },
+        {
+            "headline": "US builds up military presence near Cuba as speculation of strike mounts",
+            "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 22:38:57 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.566,
+            "signed_score": -0.296
+        },
+        {
+            "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
+            "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:54:20 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.851,
+            "signed_score": -0.826
+        },
+        {
+            "headline": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
+            "summary": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.599,
+            "signed_score": 0.549
+        },
+        {
+            "headline": "Amazon AI health assistant duped into helping list own bugs and errors",
+            "summary": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.691,
+            "signed_score": -0.124
+        },
         {
             "headline": "AI debt insurance cost surges to record level",
             "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
@@ -19,74 +109,24 @@
             "signed_score": 0.911
         },
         {
-            "headline": "US builds up military presence near Cuba as speculation of strike mounts",
-            "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 20:13:52 GMT",
+            "headline": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
+            "summary": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 02:39:01 GMT",
             "sentiment": "Negative",
-            "confidence": 0.566,
-            "signed_score": -0.296
-        },
-        {
-            "headline": "Japan’s infrastructure ‘time bombs’",
-            "summary": "A spending squeeze and labour shortages are making it harder to maintain ageing networks",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/4ee0ae66-0dd9-4b87-8f64-02e814e9a583?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 02:00:10 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.949,
-            "signed_score": -0.937
-        },
-        {
-            "headline": "Can a bit more discipline liberate me in 2027?",
-            "summary": "In the age of AI, GLP-1 drugs and endless distraction, doing difficult things can set us free",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/ef5e73f0-06ce-4eda-b3c8-7f2d0a279f43?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.813,
-            "signed_score": 0.117
-        },
-        {
-            "headline": "Top US litigation boutiques hand rank-and-file lawyers $320,000 in bonuses",
-            "summary": "Basic salaries for senior associates and counsel to rise as high as $455,000 in 2027 as private credit woes drive demand",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/e161edcc-b46d-4325-9cbe-17329f9a5bc6?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 19:00:00 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.878,
-            "signed_score": 0.802
+            "confidence": 0.968,
+            "signed_score": -0.959
         },
         {
             "headline": "Wall Street’s value stocks beat growth by widest margin in decades",
             "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
-            "section": "Top stories",
+            "section": "Markets",
             "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
             "published": "Sun, 27 Dec 2026 05:00:20 GMT",
             "sentiment": "Positive",
             "confidence": 0.925,
             "signed_score": 0.893
-        },
-        {
-            "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
-            "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:11 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.904,
-            "signed_score": 0.86
-        },
-        {
-            "headline": "Kremlin’s war against Ukraine spills across borders",
-            "summary": "Poland and Moldova report drone crashes in their territory after Finland shoots down suspected Russian cruise missile",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/7ed8961c-0c36-46de-b256-9e3c67005e42?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 17:03:44 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.943,
-            "signed_score": -0.931
         },
         {
             "headline": "Private equity deal with corporate climate data group causes investor disquiet",
@@ -97,6 +137,16 @@
             "sentiment": "Negative",
             "confidence": 0.967,
             "signed_score": -0.957
+        },
+        {
+            "headline": "Top trader raises alarm on ‘Balkanisation’ of food supply",
+            "summary": "New American and Chinese trading blocs reshape global food market, says Olam Agri boss",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/c33093f5-6156-467f-97ab-842d99cb154c?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 05:00:11 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.904,
+            "signed_score": 0.86
         },
         {
             "headline": "Hormuz attacks cause ‘catastrophic’ oil spills",
@@ -289,14 +339,14 @@
             "signed_score": -0.952
         },
         {
-            "headline": "Looking back at our 2026 predictions",
-            "summary": "And a few for 2027",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/7f96e45d-efb8-495e-a2c6-3e523a57a58a?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 06:30:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.934,
-            "signed_score": 0.012
+            "headline": "Trump says China export controls bill will become law without his signature",
+            "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 23:35:47 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.933,
+            "signed_score": -0.913
         },
         {
             "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
@@ -517,16 +567,6 @@
             "sentiment": "Negative",
             "confidence": 0.7,
             "signed_score": -0.492
-        },
-        {
-            "headline": "What US chip export controls will mean for Nvidia and the world",
-            "summary": "Powerful package of legislation could unsettle American allies, including the Netherlands, Japan and South Korea",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/3b0a28cf-fb16-4eca-b7cc-ad0a500ea35e?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 08:14:55 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.935,
-            "signed_score": -0.919
         }
     ]
 }
