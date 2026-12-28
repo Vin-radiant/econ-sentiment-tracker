@@ -5,78 +5,88 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-28T06:42:50.640712+00:00",
+    "fetched_at": "2026-12-28T22:31:58.203578+00:00",
     "headline_count": 56,
     "headlines": [
         {
+            "headline": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
+            "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 18:48:58 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.484,
+            "signed_score": -0.443
+        },
+        {
+            "headline": "Democrats move to block further strikes as international condemnation grows",
+            "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 15:07:20 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.917,
+            "signed_score": -0.884
+        },
+        {
+            "headline": "Strikes on Cuba draw outrage from US lawmakers",
+            "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 17:49:54 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.895,
+            "signed_score": -0.866
+        },
+        {
+            "headline": "How Trump’s Cuba campaign unfolded",
+            "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 21:35:27 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.903,
+            "signed_score": 0.034
+        },
+        {
+            "headline": "The Cuban drones that the US claimed were a threat",
+            "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 15:46:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.871,
+            "signed_score": -0.848
+        },
+        {
+            "headline": "Trump’s Cuban fireworks are a gamble",
+            "summary": "Will the leadership in Havana retaliate or dig in?",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 12:39:45 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.486,
+            "signed_score": -0.457
+        },
+        {
             "headline": "China puts brakes on infrastructure spending splurge",
-            "summary": "Slowdown in public investment leaves the world’s second-largest economy dependent on exports for growth",
+            "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
             "section": "Top stories",
             "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
             "published": "Mon, 28 Dec 2026 05:00:02 GMT",
             "sentiment": "Negative",
-            "confidence": 0.969,
-            "signed_score": -0.961
+            "confidence": 0.972,
+            "signed_score": -0.963
         },
         {
-            "headline": "Trump won’t sign China export controls bill but says it will become law",
-            "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+            "headline": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
+            "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 23:35:47 GMT",
+            "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 17:30:29 GMT",
             "sentiment": "Negative",
-            "confidence": 0.917,
-            "signed_score": -0.894
-        },
-        {
-            "headline": "The silent epidemic unleashed by heat",
-            "summary": "With 2027 set to be the hottest year on record, scientists are beginning to grasp the toll on the body",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/5266486a-b26c-4ea6-8478-fa89359d4866?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.777,
-            "signed_score": -0.107
-        },
-        {
-            "headline": "America the unexceptional",
-            "summary": "The things that made the country unique are slowly but surely changing",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.917,
-            "signed_score": -0.016
-        },
-        {
-            "headline": "Why sleep is a leadership superpower",
-            "summary": "Expensive coaching and courses often overlook the simplest way to boost health and judgment: more rest",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/5fde4b2c-3ccf-4a11-9dc5-293219dd1b50?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 04:00:01 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.912,
-            "signed_score": 0.023
-        },
-        {
-            "headline": "US builds up military presence near Cuba as speculation of strike mounts",
-            "summary": "Trump administration escalates rhetoric against island’s communist regime but says deployments are for training exercises",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/8f813d2c-bb30-4ab0-8cae-f117cefe6dbb?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 22:38:57 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.566,
-            "signed_score": -0.296
-        },
-        {
-            "headline": "Singapore charges Megaspeed over Nvidia chip transfers",
-            "summary": "Indictment marks first criminal action against cloud computing group suspected of aiding smuggling to China",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/505f737a-3daa-4140-83c4-b9749207d811?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:54:20 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.851,
-            "signed_score": -0.826
+            "confidence": 0.961,
+            "signed_score": -0.949
         },
         {
             "headline": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
@@ -89,24 +99,54 @@
             "signed_score": 0.549
         },
         {
-            "headline": "Amazon AI health assistant duped into helping list own bugs and errors",
-            "summary": "Researchers were able to manipulate the tool to identify vulnerabilities in its code that could be tapped by hackers",
+            "headline": "Putin admits Russian missile strayed into Finnish airspace",
+            "summary": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/2fe31862-e425-43de-aea3-615c64f9e43b?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.691,
-            "signed_score": -0.124
+            "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 17:37:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.875,
+            "signed_score": -0.846
         },
         {
-            "headline": "AI debt insurance cost surges to record level",
-            "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 17:00:00 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.943,
-            "signed_score": 0.911
+            "headline": "Private equity is coming for your pension pot",
+            "summary": "The idea of funnelling more of the UK’s defined contribution schemes into private assets appeals to lots of different constituencies",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/fa6123b4-1ecc-4906-a0f5-cc9a379b6c8a?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:46:01 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.912,
+            "signed_score": 0.06
+        },
+        {
+            "headline": "Liquidity is not everything in markets",
+            "summary": "Is the ease of reshuffling assets between investors really that vital in economic terms?",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/316e35fa-4968-472d-bfae-c5560dc9dea4",
+            "published": "Mon, 28 Dec 2026 05:00:21 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.902,
+            "signed_score": 0.041
+        },
+        {
+            "headline": "Botched mis-selling redress harms UK reputation",
+            "summary": "FCA must be seen to be holding those responsible for car finance compensation fiasco to account",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/d8989d32-b61d-472d-9beb-707413363beb",
+            "published": "Mon, 28 Dec 2026 05:00:21 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.88,
+            "signed_score": -0.867
+        },
+        {
+            "headline": "Year in a word: The house",
+            "summary": "Scott Bessent is daring you to bet against him",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/07415b7e-ac43-42e8-ae36-7d0b9039c149?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.92,
+            "signed_score": 0.035
         },
         {
             "headline": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
@@ -119,23 +159,43 @@
             "signed_score": -0.959
         },
         {
+            "headline": "AI debt insurance cost surges to record level",
+            "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 17:00:00 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.943,
+            "signed_score": 0.911
+        },
+        {
+            "headline": "As Trump’s watchdogs step back, ambitious AGs step up",
+            "summary": "The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
+            "published": "Sun, 27 Dec 2026 05:00:21 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.825,
+            "signed_score": 0.098
+        },
+        {
             "headline": "Wall Street’s value stocks beat growth by widest margin in decades",
-            "summary": "Stocks seen as protection against downturns have soared as AI rally has unwound",
+            "summary": "Stocks seen as protection against downturns have soared as the AI rally has unwound",
             "section": "Markets",
             "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
             "published": "Sun, 27 Dec 2026 05:00:20 GMT",
             "sentiment": "Positive",
-            "confidence": 0.925,
-            "signed_score": 0.893
+            "confidence": 0.927,
+            "signed_score": 0.894
         },
         {
             "headline": "Private equity deal with corporate climate data group causes investor disquiet",
-            "summary": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect the flow of information",
+            "summary": "Critics say Permira’s agreement with CDP introduces a profit-driven business structure that will affect flow of information",
             "section": "Markets",
             "link": "https://www.ft.com/content/c2084863-c2c0-41ab-b0be-40e166a62491?syn-25a6b1a6=1",
             "published": "Sun, 27 Dec 2026 05:00:11 GMT",
             "sentiment": "Negative",
-            "confidence": 0.967,
+            "confidence": 0.966,
             "signed_score": -0.957
         },
         {
@@ -289,74 +349,44 @@
             "signed_score": -0.956
         },
         {
-            "headline": "An FT podcast pick: Try Unhedged",
-            "summary": "The Unhedged 2026 year-end quiz",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/77325e2e-033b-458b-ad79-7ecd30fbbc9c?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
+            "headline": "America the unexceptional",
+            "summary": "The things that made the country unique are slowly but surely changing",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/6015468c-ddd6-43ee-bc3d-a8e295a094fa?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:12 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.92,
-            "signed_score": 0.036
+            "confidence": 0.917,
+            "signed_score": -0.016
         },
         {
-            "headline": "This year’s stock market winners are…",
-            "summary": "We wrap up 2026 by looking at the stocks that thrived and the stocks that dived",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ebb771af-1c4e-44e7-b165-633d298b05dd?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:00 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.874,
-            "signed_score": 0.009
+            "headline": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
+            "summary": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.914,
+            "signed_score": 0.85
         },
         {
-            "headline": "Investors backed by powerful UAE royal divest from Trump crypto firm",
-            "summary": "Abu Dhabi braces for greater scrutiny over deals with US president and his affiliates as Democrats circle",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/8d630fc6-82a7-46a0-a423-4555eec0fc28?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 19:28:30 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.467,
-            "signed_score": -0.116
-        },
-        {
-            "headline": "In tomorrow’s markets, what will abide?",
-            "summary": "The leaders of digital monopolies see their golden age slipping away",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/e440099a-16f9-41b9-9a6e-0eb152923891?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 14:34:42 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.766,
-            "signed_score": -0.128
-        },
-        {
-            "headline": "Oil prices to fall in 2027 as Middle East exports return, Wall Street banks forecast",
-            "summary": "Analysts expect greater supplies of crude but a continuing shortage of refining capacity",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/a7d09468-8f83-47f5-993c-4f0d947a2294?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 12:00:07 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.967,
-            "signed_score": -0.952
-        },
-        {
-            "headline": "Trump says China export controls bill will become law without his signature",
-            "summary": "President reverses pledge to sign legislation on the grounds that it is ‘bad and dangerous’ for the US",
+            "headline": "Trump will not sign China export controls bill but says it will become law",
+            "summary": "President reverses pledge to sign legislation, saying it is ‘bad and dangerous’ for the US",
             "section": "Global economy",
             "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
             "published": "Sun, 27 Dec 2026 23:35:47 GMT",
             "sentiment": "Negative",
-            "confidence": 0.933,
-            "signed_score": -0.913
+            "confidence": 0.9,
+            "signed_score": -0.873
         },
         {
             "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-            "summary": "Economists polled by the FT cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges when he takes the helm in February",
+            "summary": "Economists cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges",
             "section": "Global economy",
             "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
             "published": "Sun, 27 Dec 2026 05:00:20 GMT",
             "sentiment": "Negative",
-            "confidence": 0.849,
-            "signed_score": -0.801
+            "confidence": 0.908,
+            "signed_score": -0.871
         },
         {
             "headline": "Global real house prices suffer longest losing streak since 2008",
@@ -537,36 +567,6 @@
             "sentiment": "Negative",
             "confidence": 0.938,
             "signed_score": -0.902
-        },
-        {
-            "headline": "When markets complicate life for policymakers",
-            "summary": "Three lessons from three central bank meetings as the year draws to a close",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/03316b8a-8f30-417f-ad5f-610ff50f210f?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 12:30:02 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.854,
-            "signed_score": -0.012
-        },
-        {
-            "headline": "FirstFT: US Congress passes strong curbs on AI chip exports to China",
-            "summary": "Also in today’s newsletter: self-improving AI",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/c419f155-3b5d-4a5e-a077-75ac55567643?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 10:46:15 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.739,
-            "signed_score": 0.72
-        },
-        {
-            "headline": "China summons its chipmakers over threat from new US controls",
-            "summary": "CXMT and YMTC called in to report on stocks of key chipmaking equipment targeted by legislation",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/c1b84838-575f-4ec2-a9f6-05d81f144bb2?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 08:56:04 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.7,
-            "signed_score": -0.492
         }
     ]
 }
