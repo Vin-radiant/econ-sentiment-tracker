@@ -5,38 +5,48 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-29T07:13:05.393464+00:00",
-    "headline_count": 57,
+    "fetched_at": "2026-12-29T20:00:40.766086+00:00",
+    "headline_count": 60,
     "headlines": [
         {
-            "headline": "Trump set for showdown with Congress over Cuba strikes",
-            "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
+            "headline": "Russia and China condemn US strikes on Cuba",
+            "summary": "Putin expresses solidarity with Cuban leader during call as UN Security Council holds emergency session",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 00:52:44 GMT",
+            "link": "https://www.ft.com/content/7443e82f-cae5-4f8d-ab7a-cc03ed3fe6cd?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 18:18:13 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.407,
+            "signed_score": 0.161
+        },
+        {
+            "headline": "Democrats have limited options to quickly halt Trump’s Cuba campaign",
+            "summary": "The incoming opposition majority in Congress has no sure-fire way to halt strikes until a budget showdown in mid-March, analysts say",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/1ad4101b-8270-4b7b-b359-288cb481b2c1?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 18:00:09 GMT",
             "sentiment": "Negative",
-            "confidence": 0.69,
-            "signed_score": -0.65
+            "confidence": 0.909,
+            "signed_score": -0.894
         },
         {
-            "headline": "US gives Cuba a ‘short’ window to negotiate after strikes",
-            "summary": "President declines to set out demands but threatens further military action if Havana resists talks",
+            "headline": "US attack prompts Cuban clampdown on dissidents",
+            "summary": "Prominent human rights defender detained and police patrols deployed as communist regime seeks show of strength",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 18:48:58 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.529,
-            "signed_score": -0.347
+            "link": "https://www.ft.com/content/29bbd3e7-ae1a-48aa-b99d-6c1759280246?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 18:23:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.894,
+            "signed_score": -0.877
         },
         {
-            "headline": "How Trump’s Cuba campaign unfolded",
-            "summary": "President has had communist island in his sights since US forces captured Venezuela’s Maduro in January",
+            "headline": "Cuba — and Trump’s craving to appear strong",
+            "summary": "The world should be on notice about the US president’s escalating bias for chaos",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 21:35:27 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.898,
-            "signed_score": 0.025
+            "link": "https://www.ft.com/content/d8df3b47-31d2-483b-aa80-14a75e08e8b0?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 11:41:24 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.353,
+            "signed_score": -0.018
         },
         {
             "headline": "Who really is in charge in Cuba?",
@@ -49,84 +59,114 @@
             "signed_score": -0.952
         },
         {
-            "headline": "The Cuban drones that the US claimed were a threat",
-            "summary": "Washington says Havana’s programme posed a threat to national security, but experts suggest the units’ capabilities were limited",
+            "headline": "Trump’s reckless trifecta of wars of choice",
+            "summary": "Attacks on Cuba breach international law and give cover to Moscow and Beijing",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/5775ea9a-4ef1-463d-b6a9-e01990de0202?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 15:46:07 GMT",
+            "link": "https://www.ft.com/content/9888b46f-2f49-4f82-b2ef-042278aa6edc?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 17:40:36 GMT",
             "sentiment": "Negative",
-            "confidence": 0.871,
-            "signed_score": -0.848
+            "confidence": 0.605,
+            "signed_score": -0.576
         },
         {
-            "headline": "Trump’s Cuban fireworks are a gamble",
-            "summary": "Will the leadership in Havana retaliate or dig in?",
+            "headline": "Wall Street banks shrug off IPO trading weakness with fee bonanza",
+            "summary": "Investment banks’ revenues from listings soar 55% from the previous year to $3.7bn",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/320edbf6-935d-4817-ae8b-ada666cb03d5?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 12:39:45 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.486,
-            "signed_score": -0.457
-        },
-        {
-            "headline": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
-            "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 01:00:01 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.923,
-            "signed_score": -0.899
-        },
-        {
-            "headline": "European IPOs buck global trend to shrink in 2026",
-            "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.968,
-            "signed_score": -0.959
-        },
-        {
-            "headline": "Putin admits Russian missile strayed into Finnish airspace",
-            "summary": "Projectile supposedly bound for Ukraine entered deep into Finland and Nato territory on December 23",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 17:37:09 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.875,
-            "signed_score": -0.846
-        },
-        {
-            "headline": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
-            "summary": "The Rock’s British status is a visceral issue for many on the Spanish right",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.843,
-            "signed_score": -0.824
-        },
-        {
-            "headline": "The ‘Netanyahu Intifada’",
-            "summary": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
-            "published": "Tue, 29 Dec 2026 05:00:21 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.942,
-            "signed_score": -0.928
+            "link": "https://www.ft.com/content/ae8d8fb4-2900-4a9e-9b3c-f12cb0bc8a08?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 14:00:02 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.882,
+            "signed_score": 0.785
         },
         {
             "headline": "10 ‘grey swans’ for markets in 2027",
             "summary": "Some scenarios that might be underpriced by investors in the year ahead",
-            "section": "Markets",
+            "section": "Top stories",
             "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
             "published": "Tue, 29 Dec 2026 05:00:12 GMT",
             "sentiment": "Neutral",
             "confidence": 0.683,
             "signed_score": -0.242
+        },
+        {
+            "headline": "FBI investigates theft of Google’s state of the art AI model",
+            "summary": "A hacker stole code from the Gemini 4 Carbon model, with advanced capabilities in cyber security, coding and scientific reasoning",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/85a8f4da-e83f-4b60-8903-e438df930d54?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 19:11:29 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.633,
+            "signed_score": -0.252
+        },
+        {
+            "headline": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+            "summary": "Elon Musk, Mark Zuckerberg and leaders of OpenAI, Anthropic and Google will appear before the new Congress on February 9",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 18:15:47 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.944,
+            "signed_score": -0.0
+        },
+        {
+            "headline": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
+            "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 19:28:17 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.967,
+            "signed_score": -0.956
+        },
+        {
+            "headline": "Anthropic disables hidden Claude fraud test after spyware accusations",
+            "summary": "The December trial tried to identify users who create fake accounts in bulk and resell to banned regions such as China",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/7cd8d8f7-c5e3-4e42-93fa-480dce840b23?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 17:50:04 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.536,
+            "signed_score": -0.506
+        },
+        {
+            "headline": "AI-driven megadeals push global M&A above $5tn",
+            "summary": "Rush to add artificial intelligence capabilities helps lift dealmaking to second-biggest year on record",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/42597b8f-3f5a-413d-ab12-3b95c2cda3ad?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 14:00:02 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.945,
+            "signed_score": 0.924
+        },
+        {
+            "headline": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
+            "summary": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
+            "published": "Tue, 29 Dec 2026 13:28:09 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.94,
+            "signed_score": 0.017
+        },
+        {
+            "headline": "US takes record share of private capital fundraising despite Trump turbulence",
+            "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 11:00:02 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.796,
+            "signed_score": 0.787
+        },
+        {
+            "headline": "European IPOs buck global trend to shrink in 2026",
+            "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.968,
+            "signed_score": -0.959
         },
         {
             "headline": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
@@ -140,13 +180,23 @@
         },
         {
             "headline": "Shell targeted in series of climate legal test cases",
-            "summary": "Oil and gas group has become the ‘central character’ in litigation, say experts",
+            "summary": "Oil and gas group has become ‘central character’ in litigation, say experts",
             "section": "Markets",
             "link": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
             "published": "Tue, 29 Dec 2026 05:00:03 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.854,
-            "signed_score": 0.02
+            "confidence": 0.871,
+            "signed_score": -0.004
+        },
+        {
+            "headline": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+            "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 01:00:01 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.923,
+            "signed_score": -0.899
         },
         {
             "headline": "How an Aussie digger became a test case down under",
@@ -319,54 +369,44 @@
             "signed_score": 0.929
         },
         {
-            "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
-            "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
-            "published": "Fri, 25 Dec 2026 05:00:18 GMT",
+            "headline": "Brazil’s corporate defaults reach highest level in a decade",
+            "summary": "Elevated interest rates put pressure on companies",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/0b200d1e-268f-41bc-ac08-eb90c0356588?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 11:00:02 GMT",
             "sentiment": "Negative",
-            "confidence": 0.792,
-            "signed_score": -0.622
+            "confidence": 0.886,
+            "signed_score": -0.799
         },
         {
-            "headline": "Former BP boss lined up as chair of trading house Mercuria",
-            "summary": "Murray Auchincloss was replaced as CEO of oil major in December 2025",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/8c38d7f5-a25e-48e8-bc9b-d7db1e73fbb1?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 16:27:17 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.651,
-            "signed_score": -0.309
-        },
-        {
-            "headline": "Embattled asset managers notch up record dealmaking streak",
-            "summary": "Value of industry consolidation hits all-time high as groups seek to diversify in face of pressure on profits",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/d4ebd31b-71fc-40e4-ad87-a67610f14a85?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 13:00:08 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.933,
-            "signed_score": 0.907
-        },
-        {
-            "headline": "FirstFT: Trump set for showdown with US Congress over Cuba strikes",
-            "summary": "Also in today’s newsletter: European IPOs and Shell’s court cases",
+            "headline": "FirstFT: A look at Cuban drones Trump claims threatened the US",
+            "summary": "Also in today’s newsletter: Shell’s court challenges",
             "section": "Global economy",
             "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 05:31:17 GMT",
+            "published": "Tue, 29 Dec 2026 09:57:39 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.896,
-            "signed_score": -0.045
+            "confidence": 0.919,
+            "signed_score": -0.018
         },
         {
-            "headline": "Charts of the Year 2026",
+            "headline": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
+            "summary": "War in Iran hindered accurate forecasts for central bank rate paths",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
+            "published": "Tue, 29 Dec 2026 05:30:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.96,
+            "signed_score": -0.943
+        },
+        {
+            "headline": "Eight charts that show where the world is heading",
             "summary": "Will AI transform the economy? And what will happen to Manchester City?",
             "section": "Global economy",
             "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
             "published": "Tue, 29 Dec 2026 05:00:12 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.924,
-            "signed_score": -0.002
+            "confidence": 0.914,
+            "signed_score": -0.014
         },
         {
             "headline": "China has a trade advantage — but not because of subsidies",
@@ -469,6 +509,16 @@
             "signed_score": -0.055
         },
         {
+            "headline": "Energy-importing countries paid $680bn extra for fuel in 2026",
+            "summary": "Iran war and Ukrainian attacks on Russian oil infrastructure pushed up costs",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723?syn-25a6b1a6=1",
+            "published": "Fri, 25 Dec 2026 05:00:18 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.792,
+            "signed_score": -0.622
+        },
+        {
             "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
             "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
             "section": "Global economy",
@@ -557,26 +607,6 @@
             "sentiment": "Neutral",
             "confidence": 0.919,
             "signed_score": 0.017
-        },
-        {
-            "headline": "Chinese investors pile back into US stocks",
-            "summary": "Purchases come as China’s holdings of Treasuries fall to lowest level since 2008",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/dfa70a36-81a8-4cef-8e94-4e3626e817fb?syn-25a6b1a6=1",
-            "published": "Wed, 23 Dec 2026 04:07:40 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.968,
-            "signed_score": -0.96
-        },
-        {
-            "headline": "Chip stocks fall on US export curbs",
-            "summary": "Legislation passed on Monday threatens to reignite trade tensions between Washington and Beijing",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/e067585f-172f-41df-9175-4821b3e83215?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 22:22:26 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.962,
-            "signed_score": -0.952
         }
     ]
 }
