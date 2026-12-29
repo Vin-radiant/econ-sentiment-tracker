@@ -5,48 +5,48 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-28T22:31:58.203578+00:00",
-    "headline_count": 56,
+    "fetched_at": "2026-12-29T07:13:05.393464+00:00",
+    "headline_count": 57,
     "headlines": [
         {
-            "headline": "Trump gives Cuba a ‘short’ window to negotiate after US strikes",
-            "summary": "President declines to set out his demands but says he will order further military action if Havana does not agree to talks",
+            "headline": "Trump set for showdown with Congress over Cuba strikes",
+            "summary": "Democrats promise motion to curtail military force, setting up clash over president’s powers",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 00:52:44 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.69,
+            "signed_score": -0.65
+        },
+        {
+            "headline": "US gives Cuba a ‘short’ window to negotiate after strikes",
+            "summary": "President declines to set out demands but threatens further military action if Havana resists talks",
             "section": "Top stories",
             "link": "https://www.ft.com/content/3ad9198c-65d8-4c74-ae08-66cd4f5e2e10?syn-25a6b1a6=1",
             "published": "Mon, 28 Dec 2026 18:48:58 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.484,
-            "signed_score": -0.443
-        },
-        {
-            "headline": "Democrats move to block further strikes as international condemnation grows",
-            "summary": "Assault on Havana’s drone and missile programme capped months-long pressure campaign",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/dd340af7-5b38-408c-b66c-db241ef2b1b5?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 15:07:20 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.917,
-            "signed_score": -0.884
-        },
-        {
-            "headline": "Strikes on Cuba draw outrage from US lawmakers",
-            "summary": "US president’s latest foreign military action condemned in Washington and global capitals",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/bc6be68d-48d0-4ad6-973d-47a06588ab17?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 17:49:54 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.895,
-            "signed_score": -0.866
+            "sentiment": "Neutral",
+            "confidence": 0.529,
+            "signed_score": -0.347
         },
         {
             "headline": "How Trump’s Cuba campaign unfolded",
-            "summary": "US president has had the communist island in his sights since American forces captured Venezuela’s Maduro in January",
+            "summary": "President has had communist island in his sights since US forces captured Venezuela’s Maduro in January",
             "section": "Top stories",
             "link": "https://www.ft.com/content/ab3165d5-7e14-4d62-bdc1-68784546a44f?syn-25a6b1a6=1",
             "published": "Mon, 28 Dec 2026 21:35:27 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.903,
-            "signed_score": 0.034
+            "confidence": 0.898,
+            "signed_score": 0.025
+        },
+        {
+            "headline": "Who really is in charge in Cuba?",
+            "summary": "Communist regime’s complex power structure has hampered negotiations with the US",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 02:22:58 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.963,
+            "signed_score": -0.952
         },
         {
             "headline": "The Cuban drones that the US claimed were a threat",
@@ -69,34 +69,24 @@
             "signed_score": -0.457
         },
         {
-            "headline": "China puts brakes on infrastructure spending splurge",
-            "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
+            "headline": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+            "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
+            "link": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 01:00:01 GMT",
             "sentiment": "Negative",
-            "confidence": 0.972,
-            "signed_score": -0.963
+            "confidence": 0.923,
+            "signed_score": -0.899
         },
         {
-            "headline": "LIV golf star to write off $15mn bankruptcy claim to boost vendor payouts",
-            "summary": "Bryson DeChambeau is expected to be among several players to decline recoveries in league shutdown",
+            "headline": "European IPOs buck global trend to shrink in 2026",
+            "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/49049785-db1c-48c2-b9b2-7051bf2b2efb?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 17:30:29 GMT",
+            "link": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
             "sentiment": "Negative",
-            "confidence": 0.961,
-            "signed_score": -0.949
-        },
-        {
-            "headline": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink",
-            "summary": "Per Narvinger says European telecoms groups should merge to compete with larger rivals",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
-            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.599,
-            "signed_score": 0.549
+            "confidence": 0.968,
+            "signed_score": -0.959
         },
         {
             "headline": "Putin admits Russian missile strayed into Finnish airspace",
@@ -107,6 +97,66 @@
             "sentiment": "Negative",
             "confidence": 0.875,
             "signed_score": -0.846
+        },
+        {
+            "headline": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+            "summary": "The Rock’s British status is a visceral issue for many on the Spanish right",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.843,
+            "signed_score": -0.824
+        },
+        {
+            "headline": "The ‘Netanyahu Intifada’",
+            "summary": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+            "published": "Tue, 29 Dec 2026 05:00:21 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.942,
+            "signed_score": -0.928
+        },
+        {
+            "headline": "10 ‘grey swans’ for markets in 2027",
+            "summary": "Some scenarios that might be underpriced by investors in the year ahead",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/2ec0916f-3e6b-42b9-9f41-86987fb46fc2?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.683,
+            "signed_score": -0.242
+        },
+        {
+            "headline": "Tanker profits soar as freight rates hit records amid conflicts and droughts",
+            "summary": "Industry players seeing historic levels of wealth generation as attacks on vessels and bad weather hit key shipping routes",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/72d3fbd6-3511-476d-9477-6d137de86b6b?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:04 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.902,
+            "signed_score": 0.848
+        },
+        {
+            "headline": "Shell targeted in series of climate legal test cases",
+            "summary": "Oil and gas group has become the ‘central character’ in litigation, say experts",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/91002361-0c18-452a-bb6f-4acc71f083eb?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.854,
+            "signed_score": 0.02
+        },
+        {
+            "headline": "How an Aussie digger became a test case down under",
+            "summary": "A geopolitical wrangle over a rare earths miner might now be heading for a precedent-setting resolution",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/9a76f9fb-48b5-483c-b9ee-180e1e4322c1?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 00:01:01 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.514,
+            "signed_score": -0.141
         },
         {
             "headline": "Private equity is coming for your pension pot",
@@ -299,54 +349,44 @@
             "signed_score": 0.907
         },
         {
-            "headline": "Carlsberg and Pernod chase growth in India with stock market listings",
-            "summary": "Shares in Danish brewer’s local unit soar on their debut in Mumbai after near-$400mn IPO",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/d65ad505-c790-424c-9769-9a9c6ffa8fc4?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 06:07:06 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.924,
-            "signed_score": 0.902
-        },
-        {
-            "headline": "The SpaceX moonshot | FT Film",
-            "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:01:35 GMT",
+            "headline": "FirstFT: Trump set for showdown with US Congress over Cuba strikes",
+            "summary": "Also in today’s newsletter: European IPOs and Shell’s court cases",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/1035e3b4-ccd9-4142-8207-c4dd5ef2b038?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:31:17 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.909,
-            "signed_score": 0.065
+            "confidence": 0.896,
+            "signed_score": -0.045
         },
         {
-            "headline": "UK imports of prefabricated Chinese steel more than doubled in 2026",
-            "summary": "Influx of cheap products poses existential threat to domestic industry despite introduction of trade defences",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3e01818c-77a3-499f-b30b-a23d62842be0?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:27 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.947,
-            "signed_score": -0.923
+            "headline": "Charts of the Year 2026",
+            "summary": "Will AI transform the economy? And what will happen to Manchester City?",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.924,
+            "signed_score": -0.002
         },
         {
-            "headline": "Wall Street buybacks hit record $1.2tn despite AI spending boom",
-            "summary": "Chipmakers and hardware companies have replaced a decline in repurchases by Big Tech ‘hyperscalers’",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/3a95a04c-bdda-468f-ac54-5a979b1890d5",
-            "published": "Thu, 24 Dec 2026 05:00:18 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.572,
-            "signed_score": 0.25
+            "headline": "China has a trade advantage — but not because of subsidies",
+            "summary": "A system devoted to providing cheap labour, land and capital does not need preferential loans",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/784413d1-e8fd-468d-b311-1e4c989b4384?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.795,
+            "signed_score": 0.185
         },
         {
-            "headline": "Trump family crypto ventures hard hit in digital assets slump",
-            "summary": "Roughly $8.5bn has been wiped off the value of projects in which the US president or his family hold stakes",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/a9ea9800-4b1d-4699-aa2f-f788aea577a4?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:00:18 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.964,
-            "signed_score": -0.956
+            "headline": "UK urged to stockpile critical minerals from old batteries",
+            "summary": "‘Black mass’ from discarded power sources contains metals such as lithium and cobalt and is essential to a range of industries",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/2b059305-76d0-4a0a-991a-94e54a2a46c1?syn-25a6b1a6=1",
+            "published": "Tue, 29 Dec 2026 05:00:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.936,
+            "signed_score": 0.026
         },
         {
             "headline": "America the unexceptional",
@@ -367,6 +407,16 @@
             "sentiment": "Positive",
             "confidence": 0.914,
             "signed_score": 0.85
+        },
+        {
+            "headline": "China puts brakes on infrastructure spending splurge",
+            "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
+            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.972,
+            "signed_score": -0.963
         },
         {
             "headline": "Trump will not sign China export controls bill but says it will become law",
@@ -527,46 +577,6 @@
             "sentiment": "Negative",
             "confidence": 0.962,
             "signed_score": -0.952
-        },
-        {
-            "headline": "2026 was a year of extremes",
-            "summary": "Democracy triumphed in some places but tyranny, war and AI recklessness are on the rise",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/dac58685-6566-4512-bd41-4b8e249f5b81?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 18:04:47 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.755,
-            "signed_score": -0.078
-        },
-        {
-            "headline": "A year of economic progress and pitfalls",
-            "summary": "2026 holds lessons for policymakers on the importance of timing and resolve",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/4d9f40d8-ef93-4d9e-a6ae-c96d62836ba7?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 18:00:01 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.867,
-            "signed_score": 0.088
-        },
-        {
-            "headline": "Fed to deliver more tightening in first half of 2027",
-            "summary": "Read the Monetary Policy Radar team’s December scenario for the Federal Reserve",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/3ec697e2-95c8-4016-a637-7d7dc902af47",
-            "published": "Tue, 22 Dec 2026 16:30:01 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.905,
-            "signed_score": 0.028
-        },
-        {
-            "headline": "Euro set for biggest yearly drop in more than a decade",
-            "summary": "France’s bond market sell-off and high energy prices help reverse most of last year’s gains for the single currency",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/48c52399-8d00-40d8-a6a9-28c56d3ad602?syn-25a6b1a6=1",
-            "published": "Tue, 22 Dec 2026 16:20:50 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.938,
-            "signed_score": -0.902
         }
     ]
 }
