@@ -5,98 +5,138 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-30T06:35:27.222700+00:00",
-    "headline_count": 54,
+    "fetched_at": "2026-12-30T19:36:36.961964+00:00",
+    "headline_count": 55,
     "headlines": [
         {
-            "headline": "Trump says US in ‘extremely good talks’ with Cuba",
-            "summary": "President gathers Latin American allies in a show of defiance against global criticism of air strikes",
+            "headline": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
+            "summary": "Luca de Meo says he is ‘truly sorry’ after calling luxury brand’s clients ‘crazies’ and its staff ‘depressed’",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/028b0142-28f4-4926-862e-090b3958622e?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 02:07:42 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.758,
-            "signed_score": 0.73
+            "link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 15:36:20 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.95,
+            "signed_score": -0.938
         },
         {
-            "headline": "Trump is ravaging the Cuban economy  — and making it more reliant on the US",
+            "headline": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
+            "summary": "War in Iran upended bonds, gold and currencies, while investors grew nervous of the AI boom",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 15:27:47 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.939,
+            "signed_score": -0.924
+        },
+        {
+            "headline": "How Trump is ravaging the Cuban economy",
             "summary": "Washington pulls Havana more tightly into its own orbit while seeking to sever the island’s connections to other nations",
             "section": "Top stories",
             "link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
             "published": "Wed, 30 Dec 2026 05:00:24 GMT",
             "sentiment": "Negative",
-            "confidence": 0.685,
-            "signed_score": -0.646
+            "confidence": 0.602,
+            "signed_score": -0.561
+        },
+        {
+            "headline": "US strikes won’t deliver a brighter future for Cuba",
+            "summary": "The Trump administration appears bent on regime change but has no plan for what comes afterwards",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
+            "published": "Wed, 30 Dec 2026 15:28:52 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.866,
+            "signed_score": 0.009
+        },
+        {
+            "headline": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
+            "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&P 500 combined",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.789,
+            "signed_score": 0.779
+        },
+        {
+            "headline": "How software groups are gearing up for the AI era",
+            "summary": "After fears of ‘SaaSpocalypse’ earlier this year, investors are sussing out which companies can survive radical technological change",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/813bacd6-d390-4201-bb1a-be5ca6a34d8b?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 05:00:23 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.679,
+            "signed_score": 0.145
+        },
+        {
+            "headline": "George Soros gives Open Society Foundations control of family office",
+            "summary": "Billionaire investor says he plans to rename Soros Fund Management in first big change at his organisation in more than a decade",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 14:00:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.888,
+            "signed_score": 0.083
+        },
+        {
+            "headline": "OpenAI Foundation beats time target for $1bn grant commitments",
+            "summary": "Richest charity in US has disbursed a third of money pledged to causes including healthcare, AI safety and digital education",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.718,
+            "signed_score": 0.26
+        },
+        {
+            "headline": "US debt crisis may be only way to force fiscal reform, warns senator",
+            "summary": "Outgoing Republican Ron Johnson says Congress must act as deficit balloons",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/85182ddc-ec1a-43df-a5f3-0d7d9291bbe5?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 11:00:03 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.598,
+            "signed_score": -0.524
+        },
+        {
+            "headline": "Cuba’s president says he will not ‘kneel before the empire’ after US strikes",
+            "summary": "Remarks are a defiant indication that the communist government will not capitulate to Washington’s demands",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/aa5e67e8-2f99-41c6-a0a2-dbecb10d1413?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 17:46:45 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.683,
+            "signed_score": -0.587
         },
         {
             "headline": "Rubio and the political perils of Trump’s Cuba offensive",
-            "summary": "The US secretary of state’s decades-long campaign against the regime could complicate a campaign for the presidency in 2028",
+            "summary": "US secretary of state’s decades-long campaign against regime could complicate campaign for presidency in 2028",
             "section": "Top stories",
             "link": "https://www.ft.com/content/6bab2bed-ee8f-43be-a235-b0e08339aef5?syn-25a6b1a6=1",
             "published": "Wed, 30 Dec 2026 05:00:23 GMT",
             "sentiment": "Negative",
-            "confidence": 0.891,
-            "signed_score": -0.874
+            "confidence": 0.841,
+            "signed_score": -0.821
         },
         {
-            "headline": "Data centres are the Mundaneums of the modern age",
-            "summary": "Then as now, cataloguing the world’s knowledge requires consent from local communities",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/a0bc9bc9-ec34-49d8-b9fa-d1bcb8903b89",
-            "published": "Wed, 30 Dec 2026 05:00:04 GMT",
+            "headline": "How to thrive in volatile markets",
+            "summary": "Stoicism, diversification and taking a long view can all help",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/6a94a2ee-cba9-410a-ad85-e7d09ef7e2d9?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 11:00:03 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.936,
-            "signed_score": -0.001
+            "confidence": 0.831,
+            "signed_score": 0.146
         },
         {
-            "headline": "Top luxury customers ‘must have some kind of illness’, Kering chief says at Gucci event",
-            "summary": "Remarks by Luca de Meo could increase pressure on the company as it battles to win back wealthy shoppers",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/eac99125-9dc8-45e6-86ef-34589685a4b7?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 19:28:17 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.967,
-            "signed_score": -0.956
-        },
-        {
-            "headline": "Europe struggles to secure place at talks on Russia-Ukraine war",
-            "summary": "EU member states balk at proposed Moscow venue and insist on choosing their own representatives",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/d119bced-b325-4cf8-be99-5f53151d0abd?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:04 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.949,
-            "signed_score": -0.94
-        },
-        {
-            "headline": "A7’s route to becoming the Kremlin’s favourite money launderer",
-            "summary": "Payments group plays a crucial part in funding Russia’s war in Ukraine and evading western sanctions",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:04 GMT",
+            "headline": "Tech investors power record year for sports team takeovers",
+            "summary": "Lakers and Seahawks deals lead $62bn M&A boom as the super-rich seek assets immune to AI disruption",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/236a090e-fb4d-497c-8bac-1222342a4b0e?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 11:00:03 GMT",
             "sentiment": "Positive",
-            "confidence": 0.552,
-            "signed_score": 0.542
-        },
-        {
-            "headline": "Biggest hedge funds thrive in banner fundraising year for sector",
-            "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.934,
-            "signed_score": 0.92
-        },
-        {
-            "headline": "How China’s illicit Nvidia chip trade intersects with its AI industry",
-            "summary": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:04 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.794,
-            "signed_score": -0.124
+            "confidence": 0.573,
+            "signed_score": 0.545
         },
         {
             "headline": "Bitcoin heads for worst year since FTX collapse over encryption fears",
@@ -110,23 +150,23 @@
         },
         {
             "headline": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-            "summary": "‘Insanely volatile’ trading has been triggered by geopolitics, speculators and a global race for resources",
+            "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
             "section": "Markets",
             "link": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
             "published": "Wed, 30 Dec 2026 05:00:13 GMT",
             "sentiment": "Negative",
-            "confidence": 0.955,
-            "signed_score": -0.947
+            "confidence": 0.936,
+            "signed_score": -0.926
         },
         {
-            "headline": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
-            "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure is expected to be $1.2tn in 2027",
+            "headline": "Biggest hedge funds thrive in banner fundraising year for sector",
+            "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
             "section": "Markets",
-            "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
+            "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
             "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.672,
-            "signed_score": 0.3
+            "sentiment": "Positive",
+            "confidence": 0.934,
+            "signed_score": 0.92
         },
         {
             "headline": "Year in a word: Chokepoint",
@@ -299,54 +339,34 @@
             "signed_score": 0.912
         },
         {
-            "headline": "Gold’s volatile year wreaks havoc on India’s $100bn bullion loan market",
-            "summary": "Plummeting price forces margin calls on millions of borrowers and adds to consumer stress in world’s most populous economy",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/2a4a58d4-2a8e-44d8-a56b-89603085c293?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 02:39:01 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.968,
-            "signed_score": -0.959
-        },
-        {
-            "headline": "AI debt insurance cost surges to record level",
-            "summary": "The cost of credit default swaps has risen throughout the year, reaching new highs in recent weeks",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 17:00:00 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.943,
-            "signed_score": 0.911
-        },
-        {
-            "headline": "As Trump’s watchdogs step back, ambitious AGs step up",
-            "summary": "The president promised to gut business regulation but has decentralised it and empowered a group often referred to as ‘aspiring governors’",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/00b66330-cbb2-4f11-a5ca-cb15331353e8?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:21 GMT",
+            "headline": "Trump tracker: the latest data on US tariffs, trade and economy",
+            "summary": "Follow the latest impact of tariffs amid the president’s ongoing trade war",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/2c473393-35fb-479d-8bba-236a1a98087c?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 13:50:52 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.825,
-            "signed_score": 0.098
+            "confidence": 0.934,
+            "signed_score": 0.011
         },
         {
-            "headline": "Wall Street’s value stocks beat growth by widest margin in decades",
-            "summary": "Stocks seen as protection against downturns have soared as the AI rally has unwound",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/688da54d-66e7-4abe-8309-915ecbc58cbc?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.927,
-            "signed_score": 0.894
+            "headline": "US solar industry fights back against Trump’s renewables crackdown",
+            "summary": "Companies spend millions to lobby allies and undermine opponents",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/088b64d3-0010-493e-9626-eecb4b45d060?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 11:00:03 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.444,
+            "signed_score": -0.092
         },
         {
-            "headline": "FirstFT: US in ‘extremely good talks’ with Cuba, Trump says",
-            "summary": "Also in today’s newsletter: banner year for hedge funds and Europe’s attempts at Russia dialogue",
+            "headline": "FirstFT: 2028 campaign impact of Trump’s Cuba strikes",
+            "summary": "Also in today’s newsletter: big year for large hedge funds",
             "section": "Global economy",
             "link": "https://www.ft.com/content/8d3110ff-66ea-49d2-a164-73afe7776481?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:31:01 GMT",
+            "published": "Wed, 30 Dec 2026 09:51:29 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.75,
-            "signed_score": 0.223
+            "confidence": 0.921,
+            "signed_score": 0.019
         },
         {
             "headline": "Tariff fears drive record traffic at critical US port for Asian imports",
@@ -357,6 +377,16 @@
             "sentiment": "Negative",
             "confidence": 0.742,
             "signed_score": -0.514
+        },
+        {
+            "headline": "How China’s illicit Nvidia chip trade intersects with its AI industry",
+            "summary": "Corporate ties reveal how companies selling smuggled Nvidia chips are building legitimate technology businesses",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/57666aba-8ea5-4edf-ae60-21bf45c1bf31?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 05:00:04 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.794,
+            "signed_score": -0.124
         },
         {
             "headline": "Revisiting our estimates for the Fed’s neutral rate",
@@ -527,26 +557,6 @@
             "sentiment": "Negative",
             "confidence": 0.792,
             "signed_score": -0.622
-        },
-        {
-            "headline": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit",
-            "summary": "Manufacturer Victorinox is struggling with US import tariffs of almost 30% on its Swiss-made knives",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/28b534e2-cd13-4618-a6a2-113a9ec8f872?syn-25a6b1a6=1",
-            "published": "Fri, 25 Dec 2026 05:00:09 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.965,
-            "signed_score": -0.948
-        },
-        {
-            "headline": "US and China agree 6-month extension to trade truce",
-            "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-            "published": "Thu, 24 Dec 2026 05:28:15 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.518,
-            "signed_score": 0.323
         }
     ]
 }
