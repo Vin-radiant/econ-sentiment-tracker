@@ -5,68 +5,68 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2026-12-31T06:28:02.169653+00:00",
-    "headline_count": 51,
+    "fetched_at": "2026-12-31T19:53:53.196304+00:00",
+    "headline_count": 49,
     "headlines": [
         {
-            "headline": "US urges companies to accelerate efforts to upgrade encryption",
-            "summary": "Latest National Security Agency warning highlights rising concerns that AI will crack technology underpinning internet security",
+            "headline": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+            "summary": "Wall Street stocks slide as traders fret over spectre of fresh flare-up of hostilities in the Middle East",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 22:27:46 GMT",
+            "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 19:38:25 GMT",
             "sentiment": "Negative",
-            "confidence": 0.881,
-            "signed_score": -0.792
+            "confidence": 0.923,
+            "signed_score": -0.907
         },
         {
-            "headline": "The Democrats’ class warriors coming for Washington",
-            "summary": "The party is striking a populist tone",
+            "headline": "Copper surges after Trump imposes new tariff",
+            "summary": "15% levy on refined metal to take effect in January",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 09:49:40 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.712,
+            "signed_score": 0.472
+        },
+        {
+            "headline": "The new faces of American populism",
+            "summary": "Blue-collar Democrats are taking on Washington",
             "section": "Top stories",
             "link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
             "published": "Thu, 31 Dec 2026 05:00:19 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.832,
-            "signed_score": 0.053
+            "confidence": 0.886,
+            "signed_score": 0.05
         },
         {
-            "headline": "Communist Cuba isolated as Latin allies turn rightwing",
-            "summary": "Traditional supporters in the region have given the island little more than warm words and rhetoric",
+            "headline": "Happy families make better businesses",
+            "summary": "The Del Vecchio struggle at EssilorLuxottica shows the need for corporate dynasties to work together",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/b5eccd91-de6c-4454-9084-1755a6db3487?syn-25a6b1a6=1",
-            "published": "Thu, 31 Dec 2026 05:00:36 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.566,
-            "signed_score": -0.227
-        },
-        {
-            "headline": "Test your knowledge of this year’s biggest corporate stories",
-            "summary": "It was a year for blockbuster IPOs, AI disruption and high energy prices. How much attention were you paying to some of the biggest corporate news stories?",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/c9b89682-58d8-47b9-90e5-efe8c043aca5?syn-25a6b1a6=1",
-            "published": "Thu, 31 Dec 2026 05:00:28 GMT",
+            "link": "https://www.ft.com/content/2840aa14-640a-4c9d-9028-76968946d2e7?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 12:00:08 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.816,
-            "signed_score": -0.105
+            "confidence": 0.731,
+            "signed_score": 0.202
         },
         {
-            "headline": "Oil rises on fears of fresh Iran attack",
-            "summary": "Trump reported to be seriously weighing return to major military strikes",
+            "headline": "My top 10 investing ‘duhs’ of 2026",
+            "summary": "Always obvious in retrospect, these universal notes to self are still good to remember",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893",
-            "published": "Thu, 31 Dec 2026 06:06:35 GMT",
+            "link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+            "published": "Thu, 31 Dec 2026 13:00:07 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.839,
+            "signed_score": 0.133
+        },
+        {
+            "headline": "Groq seeks to dismiss employee lawsuit over $20bn Nvidia licensing deal",
+            "summary": "Semiconductor start-up says ‘acqui-hire’ deal was a windfall to which traditional M&A law is inapplicable",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 17:32:38 GMT",
             "sentiment": "Negative",
-            "confidence": 0.658,
-            "signed_score": -0.547
-        },
-        {
-            "headline": "Copper jumps after Trump imposes new tariff",
-            "summary": "15% levy on refined metal to take effect in January",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/3550cf7d-9542-4ab7-ad07-83766778366b",
-            "published": "Thu, 31 Dec 2026 06:15:06 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.516,
-            "signed_score": 0.179
+            "confidence": 0.941,
+            "signed_score": -0.928
         },
         {
             "headline": "Activist short sellers enjoy revival as AI trade unravels",
@@ -89,24 +89,34 @@
             "signed_score": -0.942
         },
         {
-            "headline": "Offshore wind developers threaten to cancel or delay European projects",
-            "summary": "Companies including BP and TotalEnergies that previously won development rights are reviewing their projects after a surge in costs",
+            "headline": "Canada faces looming Trump tariff deadline",
+            "summary": "New levies on the country’s auto industry are due to go into effect as the new year is rung in",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/59741e49-37ce-4e22-8287-28c6b276aa04?syn-25a6b1a6=1",
-            "published": "Thu, 31 Dec 2026 05:00:19 GMT",
+            "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 18:05:18 GMT",
             "sentiment": "Negative",
-            "confidence": 0.963,
-            "signed_score": -0.955
+            "confidence": 0.599,
+            "signed_score": -0.535
         },
         {
-            "headline": "Law firm fired lawyer accused of targeting US diplomats for China",
-            "summary": "WilmerHale says it is co-operating with an official investigation",
+            "headline": "Missing the cut: how Wall Street’s bid to revive LIV Golf unravelled",
+            "summary": "BC Partners saw opportunity in Saudi Arabia’s $5bn misadventure but could not overcome the sport’s cauldron of rivalries",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/5b8c4e9c-73f3-4a28-a268-1627f53329ef?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 18:43:56 GMT",
+            "link": "https://www.ft.com/content/e127fbc7-1ce8-4d12-86cf-592f4e77b16e?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 11:00:07 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.401,
+            "signed_score": -0.078
+        },
+        {
+            "headline": "Q&A: What happens next if you’re in line for car finance compensation?",
+            "summary": "The FCA will not defend legal challenges to its motor finance compensation scheme, leaving consumers to seek redress directly from individual lenders.",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/11cff6c9-36ff-41e1-82c3-6b03ef95089b",
+            "published": "Thu, 31 Dec 2026 10:59:42 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.722,
-            "signed_score": -0.211
+            "confidence": 0.685,
+            "signed_score": -0.249
         },
         {
             "headline": "UK stocks’ biggest winners and losers of 2026",
@@ -139,14 +149,14 @@
             "signed_score": -0.005
         },
         {
-            "headline": "Fines from UK financial watchdog fall to lowest since 2007",
-            "summary": "Drop comes despite financial regulator’s commitment to deter fraud and other misconduct",
+            "headline": "Fines from UK financial watchdog fall to lowest level since 2007",
+            "summary": "Drop comes despite regulator’s commitment to deter fraud and other misconduct",
             "section": "Markets",
             "link": "https://www.ft.com/content/a4e98f4c-c260-48ee-afb4-e0282dca9de1?syn-25a6b1a6=1",
             "published": "Thu, 31 Dec 2026 05:00:18 GMT",
             "sentiment": "Negative",
-            "confidence": 0.969,
-            "signed_score": -0.955
+            "confidence": 0.97,
+            "signed_score": -0.959
         },
         {
             "headline": "An FT podcast pick: try The Story of Money",
@@ -299,24 +309,34 @@
             "signed_score": 0.785
         },
         {
-            "headline": "Liberty Global to sell stake in Belgian unit ahead of Ziggo listing",
-            "summary": "Telecoms group to sell majority stake in Wyre to French private equity firm Ardian for €711mn",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/2fece22d-2002-4327-afda-dcd588b94f84",
-            "published": "Tue, 29 Dec 2026 13:28:09 GMT",
+            "headline": "What horses, rubber and engineers taught China about supply chains",
+            "summary": "The Mongols, the British empire and the Soviet Union historically tried to weaponise exports to China with varying degrees of success",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/83cc0cec-54c9-4a33-9252-f51cd641ca6d?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 13:00:07 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.94,
-            "signed_score": 0.017
+            "confidence": 0.89,
+            "signed_score": 0.037
         },
         {
-            "headline": "US takes record share of private capital fundraising despite Trump turbulence",
-            "summary": "Funds based in the US received more than three-fifths of new cash allocated to private capital in 2026",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/900ee9d3-0862-4a01-aced-cdbc61050030?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 11:00:02 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.796,
-            "signed_score": 0.787
+            "headline": "Energy bills forecast to drop by just 1% in spring after big rise in January",
+            "summary": "Estimates from Cornwall Insight add to pressure on Andy Burnham’s pledge to cut living costs",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/66437e5a-4221-4de6-90e6-cfa28ef09c80?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 12:09:40 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.971,
+            "signed_score": -0.96
+        },
+        {
+            "headline": "Channel this dinosaur if you want to compete with China and the US",
+            "summary": "The Ankylosaurus was a large, heavily armoured herbivore that T Rex did not generally pick fights with",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/43aac8aa-5227-409d-9124-b66bc454865e?syn-25a6b1a6=1",
+            "published": "Thu, 31 Dec 2026 11:00:07 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.886,
+            "signed_score": -0.029
         },
         {
             "headline": "It’s time to give maverick climate technologies a chance",
@@ -477,46 +497,6 @@
             "sentiment": "Neutral",
             "confidence": 0.917,
             "signed_score": -0.016
-        },
-        {
-            "headline": "Rising Chinese import prices threaten Europe’s cheap goods dividend",
-            "summary": "Eurozone goods import prices from China have risen at an annual rate of about 10 per cent for four consecutive months",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/d1900b3b-a396-4892-883f-167e61ee9f54?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.914,
-            "signed_score": 0.85
-        },
-        {
-            "headline": "China puts brakes on infrastructure spending splurge",
-            "summary": "Slowdown in investment comes as world’s second-largest economy relies heavily on exports for growth",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/992fce09-dec7-4c4d-83ca-2202b2c031af?syn-25a6b1a6=1",
-            "published": "Mon, 28 Dec 2026 05:00:02 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.972,
-            "signed_score": -0.963
-        },
-        {
-            "headline": "Trump will not sign China export controls bill but says it will become law",
-            "summary": "President reverses pledge to sign legislation, saying it is ‘bad and dangerous’ for the US",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/120bf049-ffde-40fb-bb4c-41c19b6a989d?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 23:35:47 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.9,
-            "signed_score": -0.873
-        },
-        {
-            "headline": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
-            "summary": "Economists cite a potential sovereign debt crisis among Pablo Hernández de Cos’s biggest challenges",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
-            "published": "Sun, 27 Dec 2026 05:00:20 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.908,
-            "signed_score": -0.871
         }
     ]
 }
