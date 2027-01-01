@@ -5,18 +5,28 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2027-01-01T06:59:38.445460+00:00",
-    "headline_count": 50,
+    "fetched_at": "2027-01-01T19:55:14.689501+00:00",
+    "headline_count": 53,
     "headlines": [
         {
-            "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
-            "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+            "headline": "Hakeem Jeffries calls for pause of advanced AI models",
+            "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 03:19:36 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.945,
-            "signed_score": -0.927
+            "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 15:45:08 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.873,
+            "signed_score": 0.034
+        },
+        {
+            "headline": "AI giants must rapidly report safety breaches under US states’ new laws",
+            "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 11:17:08 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.648,
+            "signed_score": 0.019
         },
         {
             "headline": "The world in business for 2027",
@@ -29,34 +39,64 @@
             "signed_score": 0.769
         },
         {
-            "headline": "This is the year to celebrate our humanity",
-            "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
+            "headline": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
+            "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
+            "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
             "published": "Fri, 01 Jan 2027 05:00:19 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.664,
-            "signed_score": 0.314
+            "confidence": 0.481,
+            "signed_score": 0.284
         },
         {
-            "headline": "Did we misread the youth mental health crisis?",
-            "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+            "headline": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
+            "summary": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
+            "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 12:30:09 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.864,
+            "signed_score": 0.051
+        },
+        {
+            "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
+            "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 18:47:19 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.899,
+            "signed_score": -0.872
+        },
+        {
+            "headline": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+            "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
             "published": "Fri, 01 Jan 2027 05:00:19 GMT",
             "sentiment": "Negative",
-            "confidence": 0.764,
-            "signed_score": -0.743
+            "confidence": 0.966,
+            "signed_score": -0.951
         },
         {
-            "headline": "Trump says ‘nothing imminent’ on Iran",
-            "summary": "Oil prices rose on Thursday on speculation that the US is planning fresh strikes",
+            "headline": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
+            "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
-            "published": "Fri, 01 Jan 2027 02:55:23 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.926,
-            "signed_score": 0.885
+            "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 18:31:22 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.706,
+            "signed_score": -0.678
+        },
+        {
+            "headline": "Trump, Cuba and a recipe for global conflict",
+            "summary": "Dividing the world into spheres of influence and ignoring international law will backfire on the US and the western alliance",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/065c1514-0498-46a5-a3df-0e6c93dc016a?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 14:19:19 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.773,
+            "signed_score": -0.753
         },
         {
             "headline": "Switzerland’s surplus bankers: unemployment in sector hits record high",
@@ -69,34 +109,14 @@
             "signed_score": -0.747
         },
         {
-            "headline": "Kering chief’s comments could breach code of ethics, experts say",
-            "summary": "Luca de Meo called Gucci’s customers ‘crazies’ and its staff ‘depressed’ in a recent town hall",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/f063ed3d-cbbb-4b74-b6e4-24da2a5fd0dc?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:19 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.963,
-            "signed_score": -0.953
-        },
-        {
-            "headline": "Gucci puts a posh spin on the ‘prawn sandwich’ crisis",
-            "summary": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:19 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.89,
-            "signed_score": -0.864
-        },
-        {
-            "headline": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
-            "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:19 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.96,
-            "signed_score": -0.944
+            "headline": "Trump says ‘nothing imminent’ on Iran",
+            "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+            "published": "Fri, 01 Jan 2027 02:55:23 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.92,
+            "signed_score": 0.872
         },
         {
             "headline": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
@@ -339,6 +359,16 @@
             "signed_score": -0.964
         },
         {
+            "headline": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
+            "summary": "Rising costs and fears of weak demand undermine the president’s drive to revive manufacturing",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/a39a715b-f113-4e21-9c59-83eb1c817cea?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 11:00:09 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.96,
+            "signed_score": -0.943
+        },
+        {
             "headline": "UN tax chief pushes for global deal on digital services",
             "summary": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
             "section": "Global economy",
@@ -347,6 +377,16 @@
             "sentiment": "Positive",
             "confidence": 0.734,
             "signed_score": 0.597
+        },
+        {
+            "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+            "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame affordability crisis",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 03:19:36 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.947,
+            "signed_score": -0.93
         },
         {
             "headline": "What horses, rubber and engineers taught China about supply chains",
@@ -497,16 +537,6 @@
             "sentiment": "Negative",
             "confidence": 0.96,
             "signed_score": -0.943
-        },
-        {
-            "headline": "Eight charts that show where the world is heading",
-            "summary": "Will AI transform the economy? And what will happen to Manchester City?",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/9e955f9b-6b0c-4aa0-9301-40aed1784490?syn-25a6b1a6=1",
-            "published": "Tue, 29 Dec 2026 05:00:12 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.914,
-            "signed_score": -0.014
         }
     ]
 }
