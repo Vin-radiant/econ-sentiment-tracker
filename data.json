@@ -5,85 +5,75 @@
         "Global economy": "https://www.ft.com/global-economy?format=rss"
     },
     "model": "ProsusAI/finbert",
-    "fetched_at": "2027-01-01T19:55:14.689501+00:00",
-    "headline_count": 53,
+    "fetched_at": "2027-01-02T06:26:07.883322+00:00",
+    "headline_count": 55,
     "headlines": [
         {
-            "headline": "Hakeem Jeffries calls for pause of advanced AI models",
-            "summary": "Incoming US House speaker tells FT that the priority should be the ‘safety of the American people and humanity’",
+            "headline": "US and Israel launch new strikes on Iran as Middle East war reignites",
+            "summary": "Iranian Supreme Leader Mojtaba Khamenei was targeted in attacks that plunged the region into turmoil",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/9d9681ef-65b3-48aa-8d2e-a9081c545b38?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 15:45:08 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.873,
-            "signed_score": 0.034
+            "link": "https://www.ft.com/content/374f9b50-d1ec-422e-ad4b-47c06352010b",
+            "published": "Fri, 01 Jan 2027 23:14:46 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.903,
+            "signed_score": -0.886
         },
         {
-            "headline": "AI giants must rapidly report safety breaches under US states’ new laws",
-            "summary": "Legislation in New York and Illinois takes effect as incoming Congress looks to tighten regulations governing the industry",
+            "headline": "Trump pins legacy on revival of Iran war",
+            "summary": "President defies public opposition to conflict with sweeping new offensive days before Democrats take power on Capitol Hill",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/470ddea8-5ff0-41c5-9807-4b1a2f30723d?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 11:17:08 GMT",
+            "link": "https://www.ft.com/content/b7d2e8a5-a02a-42ac-a1dd-1584455cd311?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 04:08:13 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.648,
-            "signed_score": 0.019
+            "confidence": 0.79,
+            "signed_score": -0.028
         },
         {
-            "headline": "The world in business for 2027",
-            "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+            "headline": "Congress vs Trump",
+            "summary": "From Iran to impeachment: the looming disputes between the Democrats and the president",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:09 GMT",
+            "link": "https://www.ft.com/content/6bc16f2a-7ec0-4594-aae4-815ec422362e",
+            "published": "Sat, 02 Jan 2027 03:53:24 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.663,
+            "signed_score": -0.25
+        },
+        {
+            "headline": "Western brands confront new reality in China",
+            "summary": "Multinationals grapple with rising domestic competition, a sluggish economy and far more discerning customers",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/c063dd3b-804a-4a0e-bfba-290677cf3e12?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:10 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.719,
+            "signed_score": -0.643
+        },
+        {
+            "headline": "Penguin Random House owner targets AI earnings boost",
+            "summary": "Bertelsmann’s outgoing CEO Thomas Rabe expects the technology to deliver huge cost savings",
+            "section": "Top stories",
+            "link": "https://www.ft.com/content/03e12bbd-3c16-4a2f-9e9b-d9ab84cca79f?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:20 GMT",
             "sentiment": "Positive",
-            "confidence": 0.779,
-            "signed_score": 0.769
+            "confidence": 0.93,
+            "signed_score": 0.921
         },
         {
-            "headline": "Trump rekindles a decades-old dream for Miami’s Cuban exiles",
-            "summary": "Air strikes on Havana revive hopes that the island’s communist government can be overthrown",
+            "headline": "Brussels set to shake up EU copyright laws for the age of AI",
+            "summary": "The European Commission is planning a review of the bloc’s legislation to ensure publishers, musicians and other rights holders get a fair deal",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/bb1cc352-1e00-4351-9a54-f9c8a5e05555?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:19 GMT",
+            "link": "https://www.ft.com/content/cdfa4334-6bc9-40e4-bce1-748165357bf0?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:10 GMT",
             "sentiment": "Neutral",
-            "confidence": 0.481,
-            "signed_score": 0.284
-        },
-        {
-            "headline": "Actor Lesley Manville: ‘I don’t want to tiptoe into a role’",
-            "summary": "The star of stage and screen on how Mike Leigh transformed her career — and the ‘gut and instinct’ behind her upcoming performance in ‘August: Osage County’",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/cad27cdd-30f8-4877-898c-bdc356647ca9?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 12:30:09 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.864,
-            "signed_score": 0.051
-        },
-        {
-            "headline": "UK withdraws diplomats from Iran as fears rise of new US military strikes",
-            "summary": "Donald Trump has been weighing renewed attacks against the Islamic republic",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/fa0f9e88-429f-482d-9386-7221529e1506?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 18:47:19 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.899,
-            "signed_score": -0.872
-        },
-        {
-            "headline": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
-            "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
-            "section": "Top stories",
-            "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:19 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.966,
-            "signed_score": -0.951
+            "confidence": 0.896,
+            "signed_score": 0.007
         },
         {
             "headline": "US spy chiefs outline Cuban drone programme as Trump pressed to justify strikes",
             "summary": "Heads of US intelligence agencies say Havana’s accelerated drone development is partly defensive and lacks advanced components",
             "section": "Top stories",
             "link": "https://www.ft.com/content/7473531f-33d5-4d9e-a89d-22665fa9ad0d?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 18:31:22 GMT",
+            "published": "Fri, 01 Jan 2027 21:57:45 GMT",
             "sentiment": "Negative",
             "confidence": 0.706,
             "signed_score": -0.678
@@ -99,14 +89,64 @@
             "signed_score": -0.753
         },
         {
-            "headline": "Switzerland’s surplus bankers: unemployment in sector hits record high",
-            "summary": "Collapse of Credit Suisse and adoption of AI reshape jobs market in one of world’s leading financial centres",
+            "headline": "Trump’s $12bn critical minerals scheme struggles to land import deals",
+            "summary": "Project Vault has had limited impact on metals markets despite worry over strategic supplies",
             "section": "Top stories",
-            "link": "https://www.ft.com/content/51a1277d-bdf7-4604-a83d-5680abcfea41?syn-25a6b1a6=1",
-            "published": "Fri, 01 Jan 2027 05:00:09 GMT",
+            "link": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:21 GMT",
             "sentiment": "Negative",
-            "confidence": 0.863,
-            "signed_score": -0.747
+            "confidence": 0.643,
+            "signed_score": -0.372
+        },
+        {
+            "headline": "Lessons from the manager of a giant active mutual fund",
+            "summary": "Takeaways for investors from a 40-year career as a star stockpicker at Fidelity",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/9fe6abb6-2076-48ef-8f33-291b4ed7fa6e",
+            "published": "Sat, 02 Jan 2027 05:00:39 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.887,
+            "signed_score": 0.071
+        },
+        {
+            "headline": "Peter Hargreaves’ Blue Whale fund to reduce Nvidia holding",
+            "summary": "Uncertainty over chipmaker’s future performance prompts reassessment at UK fund",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/6b43b126-0350-429c-9fa6-9a0aaa8ca6d7?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:30 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.93,
+            "signed_score": -0.915
+        },
+        {
+            "headline": "The wall of worries ahead for markets in 2027",
+            "summary": "Potential causes of another drab or even disastrous year include inflation, robots and debt",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/2d83f1c7-5230-413e-9dbf-57e003e768bf?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:30 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.957,
+            "signed_score": -0.949
+        },
+        {
+            "headline": "Gen Z at 30: the new economics of growing up",
+            "summary": "The generation has not given up on traditional money goals — it is finding new ways of pursuing them",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/8156378f-1df0-40cc-bff2-67acffb261d5?syn-25a6b1a6=1",
+            "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.852,
+            "signed_score": 0.124
+        },
+        {
+            "headline": "Germans finally move away from cash payments",
+            "summary": "Long wary of digital transactions due to privacy concerns, more are now using smartphones to pay",
+            "section": "Markets",
+            "link": "https://www.ft.com/content/26b6e707-b1c4-4f87-8996-730161467ab1",
+            "published": "Sat, 02 Jan 2027 05:00:21 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.525,
+            "signed_score": -0.486
         },
         {
             "headline": "Trump says ‘nothing imminent’ on Iran",
@@ -299,64 +339,14 @@
             "signed_score": 0.545
         },
         {
-            "headline": "Bitcoin heads for worst year since FTX collapse over encryption fears",
-            "summary": "Investors worry that advances in AI and quantum computing could leave wallets open to attack",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/d0437e9e-4a48-422f-8aa9-c0b269c902b7?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:24 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.968,
-            "signed_score": -0.958
-        },
-        {
-            "headline": "Wild swings in metals markets leave traders bracing for turbulence ahead",
-            "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.936,
-            "signed_score": -0.926
-        },
-        {
-            "headline": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
-            "summary": "Amazon, Alphabet, Meta, Microsoft and Oracle’s collective capital expenditure in 2027 is expected to surpass the rest of the S&P 500 combined",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
+            "headline": "Explosions rock Tehran and other Iranian cities",
+            "summary": "Oil price has risen in anticipation of a fresh US assault on Islamic republic",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/35958543-a1cf-46c5-8b5b-dd7d15cee158?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 23:02:04 GMT",
             "sentiment": "Positive",
-            "confidence": 0.789,
-            "signed_score": 0.779
-        },
-        {
-            "headline": "Biggest hedge funds thrive in banner fundraising year for sector",
-            "summary": "Industry benefited from investor fatigue with the private equity sector after years of low distributions",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-            "sentiment": "Positive",
-            "confidence": 0.934,
-            "signed_score": 0.92
-        },
-        {
-            "headline": "Year in a word: Chokepoint",
-            "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
-            "sentiment": "Neutral",
-            "confidence": 0.574,
-            "signed_score": -0.075
-        },
-        {
-            "headline": "Japanese stock market suffers worst year for listings in over a decade",
-            "summary": "No companies went public on Tokyo Stock Exchange’s top tier, with the lowest overall total since 2013",
-            "section": "Markets",
-            "link": "https://www.ft.com/content/0cda034c-f23b-4298-8b4f-45b21b93f6de?syn-25a6b1a6=1",
-            "published": "Wed, 30 Dec 2026 01:36:40 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.97,
-            "signed_score": -0.964
+            "confidence": 0.889,
+            "signed_score": 0.814
         },
         {
             "headline": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite",
@@ -369,6 +359,16 @@
             "signed_score": -0.943
         },
         {
+            "headline": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+            "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 05:00:19 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.966,
+            "signed_score": -0.951
+        },
+        {
             "headline": "UN tax chief pushes for global deal on digital services",
             "summary": "Ramy Youssef warns most countries risk becoming export markets for US and Chinese AI companies",
             "section": "Global economy",
@@ -377,6 +377,16 @@
             "sentiment": "Positive",
             "confidence": 0.734,
             "signed_score": 0.597
+        },
+        {
+            "headline": "The world in business for 2027",
+            "summary": "Where power, profits and pressure points are likely to emerge across key sectors",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/7d0859f6-6813-4a54-964d-371945b87c80?syn-25a6b1a6=1",
+            "published": "Fri, 01 Jan 2027 05:00:09 GMT",
+            "sentiment": "Positive",
+            "confidence": 0.779,
+            "signed_score": 0.769
         },
         {
             "headline": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
@@ -479,6 +489,26 @@
             "signed_score": -0.561
         },
         {
+            "headline": "Wild swings in metals markets leave traders bracing for turbulence ahead",
+            "summary": "‘Insanely volatile’ trading triggered by geopolitics, speculators and global race for resources",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/b793f35d-f81d-440b-bd7c-e6813d89abee?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
+            "sentiment": "Negative",
+            "confidence": 0.936,
+            "signed_score": -0.926
+        },
+        {
+            "headline": "Year in a word: Chokepoint",
+            "summary": "A narrow waterway in the Gulf proved to be a source of leverage",
+            "section": "Global economy",
+            "link": "https://www.ft.com/content/84dd0eeb-50b0-4b0b-adf9-3bbbe10e7c5a?syn-25a6b1a6=1",
+            "published": "Wed, 30 Dec 2026 05:00:13 GMT",
+            "sentiment": "Neutral",
+            "confidence": 0.574,
+            "signed_score": -0.075
+        },
+        {
             "headline": "Tariff fears drive record traffic at critical US port for Asian imports",
             "summary": "Port of Long Beach on track for its busiest year ever as Christmas goods were shipped earlier to avoid duty",
             "section": "Global economy",
@@ -527,16 +557,6 @@
             "sentiment": "Neutral",
             "confidence": 0.919,
             "signed_score": -0.018
-        },
-        {
-            "headline": "Analysts’ views: hopes high for better performance in 2027 after difficult year",
-            "summary": "War in Iran hindered accurate forecasts for central bank rate paths",
-            "section": "Global economy",
-            "link": "https://www.ft.com/content/35ce624b-428c-413a-aa9f-0bae178d050e",
-            "published": "Tue, 29 Dec 2026 05:30:02 GMT",
-            "sentiment": "Negative",
-            "confidence": 0.96,
-            "signed_score": -0.943
         }
     ]
 }
